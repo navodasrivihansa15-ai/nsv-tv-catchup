@@ -1,0 +1,6115 @@
+{
+  "updated_at": "2026-12-09T17:06:05.606766+00:00",
+  "total_channels": 316,
+  "sl_channels_count": 147,
+  "channels": [
+    {
+      "id": "7smusic",
+      "name": "7S Music (576p)",
+      "tvg_id": "7SMusic.in@SD",
+      "logo": "https://i.imgur.com/zDiIhdN.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 711
+        }
+      ]
+    },
+    {
+      "id": "aaryaa",
+      "name": "Aaryaa TV (1080p)",
+      "tvg_id": "AaryaaTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 646
+        }
+      ]
+    },
+    {
+      "id": "aaseervatham",
+      "name": "Aaseervatham TV (576p)",
+      "tvg_id": "AaseervathamTV.in@SD",
+      "logo": "https://i.imgur.com/GlfrYs7.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 996
+        }
+      ]
+    },
+    {
+      "id": "aasthatamil",
+      "name": "Aastha Tamil (480p)",
+      "tvg_id": "AasthaTamil.in@SD",
+      "logo": "https://i.imgur.com/YQK9ewf.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 409
+        }
+      ]
+    },
+    {
+      "id": "aathavan",
+      "name": "Aathavan TV (720p)",
+      "tvg_id": "AathavanTV.uk@SD",
+      "logo": "https://i.imgur.com/LEVEhTH.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://yuppmumfta1.vgcdn.net/211125/athvantv/manifest.mpd",
+          "headers": {},
+          "online": true,
+          "latency_ms": 370
+        }
+      ]
+    },
+    {
+      "id": "adaderana24",
+      "name": "Ada Derana 24",
+      "tvg_id": "adaderana24",
+      "logo": "",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@AdaDeranaNews/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "ahasa",
+      "name": "Ahasa TV (1080p)",
+      "tvg_id": "AhasaTV.lk@SD",
+      "logo": "https://ahasatv.lk/_next/image?url=%2Flogo.png&w=256&q=75",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ahasatv.lk/live-stream/rewind-3600.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "alankar",
+      "name": "Alankar TV (720p)",
+      "tvg_id": "AlankarTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 530
+        }
+      ]
+    },
+    {
+      "id": "angel",
+      "name": "Angel TV (1080p)",
+      "tvg_id": "AngelTV.in@India",
+      "logo": "https://i.imgur.com/qKLEGU7.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 801
+        }
+      ]
+    },
+    {
+      "id": "angelamerica",
+      "name": "Angel TV America (720p)",
+      "tvg_id": "AngelTV.in@America",
+      "logo": "https://i.imgur.com/qKLEGU7.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://janya-digimix.akamaized.net/vglive-sk-374850/america/ngrp:angelamerica_all/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 800
+        }
+      ]
+    },
+    {
+      "id": "angelindochina",
+      "name": "Angel TV Indo-China (720p)",
+      "tvg_id": "AngelTV.in@IndoChina",
+      "logo": "https://i.imgur.com/qKLEGU7.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 786
+        }
+      ]
+    },
+    {
+      "id": "angelindonesia",
+      "name": "Angel TV Indonesia (720p)",
+      "tvg_id": "AngelTV.in@Indonesia",
+      "logo": "https://i.imgur.com/qKLEGU7.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 770
+        }
+      ]
+    },
+    {
+      "id": "arputharyesu",
+      "name": "Arputhar Yesu TV (576p)",
+      "tvg_id": "ArputharYesuTV.in@SD",
+      "logo": "https://arputharyesutv.net/wp-content/uploads/2022/07/AR-LOGO-PNG.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://account33.livebox.co.in/jesushelpshls/live.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1452
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "name": "ART TV",
+      "tvg_id": "arttv.gr",
+      "logo": "https://i.imgur.com/LyCqQvx.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rtmp.win:3696/live/arttvgrlive.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "name": "Asia TV (720p)",
+      "tvg_id": "AsiaTV.lk@HD",
+      "logo": "https://saddlebrown-jellyfish-181801.hostingersite.com/ATV-logo.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.asiatvnet.com/1/live/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "beritartm",
+      "name": "Berita RTM (1080p)",
+      "tvg_id": "BeritaRTM.my@SD",
+      "logo": "https://i.imgur.com/1Xzxsgl.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5",
+          "headers": {
+            "Referer": "https://rtm-player.glueapi.io/"
+          },
+          "online": true,
+          "latency_ms": 289
+        }
+      ]
+    },
+    {
+      "id": "bhagyam",
+      "name": "Bhagyam TV (1080p)",
+      "tvg_id": "BhagyamTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 802
+        }
+      ]
+    },
+    {
+      "id": "btl",
+      "name": "BTL TV (Netherlands) (1080p)",
+      "tvg_id": "BTLTV.nl@SD",
+      "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "charana",
+      "name": "Charana TV (360p)",
+      "tvg_id": "CharanaTV.lk@SD",
+      "logo": "",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "chithiram",
+      "name": "Chithiram (576p)",
+      "tvg_id": "Chithiram.in@SD",
+      "logo": "https://i.imgur.com/xv9cWSh.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 755
+        }
+      ]
+    },
+    {
+      "id": "colorstamil",
+      "name": "Colors Tamil HD (720p)",
+      "tvg_id": "ColorsTamil.in@HD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 194
+        }
+      ]
+    },
+    {
+      "id": "ddsports",
+      "name": "DD Sports HD (1080p)",
+      "tvg_id": "DDSports.in@HD",
+      "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 698
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 334
+        }
+      ]
+    },
+    {
+      "id": "ddtamil",
+      "name": "DD Tamil (576p)",
+      "tvg_id": "DDTamil.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1737/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 696
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://fta.ektv.in/live/679/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          },
+          "online": true,
+          "latency_ms": 805
+        }
+      ]
+    },
+    {
+      "id": "dharsan",
+      "name": "Dharsan TV (720p)",
+      "tvg_id": "DharsanTV.in@SD",
+      "logo": "https://play-lh.googleusercontent.com/brn76ZzRlqS8ylZVVcc5ZFWcqUp36iJ82WyzwiQ8-Nqi_8pIZZ_gsMCXNn6YiLhOEQ",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "dhool",
+      "name": "Dhool TV (576p)",
+      "tvg_id": "DhoolTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/DhoolTV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 284
+        }
+      ]
+    },
+    {
+      "id": "dongnai1",
+      "name": "Dong Nai TV 1 (1080p)",
+      "tvg_id": "DongNaiTV1.vn@SD",
+      "logo": "https://i.imgur.com/oQyioVa.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2534
+        }
+      ]
+    },
+    {
+      "id": "eet",
+      "name": "EET TV (1080p) [Not 24/7]",
+      "tvg_id": "EETTV.ca@SD",
+      "logo": "https://i.imgur.com/rntSEDZ.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://eu.streamjo.com/eetlive/eettv.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 498
+        }
+      ]
+    },
+    {
+      "id": "epirus1",
+      "name": "Epirus TV 1",
+      "tvg_id": "epirustv1.gr",
+      "logo": "https://i.imgur.com/QB3aSl1.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rtmp.win:3929/live/epiruslive.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "gandan",
+      "name": "Gandan TV",
+      "tvg_id": "GTV.mn",
+      "logo": "",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1499
+        }
+      ]
+    },
+    {
+      "id": "gem",
+      "name": "Gem TV (720p)",
+      "tvg_id": "GemTV.in@SD",
+      "logo": "https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1193
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "hebron",
+      "name": "Hebron TV (1080p)",
+      "tvg_id": "HebronTV.in@SD",
+      "logo": "https://i0.wp.com/hebrontv.in/wp-content/uploads/2023/11/hebron-.png?w=512",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1411
+        }
+      ]
+    },
+    {
+      "id": "hirunews",
+      "name": "Hiru News",
+      "tvg_id": "hirunews",
+      "logo": "",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@HiruNewsOfficial/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "hiru",
+      "name": "Hiru TV (360p) [Not 24/7]",
+      "tvg_id": "HiruTV.lk@SD",
+      "logo": "https://i.imgur.com/M66UqPB.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 435
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://www.youtube.com/@HiruTVOfficial/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "historytv18",
+      "name": "History TV18 HD (1080p) [Geo-blocked]",
+      "tvg_id": "HistoryTV18.in@HD",
+      "logo": "https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 307
+        }
+      ]
+    },
+    {
+      "id": "hosanna",
+      "name": "Hosanna TV (720p)",
+      "tvg_id": "HosannaTV.in@Tamil",
+      "logo": "https://i.imgur.com/VYorU1L.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 865
+        }
+      ]
+    },
+    {
+      "id": "ibcbakthi",
+      "name": "IBC Bakthi (1080p)",
+      "tvg_id": "IBCBakthi.uk@SD",
+      "logo": "https://i.imgur.com/ZNEz5Wx.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ibc.massstream.net/IBC2/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 692
+        }
+      ]
+    },
+    {
+      "id": "ibctamil",
+      "name": "IBC Tamil (1080p)",
+      "tvg_id": "IBCTamil.uk@SD",
+      "logo": "https://i.imgur.com/uVt9vBa.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ibc.massstream.net/IBC/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 684
+        }
+      ]
+    },
+    {
+      "id": "imai",
+      "name": "Imai TV (576i)",
+      "tvg_id": "ImaiTV.lk@SD",
+      "logo": "https://i.imgur.com/9tODclu.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "iribtv1",
+      "name": "IRIB TV1",
+      "tvg_id": "IRIB1.ir",
+      "logo": "https://i.imgur.com/rad9Guw.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1826
+        }
+      ]
+    },
+    {
+      "id": "isaiaruvi",
+      "name": "Isai Aruvi (396p)",
+      "tvg_id": "IsaiAruvi.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISAI_ARUVI/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 96
+        }
+      ]
+    },
+    {
+      "id": "itn",
+      "name": "ITN (576p) [Geo-blocked]",
+      "tvg_id": "ITN.lk@SD",
+      "logo": "https://i.imgur.com/NLu3guG.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@ITNSriLanka/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "itv1",
+      "name": "ITV 1",
+      "tvg_id": "ITV1.uk",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/ITV1_logo_%282022%29.svg/500px-ITV1_logo_%282022%29.svg.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://45.14.84.37/itv1/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "jaya",
+      "name": "Jaya TV (1080p)",
+      "tvg_id": "JayaTV.lk@SD",
+      "logo": "https://i.imgur.com/J8NA1i9.jpeg",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.jayatv.lk/hls/stream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 980
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://edge3-moblive.yuppcdn.net/drm/smil:jayamagatvdrm.smil/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "joy",
+      "name": "Joy TV (1080p)",
+      "tvg_id": "JoyTV.in@SD",
+      "logo": "https://joytvchennai.org/wp-content/uploads/2026/04/cropped-512.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ktismaservers.in:3412/live/joytvlive.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 615
+        }
+      ]
+    },
+    {
+      "id": "kalaignarmurasu",
+      "name": "Kalaignar Murasu (396p)",
+      "tvg_id": "KalaignarMurasu.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143561_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 261
+        }
+      ]
+    },
+    {
+      "id": "kalaignarseithigal",
+      "name": "Kalaignar Seithigal (576p)",
+      "tvg_id": "KalaignarSeithigal.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143769_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 128
+        }
+      ]
+    },
+    {
+      "id": "kalaignar",
+      "name": "Kalaignar TV (396p)",
+      "tvg_id": "KalaignarTV.in@SD",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kalaignar%20TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 177
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "name": "Life TV (India) (720p)",
+      "tvg_id": "LifeTV.in@SD",
+      "logo": "https://i.ibb.co/v1C0bdR/logo-1.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1098
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1654
+        }
+      ]
+    },
+    {
+      "id": "ltv1",
+      "name": "LTV1",
+      "tvg_id": "LTV1.lv",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/LTV1_%282022%29.svg/960px-LTV1_%282022%29.svg.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ltvlive3167.bstrm.net/ltvlive/_definst_/ltvlive_ltv06_ltv1_g_x44_43186_default_1326_hls.smil/chunklist.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "mnadu",
+      "name": "M Nadu TV (576p)",
+      "tvg_id": "MNaduTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/M_Nadu.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 246
+        }
+      ]
+    },
+    {
+      "id": "madha",
+      "name": "Madha TV (576p)",
+      "tvg_id": "MadhaTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143287_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1265/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 698
+        }
+      ]
+    },
+    {
+      "id": "madhimugam",
+      "name": "Madhimugam TV (576p)",
+      "tvg_id": "MadhimugamTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://fta.ektv.in/live/711/master.m3u8",
+          "headers": {
+            "User-Agent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          },
+          "online": true,
+          "latency_ms": 801
+        }
+      ]
+    },
+    {
+      "id": "mahimai",
+      "name": "Mahimai TV (1080p)",
+      "tvg_id": "MahimaiTV.in@SD",
+      "logo": "https://mahimaitv.com/images/mahimaitamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ktismaservers.in:3161/live/mahimaitvlive.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 551
+        }
+      ]
+    },
+    {
+      "id": "makkal",
+      "name": "Makkal TV (576i)",
+      "tvg_id": "MakkalTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MAKKAL_TV/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2745
+        }
+      ]
+    },
+    {
+      "id": "malaimurasu",
+      "name": "Malai Murasu TV (576p)",
+      "tvg_id": "MalaiMurasuTV.in@SD",
+      "logo": "https://i.imgur.com/OC5TQxp.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://fta.ektv.in/live/690/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          },
+          "online": true,
+          "latency_ms": 790
+        }
+      ]
+    },
+    {
+      "id": "marutam",
+      "name": "Marutam TV (1080p)",
+      "tvg_id": "MarutamTV.in@SD",
+      "logo": "https://i.imgur.com/cFNw4Af.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "me24tamil",
+      "name": "ME24 Tamil (720p)",
+      "tvg_id": "ME24Tamil.in@SD",
+      "logo": "https://yt3.googleusercontent.com/S0VbxZv3csKk0_O9fcExcgWKssT1nUlHXT1uiyIuIlCYCu4_1EtJ4kJlgx4Gtwwa5Rbe0f2l=s900-c-k-c0x00ffffff-no-rj",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "meialai",
+      "name": "Mei Alai TV (576p)",
+      "tvg_id": "MeiAlaiTV.in@SD",
+      "logo": "https://www.meialai.com/assets/meialai-DBaBUZTH.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://meialai.iptelevishion.com/meialai/2/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1015
+        }
+      ]
+    },
+    {
+      "id": "mksix",
+      "name": "MK Six (576p)",
+      "tvg_id": "MKSix.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/MK_Six.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "monara",
+      "name": "Monara TV (720p) [Not 24/7]",
+      "tvg_id": "MonaraTV.lk@SD",
+      "logo": "https://i.imgur.com/EB99mzR.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "Moon TV (576p)",
+      "tvg_id": "MoonTV.in@SD",
+      "logo": "https://i.imgur.com/3l25EZI.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1121/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 755
+        }
+      ]
+    },
+    {
+      "id": "moviesnow",
+      "name": "Movies Now HD (576p)",
+      "tvg_id": "MoviesNow.in@HD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://27.124.71.27/Movies_Now/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 499
+        }
+      ]
+    },
+    {
+      "id": "mta6asia",
+      "name": "MTA6 Asia (1080p)",
+      "tvg_id": "MTA6Asia.uk@SD",
+      "logo": "https://i.imgur.com/nhCNPJI.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 338
+        }
+      ]
+    },
+    {
+      "id": "mta7asia",
+      "name": "MTA7 Asia (1080p)",
+      "tvg_id": "MTA7Asia.uk@SD",
+      "logo": "https://i.imgur.com/3Nl8Tpu.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 287
+        }
+      ]
+    },
+    {
+      "id": "nambikkai",
+      "name": "Nambikkai TV (576p)",
+      "tvg_id": "NambikkaiTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NAMBIKKAI_TV/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1389/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 849
+        }
+      ]
+    },
+    {
+      "id": "ndtvgoodtimes",
+      "name": "NDTV Good Times (1080p)",
+      "tvg_id": "NDTVGoodTimes.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 251
+        }
+      ]
+    },
+    {
+      "id": "ndtvlanka",
+      "name": "NDTV LANKA (1080p)",
+      "tvg_id": "NDTVLANKA.lk@SD",
+      "logo": "https://i.imgur.com/5cyTVRJ.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "news7tamil",
+      "name": "News 7 Tamil (576p)",
+      "tvg_id": "News7Tamil.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News7_Tamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1498/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 714
+        }
+      ]
+    },
+    {
+      "id": "newsj",
+      "name": "News J (720p) [Not 24/7]",
+      "tvg_id": "NewsJ.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News_J.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1279/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 735
+        }
+      ]
+    },
+    {
+      "id": "newstamil24x7",
+      "name": "News Tamil 24x7 (1080p)",
+      "tvg_id": "NewsTamil24x7.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.ottlive.co.in/newstamil/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 589
+        }
+      ]
+    },
+    {
+      "id": "news18tamilnadu",
+      "name": "News18 Tamil Nadu (1080p)",
+      "tvg_id": "News18TamilNadu.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1049
+        }
+      ]
+    },
+    {
+      "id": "nhtamilgold",
+      "name": "NH Tamil Gold (1080p)",
+      "tvg_id": "NHTamilGold.in@HD",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf",
+          "headers": {},
+          "online": true,
+          "latency_ms": 801
+        }
+      ]
+    },
+    {
+      "id": "nickelodeon",
+      "name": "Nickelodeon (India)",
+      "tvg_id": "Nickelodeon.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://92.114.85.87:8013/play/a005/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1310
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "http://103.148.210.190:8000/play/a0zu",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "nijam",
+      "name": "Nijam TV (1080p)",
+      "tvg_id": "NijamTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 612
+        }
+      ]
+    },
+    {
+      "id": "ntc",
+      "name": "NTC TV (720p)",
+      "tvg_id": "NTCTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://galaxyott.live/hls/ntv.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1540
+        }
+      ]
+    },
+    {
+      "id": "nuova1",
+      "name": "Nuova Tv 1",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/1yqTZhR.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://nuovatv.net:8443/tv/stream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 644
+        }
+      ]
+    },
+    {
+      "id": "okey",
+      "name": "Okey (1080p)",
+      "tvg_id": "Okey.my@SD",
+      "logo": "https://i.imgur.com/V2jREQ5.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
+          "headers": {
+            "Referer": "https://rtm-player.glueapi.io/"
+          },
+          "online": true,
+          "latency_ms": 221
+        }
+      ]
+    },
+    {
+      "id": "oli",
+      "name": "Oli TV (India) (1080p)",
+      "tvg_id": "OliTV.in@SD",
+      "logo": "https://i.ibb.co/XfvTQyJn/main-removebg-preview.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1102
+        }
+      ]
+    },
+    {
+      "id": "om",
+      "name": "OM TV (576p)",
+      "tvg_id": "OMTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1020
+        }
+      ]
+    },
+    {
+      "id": "peppers",
+      "name": "Peppers TV (751p)",
+      "tvg_id": "PeppersTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 690
+        }
+      ]
+    },
+    {
+      "id": "polimernews",
+      "name": "Polimer News (576p)",
+      "tvg_id": "PolimerNews.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1245/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 727
+        }
+      ]
+    },
+    {
+      "id": "polimer",
+      "name": "Polimer TV (720p)",
+      "tvg_id": "PolimerTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1241/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 723
+        }
+      ]
+    },
+    {
+      "id": "puthiyathalaimurai",
+      "name": "Puthiya Thalaimurai (576p)",
+      "tvg_id": "PuthiyaThalaimurai.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1261/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 730
+        }
+      ]
+    },
+    {
+      "id": "puthiyathalaimuraiexpress",
+      "name": "Puthiya Thalaimurai Express (720p)",
+      "tvg_id": "PuthiyaThalaimuraiExpress.in@SD",
+      "logo": "https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1011
+        }
+      ]
+    },
+    {
+      "id": "puthuyugam",
+      "name": "Puthuyugam TV (576p)",
+      "tvg_id": "PuthuyugamTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 972
+        }
+      ]
+    },
+    {
+      "id": "rajdigitalplus",
+      "name": "Raj Digital Plus (1080p)",
+      "tvg_id": "RajDigitalPlus.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1222
+        }
+      ]
+    },
+    {
+      "id": "rajmusixtamil",
+      "name": "Raj Musix Tamil (1080p)",
+      "tvg_id": "RajMusixTamil.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TAMIL/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1279
+        }
+      ]
+    },
+    {
+      "id": "raj",
+      "name": "Raj TV (1080p)",
+      "tvg_id": "RajTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_TV/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1162
+        }
+      ]
+    },
+    {
+      "id": "rupavahini",
+      "name": "Rupavahini (720p)",
+      "tvg_id": "Rupavahini.lk@SD",
+      "logo": "https://i.imgur.com/vgHTfR0.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@srilankarupavahinitv/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "sai",
+      "name": "Sai TV (576p)",
+      "tvg_id": "SaiTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAI_TV/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1235/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 720
+        }
+      ]
+    },
+    {
+      "id": "sairam",
+      "name": "Sairam TV (576p)",
+      "tvg_id": "SairamTV.in@SD",
+      "logo": "",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn.pishow.tv/ott/live/1611/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 697
+        }
+      ]
+    },
+    {
+      "id": "sanaplus",
+      "name": "Sana Plus (1080p)",
+      "tvg_id": "SanaPlus.in@SD",
+      "logo": "https://i.imgur.com/N6tKUZv.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 959
+        }
+      ]
+    },
+    {
+      "id": "sana",
+      "name": "Sana TV (1080p)",
+      "tvg_id": "SanaTV.in@SD",
+      "logo": "https://i.imgur.com/CR7DGBv.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2129
+        }
+      ]
+    },
+    {
+      "id": "sankara",
+      "name": "Sankara TV (576p)",
+      "tvg_id": "SankaraTV.in@SD",
+      "logo": "https://i.imgur.com/2z0bDRD.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 970
+        }
+      ]
+    },
+    {
+      "id": "sathiyam",
+      "name": "Sathiyam TV (576p)",
+      "tvg_id": "SathiyamTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143765_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 982
+        }
+      ]
+    },
+    {
+      "id": "shakthi",
+      "name": "Shakthi TV (576p)",
+      "tvg_id": "ShakthiTV.lk@SD",
+      "logo": "https://i.imgur.com/RX6IwK8.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1010
+        }
+      ]
+    },
+    {
+      "id": "shraddha",
+      "name": "Shraddha TV (480p)",
+      "tvg_id": "ShraddhaTV.lk@SD",
+      "logo": "https://i.imgur.com/sZ3fEMi.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@shraddhatv/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://edge3-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "sirasa",
+      "name": "Sirasa TV (576p) [Geo-blocked]",
+      "tvg_id": "SirasaTV.lk@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@SirasaOfficial/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "sirippoli",
+      "name": "Sirippoli TV (576p)",
+      "tvg_id": "SirippoliTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143791_ld_h9_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 19
+        }
+      ]
+    },
+    {
+      "id": "sivantemple",
+      "name": "Sivan Temple TV (720p)",
+      "tvg_id": "SivanTempleTV.in@SD",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ohxtzi.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://yuppnimresmum.akamaized.net/120723/smil:sivantempletv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+          "headers": {},
+          "online": true,
+          "latency_ms": 73
+        }
+      ]
+    },
+    {
+      "id": "sivan",
+      "name": "Sivan TV (1080p)",
+      "tvg_id": "SivanTV.ch@SD",
+      "logo": "https://i.ibb.co/b3HG9wm/Logo-site.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 565
+        }
+      ]
+    },
+    {
+      "id": "siyatha",
+      "name": "Siyatha TV (576p)",
+      "tvg_id": "SiyathaTV.lk@SD",
+      "logo": "https://i.imgur.com/9Zc8G7i.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 487
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://www.youtube.com/@siyathatvofficial/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "sooriyan",
+      "name": "Sooriyan TV (1080p)",
+      "tvg_id": "SooriyanTV.ca@SD",
+      "logo": "https://i.ibb.co/LSyydKj/Sooriyan-TV-Tamil.jpg",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "sporttv1",
+      "name": "Sport TV1",
+      "tvg_id": "SportTV1.pt@SD",
+      "logo": "https://i.imgur.com/YWic36u.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://znty.dyndns.org:5010/hls/stv1.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "startamiltelevision",
+      "name": "Star Tamil Television (360p)",
+      "tvg_id": "StarTamilTelevision.lk@SD",
+      "logo": "https://i.imgur.com/fjHcr9z.jpg",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "starvijayuk",
+      "name": "Star Vijay UK (396p)",
+      "tvg_id": "StarVijay.in@UK",
+      "logo": "https://i.imgur.com/dZtJHAe.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 188
+        }
+      ]
+    },
+    {
+      "id": "subin",
+      "name": "Subin TV (1080p)",
+      "tvg_id": "SubinTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.galaxyott.live/live/subintv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1078
+        }
+      ]
+    },
+    {
+      "id": "suriya",
+      "name": "Suriya TV (1080p)",
+      "tvg_id": "SuriyaTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/suryatvtamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 557
+        }
+      ]
+    },
+    {
+      "id": "suriyan",
+      "name": "Suriyan TV (576p)",
+      "tvg_id": "SuriyanTV.in@SD",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1087
+        }
+      ]
+    },
+    {
+      "id": "svbc2",
+      "name": "SVBC 2 (1080p)",
+      "tvg_id": "SVBC2.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143890_ld_h9_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1138
+        }
+      ]
+    },
+    {
+      "id": "swarnavahini",
+      "name": "Swarnavahini (480p)",
+      "tvg_id": "Swarnavahini.lk@SD",
+      "logo": "https://i.imgur.com/0hnpeq9.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@swarnavahinitv/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://teledrama.ebc.lk/TTT/proxy.php",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "syrostv1",
+      "name": "Syros TV1",
+      "tvg_id": "SyrosTV1.gr",
+      "logo": "https://i.imgur.com/duXHyvN.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1204
+        }
+      ]
+    },
+    {
+      "id": "talent",
+      "name": "Talent TV (720p)",
+      "tvg_id": "TalentTV.lk@HD",
+      "logo": "https://talenttv.lk/logo-footer.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 344
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 606
+        }
+      ]
+    },
+    {
+      "id": "tamiljanam",
+      "name": "Tamil Janam (576p)",
+      "tvg_id": "TamilJanam.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 999
+        }
+      ]
+    },
+    {
+      "id": "tamilan",
+      "name": "Tamilan TV (576p)",
+      "tvg_id": "TamilanTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 962
+        }
+      ]
+    },
+    {
+      "id": "tamilvision",
+      "name": "TamilVision-TV (1080p)",
+      "tvg_id": "TamilVisionTV.ca@SD",
+      "logo": "https://i.imgur.com/DodsLuW.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.cmr24.fm/TVI/HD/chunks.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 276
+        }
+      ]
+    },
+    {
+      "id": "thalaa",
+      "name": "Thalaa TV (1080p)",
+      "tvg_id": "ThalaaTV.in@HD",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 691
+        }
+      ]
+    },
+    {
+      "id": "thanthione",
+      "name": "Thanthi One (576p)",
+      "tvg_id": "ThanthiOne.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s158791_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 956
+        }
+      ]
+    },
+    {
+      "id": "thanthi",
+      "name": "Thanthi TV (576p)",
+      "tvg_id": "ThanthiTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "thebuddhist",
+      "name": "The Buddhist (480p)",
+      "tvg_id": "TheBuddhist.lk@SD",
+      "logo": "https://i.imgur.com/DUzOKWM.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://edge3-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "thendral",
+      "name": "Thendral TV (576p)",
+      "tvg_id": "ThendralTV.in@SD",
+      "logo": "https://i.imgur.com/kQK80gB.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 748
+        }
+      ]
+    },
+    {
+      "id": "tnl",
+      "name": "TNL TV (576p) [Geo-blocked]",
+      "tvg_id": "TNLTV.lk@SD",
+      "logo": "https://i.imgur.com/UWsxPJK.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "travelxphdr",
+      "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
+      "tvg_id": "Travelxp.in@4KHDR",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "travelxp",
+      "name": "Travelxp HD (1080p) [Geo-blocked]",
+      "tvg_id": "Travelxp.in@HD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 618
+        }
+      ]
+    },
+    {
+      "id": "tunes6",
+      "name": "Tunes 6 (720p)",
+      "tvg_id": "Tunes6.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tunes_6.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.d6-pro.com/Tunes6music/live/video.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 5489
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "name": "TV 100",
+      "tvg_id": "TV100.gr",
+      "logo": "https://i.imgur.com/9rtf8OR.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://panel.gwebstream.eu:19360/tv100skg/tv100skg.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Tv 12",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/oxv08pJ.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://59d7d6f47d7fc.streamlock.net/tv12/tv12/playlist.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "http://151.236.247.171:8080/nova/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "derana",
+      "name": "TV Derana (576p) [Geo-blocked]",
+      "tvg_id": "TVDerana.lk@SD",
+      "logo": "https://i.imgur.com/vToOI2s.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@TVDeranaOfficial/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://str001.peotv.lk/ndrm/live/derana/master.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "tv1",
+      "name": "TV1",
+      "tvg_id": "TV1.bg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tv1.cloudcdn.bg/temp/livestream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 692
+        }
+      ]
+    },
+    {
+      "id": "tv1000russiankinoglobal",
+      "name": "TV1000 Russian Kino Global",
+      "tvg_id": "TV1000RussianKinoGlobal.ru@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://213.91.179.28:8000/play/a0bx",
+          "headers": {},
+          "online": true,
+          "latency_ms": 938
+        }
+      ]
+    },
+    {
+      "id": "tv13gujarati",
+      "name": "TV13 Gujarati (480p)",
+      "tvg_id": "TV13Gujarati.in@SD",
+      "logo": "https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1403
+        }
+      ]
+    },
+    {
+      "id": "tv2",
+      "name": "TV2 (Malaysia) (1080p)",
+      "tvg_id": "TV2.my@SD",
+      "logo": "https://i.imgur.com/LGEdeyJ.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2",
+          "headers": {
+            "Referer": "https://rtm-player.glueapi.io/"
+          },
+          "online": true,
+          "latency_ms": 219
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "http://141.94.193.53:80/TV2_HD/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 279
+        }
+      ]
+    },
+    {
+      "id": "ultimate",
+      "name": "Ultimate TV (1080p)",
+      "tvg_id": "UltimateTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/utvtamil.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.ottlive.co.in/utvtamil/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1757
+        }
+      ]
+    },
+    {
+      "id": "vaanavil",
+      "name": "Vaanavil TV (720p)",
+      "tvg_id": "VaanavilTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Vaanavil_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 204
+        }
+      ]
+    },
+    {
+      "id": "vasanth",
+      "name": "Vasanth TV (576p)",
+      "tvg_id": "VasanthTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s144068_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://fta.ektv.in/live/228/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          },
+          "online": true,
+          "latency_ms": 769
+        }
+      ]
+    },
+    {
+      "id": "velicham",
+      "name": "Velicham TV (576p)",
+      "tvg_id": "VelichamTV.in@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 973
+        }
+      ]
+    },
+    {
+      "id": "vendhar",
+      "name": "Vendhar TV (576p)",
+      "tvg_id": "VendharTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Vendhar_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://fta.ektv.in/live/223/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          },
+          "online": true,
+          "latency_ms": 771
+        }
+      ]
+    },
+    {
+      "id": "verbum",
+      "name": "Verbum TV (1080p)",
+      "tvg_id": "VerbumTV.lk@SD",
+      "logo": "https://i.imgur.com/YEKEaB4.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1225
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://edge3-moblive.yuppcdn.net/drm1/smil:verbumtvdrm.smil/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "vijaytakkarapac",
+      "name": "Vijay Takkar APAC (1080p)",
+      "tvg_id": "VijayTakkar.in@APAC",
+      "logo": "https://dtil.tmsimg.com/assets/s144078_ld_h15_aa.png?lock=720x540",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd",
+          "headers": {},
+          "online": true,
+          "latency_ms": 705
+        }
+      ]
+    },
+    {
+      "id": "vijutv1000",
+      "name": "viju TV1000 (576p)",
+      "tvg_id": "vijuTV1000.ru@SD",
+      "logo": "https://i.imgur.com/ZMsyjSr.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "vijutv1000action",
+      "name": "viju TV1000 action (1080p)",
+      "tvg_id": "vijuTV1000action.ru@SD",
+      "logo": "https://i.imgur.com/TMmyuzh.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2774
+        }
+      ]
+    },
+    {
+      "id": "vijutv1000russkoe",
+      "name": "viju TV1000 russkoe (1080p)",
+      "tvg_id": "vijuTV1000russkoe.ru@SD",
+      "logo": "https://i.imgur.com/Meak2y4.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2653
+        }
+      ]
+    },
+    {
+      "id": "village",
+      "name": "Village TV (1080p)",
+      "tvg_id": "VillageTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/VillageTV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.villagetv.net/villagetv/hd/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1021
+        }
+      ]
+    },
+    {
+      "id": "vinhlong1",
+      "name": "Vinh Long TV 1 (720p)",
+      "tvg_id": "VinhLongTV1.vn@SD",
+      "logo": "https://i.imgur.com/5YFsqPx.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://dethich.pw/thvl1/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1833
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "name": "Win TV (576p)",
+      "tvg_id": "WinTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Win_TV.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "wowkidztamil",
+      "name": "WOW Kidz Tamil (720p)",
+      "tvg_id": "WOWKidz.in@Tamil",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+          "headers": {},
+          "online": true,
+          "latency_ms": 207
+        }
+      ]
+    },
+    {
+      "id": "yletv1",
+      "name": "Yle TV1 Ⓖ",
+      "tvg_id": "YleTV1.fi",
+      "logo": "https://i.imgur.com/6yXZwUL.png",
+      "group": "Sri Lanka",
+      "is_sl": true,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://yletv.akamaized.net/hls/live/622365/yletv1fin/index.m3u8",
+          "headers": {},
+          "online": false,
+          "latency_ms": 99999
+        }
+      ]
+    },
+    {
+      "id": "perfil",
+      "name": "+Perfil",
+      "tvg_id": "MasPerfil.ar",
+      "logo": "https://i.imgur.com/3wZdPwN.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 470
+        }
+      ]
+    },
+    {
+      "id": "10bold",
+      "name": "10 Bold",
+      "tvg_id": "10Bold.au",
+      "logo": "https://i.imgur.com/2cq3fY1.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 285
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "10 HD",
+      "tvg_id": "10Sydney.au",
+      "logo": "https://i.imgur.com/ZjKvXPn.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1009
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://i.mjh.nz/.r/10-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1302
+        }
+      ]
+    },
+    {
+      "id": "10peach",
+      "name": "10 Peach",
+      "tvg_id": "10Peach.au",
+      "logo": "https://i.imgur.com/NlZLut8.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/10peach-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1124
+        }
+      ]
+    },
+    {
+      "id": "13cultura",
+      "name": "13 Cultura",
+      "tvg_id": "13C.cl",
+      "logo": "https://i.imgur.com/49QkKWv.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 631
+        }
+      ]
+    },
+    {
+      "id": "13entretencin",
+      "name": "13 Entretención",
+      "tvg_id": "13E.cl",
+      "logo": "https://i.imgur.com/1vTno0m.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 669
+        }
+      ]
+    },
+    {
+      "id": "13kids",
+      "name": "13 Kids",
+      "tvg_id": "13Kids.cl",
+      "logo": "https://i.imgur.com/m6y9AMe.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 703
+        }
+      ]
+    },
+    {
+      "id": "13prime",
+      "name": "13 Prime",
+      "tvg_id": "13P.cl",
+      "logo": "https://i.imgur.com/YwDFNxs.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 884
+        }
+      ]
+    },
+    {
+      "id": "13realities",
+      "name": "13 Realities",
+      "tvg_id": "13Realities.cl",
+      "logo": "https://i.imgur.com/p1Qpljw.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 660
+        }
+      ]
+    },
+    {
+      "id": "13teleseries",
+      "name": "13 Teleseries",
+      "tvg_id": "13T.cl",
+      "logo": "https://i.imgur.com/aJMBnse.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 640
+        }
+      ]
+    },
+    {
+      "id": "1mus",
+      "name": "1Mus",
+      "tvg_id": "FirstMusicChannel.by",
+      "logo": "https://i.imgur.com/PozF9MT.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://hz1.teleport.cc/HLS/HD.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 320
+        }
+      ]
+    },
+    {
+      "id": "24horas",
+      "name": "24 horas",
+      "tvg_id": "24Horas.cl",
+      "logo": "https://i.imgur.com/0rF6Kub.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://186.33.57.100:8000/play/a2sy/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 218
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 601
+        }
+      ]
+    },
+    {
+      "id": "7flix",
+      "name": "7flix",
+      "tvg_id": "7flix.au",
+      "logo": "https://i.imgur.com/6iIYCyC.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/7flix-syd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1012
+        }
+      ]
+    },
+    {
+      "id": "7mate",
+      "name": "7mate",
+      "tvg_id": "7mate.au",
+      "logo": "https://i.imgur.com/zpr12HP.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/7mate-syd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1059
+        }
+      ]
+    },
+    {
+      "id": "7two",
+      "name": "7two",
+      "tvg_id": "7two.au",
+      "logo": "https://i.imgur.com/6pyIg02.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/7two-syd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1052
+        }
+      ]
+    },
+    {
+      "id": "88stereo",
+      "name": "88 Stereo",
+      "tvg_id": "88stereo.cr",
+      "logo": "http://www.88stereo.com/wp-content/uploads/2017/05/88Stereo-logoweb.png",
+      "group": "Costa Rica",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 587
+        }
+      ]
+    },
+    {
+      "id": "9gem",
+      "name": "9Gem Ⓖ",
+      "tvg_id": "9Gem.au",
+      "logo": "https://i.imgur.com/sWmE1kq.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/gem-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 828
+        }
+      ]
+    },
+    {
+      "id": "9go",
+      "name": "9Go! Ⓖ",
+      "tvg_id": "9Go.au",
+      "logo": "https://i.imgur.com/1CFGu5O.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/go-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1319
+        }
+      ]
+    },
+    {
+      "id": "9life",
+      "name": "9Life Ⓖ",
+      "tvg_id": "9Life.au",
+      "logo": "https://i.imgur.com/ZCUiqlL.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/life-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1233
+        }
+      ]
+    },
+    {
+      "id": "9rush",
+      "name": "9Rush Ⓖ",
+      "tvg_id": "9Rush.au",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/c/c2/Logo_of_9RUSH.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/rush-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 688
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "name": "A24 Ⓨ",
+      "tvg_id": "A24.ar",
+      "logo": "https://i.imgur.com/OdhF7ym.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/A24com/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "abc",
+      "name": "ABC",
+      "tvg_id": "ABCTV.au",
+      "logo": "https://i.imgur.com/5CVl5EF.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://c.mjh.nz/abc-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 726
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://www.youtube.com/user/canalabctv/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "abckids",
+      "name": "ABC Kids",
+      "tvg_id": "ABCKids.au",
+      "logo": "https://i.imgur.com/GWDRR1t.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://c.mjh.nz/abc-kids.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 401
+        }
+      ]
+    },
+    {
+      "id": "abcme",
+      "name": "ABC Me",
+      "tvg_id": "ABCMe.au",
+      "logo": "https://i.imgur.com/gBh54wY.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://c.mjh.nz/abc-me.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 974
+        }
+      ]
+    },
+    {
+      "id": "abcnews",
+      "name": "ABC News",
+      "tvg_id": "ABCNews.au",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://c.mjh.nz/abc-news.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 292
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 268
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 517
+        }
+      ]
+    },
+    {
+      "id": "abcnewsalbania",
+      "name": "ABC News Albania Ⓣ",
+      "tvg_id": "ABCNewsAlbania.al",
+      "logo": "https://i.imgur.com/aObcudw.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.twitch.tv/abcnewsal",
+          "headers": {},
+          "online": true,
+          "latency_ms": 193
+        }
+      ]
+    },
+    {
+      "id": "albkanalemusic",
+      "name": "AlbKanale Music TV Ⓢ",
+      "tvg_id": "AlbKanaleMusicTV.al",
+      "logo": "https://i.imgur.com/JdKxscs.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://albportal.net/albkanalemusic.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 620
+        }
+      ]
+    },
+    {
+      "id": "amrica",
+      "name": "América",
+      "tvg_id": "AmericaTV.ar",
+      "logo": "https://i.imgur.com/Jt7dOQm.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 560
+        }
+      ]
+    },
+    {
+      "id": "andorra",
+      "name": "Andorra TV",
+      "tvg_id": "AndorraTV.ad",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png",
+      "group": "Andorra",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 564
+        }
+      ]
+    },
+    {
+      "id": "argentina12",
+      "name": "Argentina 12 Ⓨ",
+      "tvg_id": "Argentina12.ar",
+      "logo": "https://i.imgur.com/atGKPhi.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/IPNoticiasEnVivo/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "azstartv",
+      "name": "AzStarTV",
+      "tvg_id": "AzStarTV.ca",
+      "logo": "https://i.imgur.com/di3XX5L.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1624
+        }
+      ]
+    },
+    {
+      "id": "aztv",
+      "name": "AZTV Ⓢ",
+      "tvg_id": "AZTV.az",
+      "logo": "https://i.imgur.com/snBMMeH.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://str.yodacdn.net/azertv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1243
+        }
+      ]
+    },
+    {
+      "id": "baku",
+      "name": "Baku TV",
+      "tvg_id": "BakuTV.az",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Baku_TV_%282018%29.png/500px-Baku_TV_%282018%29.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 712
+        }
+      ]
+    },
+    {
+      "id": "barricada",
+      "name": "Barricada TV",
+      "tvg_id": "BarricadaTV.ar",
+      "logo": "https://www.barricadatv.org/?p=23082",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/channel/UC6YundoLrEuBJaPp_oEPWaA/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "belarus4vitebsk",
+      "name": "Belarus 4 Vitebsk Ⓢ",
+      "tvg_id": "Belarus4Vitebsk.by",
+      "logo": "https://i.imgur.com/TW6Ap71.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1222
+        }
+      ]
+    },
+    {
+      "id": "belros",
+      "name": "Belros Ⓢ",
+      "tvg_id": "BelRos.ru",
+      "logo": "https://i.imgur.com/HWqxjGl.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live2.mediacdn.ru/sr1/tro/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1156
+        }
+      ]
+    },
+    {
+      "id": "biobio",
+      "name": "Bio Bio TV",
+      "tvg_id": "biobiochile.cl",
+      "logo": "https://i.imgur.com/wrRufts.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 657
+        }
+      ]
+    },
+    {
+      "id": "bnt1",
+      "name": "BNT1",
+      "tvg_id": "BNT1.bg",
+      "logo": "https://i.imgur.com/7JU9b5j.png",
+      "group": "Bulgaria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://shift03.isp.bg/BNT1_HD/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1184
+        }
+      ]
+    },
+    {
+      "id": "bnt3",
+      "name": "BNT3",
+      "tvg_id": "BNT3.bg",
+      "logo": "https://i.imgur.com/pPpSJ4u.png",
+      "group": "Bulgaria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://shift03.isp.bg/BNT3_HD/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1024
+        }
+      ]
+    },
+    {
+      "id": "bnt4",
+      "name": "BNT4",
+      "tvg_id": "BNT4.bg",
+      "logo": "https://i.imgur.com/Lw8b3yu.png",
+      "group": "Bulgaria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://shift03.isp.bg/BNT4_HD/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 795
+        }
+      ]
+    },
+    {
+      "id": "bx1",
+      "name": "BX1",
+      "tvg_id": "BX1.be",
+      "logo": "https://i.imgur.com/YjKqWru.png",
+      "group": "Belgium",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://59959724487e3.streamlock.net/stream/live/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 839
+        }
+      ]
+    },
+    {
+      "id": "c31melbourne",
+      "name": "C31 Melbourne",
+      "tvg_id": "C31Melbourne.au",
+      "logo": "https://i.imgur.com/dXwkFei.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 520
+        }
+      ]
+    },
+    {
+      "id": "c5n",
+      "name": "C5N Ⓨ",
+      "tvg_id": "C5N.ar",
+      "logo": "https://i.imgur.com/E3pamA5.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/c5n/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "canal1",
+      "name": "Canal 1",
+      "tvg_id": "Canal1.cr",
+      "logo": "https://cloudfront-us-east-1.images.arcpublishing.com/gruponacion/2XI5OC6MQZFXXBDGMRRDOZSL2Q.jpg",
+      "group": "Costa Rica",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 605
+        }
+      ]
+    },
+    {
+      "id": "canal13",
+      "name": "Canal 13",
+      "tvg_id": "Canal13.cl",
+      "logo": "https://i.imgur.com/JIo1HBs.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://redirector.dps.live/hls/13cl/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1105
+        }
+      ]
+    },
+    {
+      "id": "canal26",
+      "name": "Canal 26",
+      "tvg_id": "Canal26.ar",
+      "logo": "https://i.imgur.com/5pAaVih.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 714
+        }
+      ]
+    },
+    {
+      "id": "canal8",
+      "name": "Canal 8",
+      "tvg_id": "Canal8.cr",
+      "logo": "https://platform-static.cdn.mdstrm.com/player/logo/5efe501c21d05a0722152f6d.png",
+      "group": "Costa Rica",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 101
+        }
+      ]
+    },
+    {
+      "id": "cctv1",
+      "name": "CCTV-1 综合",
+      "tvg_id": "CCTV1.cn",
+      "logo": "https://i.imgur.com/uHU6Vc0.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 201
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 993
+        }
+      ]
+    },
+    {
+      "id": "cctv10",
+      "name": "CCTV-10 科教",
+      "tvg_id": "CCTV10.cn",
+      "logo": "https://i.imgur.com/W8JNs1s.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 207
+        }
+      ]
+    },
+    {
+      "id": "cctv11",
+      "name": "CCTV-11 戏曲",
+      "tvg_id": "CCTV11.cn",
+      "logo": "https://i.imgur.com/0MeegZK.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 227
+        }
+      ]
+    },
+    {
+      "id": "cctv12",
+      "name": "CCTV-12 社会与法",
+      "tvg_id": "CCTV12.cn",
+      "logo": "https://i.imgur.com/gZNwF1a.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 207
+        }
+      ]
+    },
+    {
+      "id": "cctv13",
+      "name": "CCTV-13 新闻",
+      "tvg_id": "CCTV13.cn",
+      "logo": "https://i.imgur.com/pPO8uJN.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 202
+        }
+      ]
+    },
+    {
+      "id": "cctv14",
+      "name": "CCTV-14 少儿",
+      "tvg_id": "CCTV14.cn",
+      "logo": "https://i.imgur.com/SORrhtE.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 202
+        }
+      ]
+    },
+    {
+      "id": "cctv15",
+      "name": "CCTV-15 音乐",
+      "tvg_id": "CCTV15.cn",
+      "logo": "https://i.imgur.com/V9I1ZyB.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 225
+        }
+      ]
+    },
+    {
+      "id": "cctv17",
+      "name": "CCTV-17 农业农村",
+      "tvg_id": "CCTV17.cn",
+      "logo": "https://i.imgur.com/XMsoHut.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1003
+        }
+      ]
+    },
+    {
+      "id": "cctv2",
+      "name": "CCTV-2 财经",
+      "tvg_id": "CCTV2.cn",
+      "logo": "https://i.imgur.com/6C9JEYt.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 200
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 880
+        }
+      ]
+    },
+    {
+      "id": "cctv3",
+      "name": "CCTV-3 综艺",
+      "tvg_id": "CCTV3.cn",
+      "logo": "https://i.imgur.com/Mh1N35D.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 205
+        }
+      ]
+    },
+    {
+      "id": "cctv4",
+      "name": "CCTV-4 中文国际（亚）",
+      "tvg_id": "CCTV4Asia.cn",
+      "logo": "https://i.imgur.com/ovUSVEQ.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 197
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 621
+        }
+      ]
+    },
+    {
+      "id": "cctv6",
+      "name": "CCTV-6 电影",
+      "tvg_id": "CCTV6.cn",
+      "logo": "https://i.imgur.com/SsPN5I3.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://69.30.245.50/live/cctv6.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 235
+        }
+      ]
+    },
+    {
+      "id": "cctv7",
+      "name": "CCTV-7 国防军事",
+      "tvg_id": "CCTV7.cn",
+      "logo": "https://i.imgur.com/GhXlUpM.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 217
+        }
+      ]
+    },
+    {
+      "id": "cctv8",
+      "name": "CCTV-8 电视剧",
+      "tvg_id": "CCTV8.cn",
+      "logo": "https://i.imgur.com/Qg1opg9.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 225
+        }
+      ]
+    },
+    {
+      "id": "cctv9",
+      "name": "CCTV-9 纪录",
+      "tvg_id": "CCTV9.cn",
+      "logo": "https://i.imgur.com/Ruyzhu5.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 204
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "name": "City TV Ⓢ",
+      "tvg_id": "City.bg",
+      "logo": "https://i.imgur.com/BjRTbrU.png",
+      "group": "Bulgaria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tv.city.bg/play/tshls/citytv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 573
+        }
+      ]
+    },
+    {
+      "id": "cmc",
+      "name": "CMC TV",
+      "tvg_id": "CMCTV.hr",
+      "logo": "https://i.imgur.com/Fh2vawT.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.cmctv.hr:49998/cmc/live.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 679
+        }
+      ]
+    },
+    {
+      "id": "cna",
+      "name": "CNA",
+      "tvg_id": "CNA.al",
+      "logo": "https://i.imgur.com/X3ukD5t.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 248
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://live1.mediadesk.al/cnatvlive.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 672
+        }
+      ]
+    },
+    {
+      "id": "cnnprimanews",
+      "name": "CNN Prima News",
+      "tvg_id": "CNNPrimaNews.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 301
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1434
+        }
+      ]
+    },
+    {
+      "id": "combrasil",
+      "name": "COM Brasil",
+      "tvg_id": "COMBrasil.br",
+      "logo": "https://i.imgur.com/c8ztQnF.png",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1007
+        }
+      ]
+    },
+    {
+      "id": "comarca",
+      "name": "Comarca TV",
+      "tvg_id": "ComarcaTV.ar",
+      "logo": "http://directostv.teleame.com/wp-content/uploads/2020/10/Comarca-TV-en-vivo-Online.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/ComarcaTV/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "crnica",
+      "name": "Crónica TV Ⓨ",
+      "tvg_id": "CronicaTV.ar",
+      "logo": "https://i.imgur.com/k2Ku8Ib.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/cronicatv/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "ctvnews",
+      "name": "CTV News Ⓨ",
+      "tvg_id": "CTVNewsChannel.ca",
+      "logo": "https://i.imgur.com/T3oBeiX.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/CTVNews/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://www.youtube.com/watch?v=TCnaIE_SAtM",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "eldestape",
+      "name": "El Destape Ⓨ",
+      "tvg_id": "ElDestape.ar",
+      "logo": "https://yt3.ggpht.com/a-/AAuE7mAuXDwiY8UPwtAHrGXTXkAxBjdRqws2MJIN2A=s900-mo-c-c0xffffffff-rj-k-no",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/eldestapetv/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "elpingino",
+      "name": "El Pingüino TV",
+      "tvg_id": "ElPinguinoTV.cl",
+      "logo": "https://i.imgur.com/ohXs2NV.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 912
+        }
+      ]
+    },
+    {
+      "id": "eltrece",
+      "name": "El Trece",
+      "tvg_id": "ElTrece.ar",
+      "logo": "https://i.imgur.com/ZK7AQFg.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 639
+        }
+      ]
+    },
+    {
+      "id": "encuentro",
+      "name": "Encuentro Ⓨ Ⓖ",
+      "tvg_id": "Encuentro.ar",
+      "logo": "https://i.imgur.com/IyP2UIx.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/user/encuentro/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "euronewsalbania",
+      "name": "Euronews Albania Ⓨ",
+      "tvg_id": "EuronewsAlbania.al",
+      "logo": "https://i.imgur.com/Skf6vdi.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@EuronewsAlbania/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "euronewsbulgaria",
+      "name": "Euronews Bulgaria Ⓨ",
+      "tvg_id": "EuroNewsBulgaria.bg",
+      "logo": "https://i.imgur.com/RrQVoOg.png",
+      "group": "Bulgaria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://213.91.179.28:8000/play/a05e",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+          },
+          "online": true,
+          "latency_ms": 1030
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://www.youtube.com/channel/UCU1i6qBMjY9El6q5L2OK8hA/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "fztv1news",
+      "name": "FZTV-1 News 新闻综合频道",
+      "tvg_id": "FZTV1.cn",
+      "logo": "https://i.imgur.com/QvBxGw3.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2249
+        }
+      ]
+    },
+    {
+      "id": "fztv3lifestyle",
+      "name": "FZTV-3 Lifestyle Channel 生活频道",
+      "tvg_id": "FZTV3.cn",
+      "logo": "https://i.imgur.com/jt7CWDT.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1964
+        }
+      ]
+    },
+    {
+      "id": "fztv4children",
+      "name": "FZTV-4 Children 少儿频道",
+      "tvg_id": "FZTVkids.cn",
+      "logo": "https://i.imgur.com/J4WtNTX.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2061
+        }
+      ]
+    },
+    {
+      "id": "globalnews",
+      "name": "Global News",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/IpfmG93.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 63
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 241
+        }
+      ]
+    },
+    {
+      "id": "globalnewssaskatoon",
+      "name": "Global News Saskatoon",
+      "tvg_id": "CFSKDT.ca",
+      "logo": "https://i.imgur.com/IpfmG93.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 921
+        }
+      ]
+    },
+    {
+      "id": "globalnewswinnipeg",
+      "name": "Global News Winnipeg",
+      "tvg_id": "CKNDDT.ca",
+      "logo": "https://i.imgur.com/IpfmG93.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://jmp2.uk/plu-62cc0120880c890007191016.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 231
+        }
+      ]
+    },
+    {
+      "id": "hrt4",
+      "name": "HRT 4 Ⓨ",
+      "tvg_id": "HRT4.hr",
+      "logo": "https://i.imgur.com/VcNrY0m.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@HRT_vijesti/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "icimontreal",
+      "name": "ICI Montreal",
+      "tvg_id": "CBFTDT.ca",
+      "logo": "https://i.imgur.com/Z1b2TJD.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 129
+        }
+      ]
+    },
+    {
+      "id": "icirdi",
+      "name": "ICI RDI",
+      "tvg_id": "IciRDI.ca",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/500px-ICI_RDI_logo.svg.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 431
+        }
+      ]
+    },
+    {
+      "id": "icitl",
+      "name": "ICI Télé HD Ⓖ",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/HsSi3NV.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 444
+        }
+      ]
+    },
+    {
+      "id": "kanals",
+      "name": "Kanal S",
+      "tvg_id": "KanalS.az",
+      "logo": "https://i.imgur.com/W0JBoSQ.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1211
+        }
+      ]
+    },
+    {
+      "id": "libertas",
+      "name": "Libertas TV",
+      "tvg_id": "LibertasTV.hr",
+      "logo": "https://i.imgur.com/4R4fhbd.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 864
+        }
+      ]
+    },
+    {
+      "id": "ln",
+      "name": "LN+ Ⓨ",
+      "tvg_id": "LaNacionPlus.ar",
+      "logo": "https://i.imgur.com/vJYzGt1.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/LaNacionMas/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Mega",
+      "tvg_id": "Mega.cl",
+      "logo": "https://i.imgur.com/CYdWSDb.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 806
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1291
+        }
+      ]
+    },
+    {
+      "id": "mega2",
+      "name": "Mega 2",
+      "tvg_id": "Mega2.cl",
+      "logo": "https://i.imgur.com/c1ME00r.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 123
+        }
+      ]
+    },
+    {
+      "id": "meganoticias",
+      "name": "Meganoticias",
+      "tvg_id": "MeganoticiasAhora.cl",
+      "logo": "https://i.imgur.com/JCVEqTc.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 121
+        }
+      ]
+    },
+    {
+      "id": "mtvazerbaijan",
+      "name": "MTV Azerbaijan Ⓢ Ⓨ",
+      "tvg_id": "MTVAzerbaijan.az",
+      "logo": "https://i.imgur.com/lSBMeBU.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@MTVAzerbaijan/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "muz",
+      "name": "Muz TV Ⓨ",
+      "tvg_id": "MuzTV.az",
+      "logo": "https://i.imgur.com/CjySP1V.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/channel/UCgHYcHd2SuX0ees5q0OWicQ/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "mdniyyt",
+      "name": "Mədəniyyət TV Ⓢ",
+      "tvg_id": "MedeniyyetTV.az",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/M%C9%99d%C9%99niyy%C9%99t_TV_logo.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://str.yodacdn.net/medeniyyettele/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 874
+        }
+      ]
+    },
+    {
+      "id": "n1bosnaihercegovina",
+      "name": "N1 Bosna i Hercegovina",
+      "tvg_id": "N1BosniaHerzegovina.ba",
+      "logo": "https://i.imgur.com/72oMSWz.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1504
+        }
+      ]
+    },
+    {
+      "id": "n1hrvatska",
+      "name": "N1 Hrvatska",
+      "tvg_id": "N1.hr",
+      "logo": "https://i.imgur.com/qcD1OOZ.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1470
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "name": "Net TV",
+      "tvg_id": "NETTV.ar",
+      "logo": "https://i.imgur.com/EWmshtx.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 406
+        }
+      ]
+    },
+    {
+      "id": "news24",
+      "name": "News 24 Ⓢ",
+      "tvg_id": "News24.al",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 466
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 293
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://stream.ottlive.co.in/news24/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 349
+        }
+      ]
+    },
+    {
+      "id": "newsmaxbalkans",
+      "name": "Newsmax Balkans",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/BXFPz8c.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 687
+        }
+      ]
+    },
+    {
+      "id": "nine",
+      "name": "Nine",
+      "tvg_id": "NineNetwork.au",
+      "logo": "https://i.imgur.com/SMXwfr5.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/channel-9-nsw.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1157
+        }
+      ]
+    },
+    {
+      "id": "novaaction",
+      "name": "Nova Action",
+      "tvg_id": "NovaAction.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1277
+        }
+      ]
+    },
+    {
+      "id": "novacinema",
+      "name": "Nova Cinema",
+      "tvg_id": "NovaCinema.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema",
+          "headers": {},
+          "online": true,
+          "latency_ms": 985
+        }
+      ]
+    },
+    {
+      "id": "novafun",
+      "name": "Nova Fun",
+      "tvg_id": "NovaFun.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1270
+        }
+      ]
+    },
+    {
+      "id": "novagold",
+      "name": "Nova Gold",
+      "tvg_id": "NovaGold.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1299
+        }
+      ]
+    },
+    {
+      "id": "novalady",
+      "name": "Nova Lady",
+      "tvg_id": "NovaLady.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1963
+        }
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Nova TV",
+      "tvg_id": "NovaTV.hr",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/500px-Nova_TV_Croatia_logo.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.agatin.hr:3727/live/tvnovalive.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1247
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=Nova",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1457
+        }
+      ]
+    },
+    {
+      "id": "ntv",
+      "name": "NTV",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/b8W3Aah.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 310
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1100
+        }
+      ]
+    },
+    {
+      "id": "oe24",
+      "name": "oe24",
+      "tvg_id": "Oe24TV.at",
+      "logo": "https://i.imgur.com/8UTkcPn.png",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1082
+        }
+      ]
+    },
+    {
+      "id": "oranews",
+      "name": "Ora News",
+      "tvg_id": "OraNews.al",
+      "logo": "https://i.imgur.com/ILZY5bJ.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live1.mediadesk.al/oranews.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 670
+        }
+      ]
+    },
+    {
+      "id": "orfiii",
+      "name": "ORF III Ⓖ",
+      "tvg_id": "ORFIII.at",
+      "logo": "https://i.imgur.com/6BuiUE7.png",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1581
+        }
+      ]
+    },
+    {
+      "id": "osjekatelevizija",
+      "name": "Osječka televizija (OSTV) Ⓢ",
+      "tvg_id": "OSTV.hr",
+      "logo": "https://i.imgur.com/o9JgEyG.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.osjecka.com/live/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2999
+        }
+      ]
+    },
+    {
+      "id": "pakapaka",
+      "name": "Pakapaka Ⓨ Ⓖ",
+      "tvg_id": "Pakapaka.ar",
+      "logo": "https://i.imgur.com/Q4zaCuM.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/user/CanalPakapaka/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "pervyymuzykalnyyby",
+      "name": "Pervyy Muzykal'nyy BY Ⓢ",
+      "tvg_id": "FirstMusicChannel.by",
+      "logo": "https://i.imgur.com/7tFiG6S.jpg",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://rtmp.one.by:1200",
+          "headers": {},
+          "online": true,
+          "latency_ms": 521
+        }
+      ]
+    },
+    {
+      "id": "plavavinkovaka",
+      "name": "Plava Vinkovačka",
+      "tvg_id": "PlavaVinkovacka.hr",
+      "logo": "https://i.imgur.com/WJJNtQ3.jpg",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://edge2.livebroadcastsolutions.com/hls/stream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 592
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "name": "R9",
+      "tvg_id": "R9.at",
+      "logo": "https://i.imgur.com/2fxVYsL.jpg",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 970
+        }
+      ]
+    },
+    {
+      "id": "rbc",
+      "name": "RBC Ⓨ",
+      "tvg_id": "RBC.br",
+      "logo": "https://portal.rbc1.com.br/public/portal/img/layout/logorbc.png",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/watch?v=oUdd3CsxYaE",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "name": "Real TV Ⓨ",
+      "tvg_id": "RealTV.az",
+      "logo": "https://i.imgur.com/e2KFL0R.png",
+      "group": "Azerbaijan",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/channel/UCjpoTfA8TXO6QfAWiAB67eA/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "recordnews",
+      "name": "Record News",
+      "tvg_id": "RecordNews.br",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 184
+        }
+      ]
+    },
+    {
+      "id": "redebrasil",
+      "name": "Rede Brasil",
+      "tvg_id": "RedeBrasil.br",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 784
+        }
+      ]
+    },
+    {
+      "id": "riksat",
+      "name": "RIK Sat",
+      "tvg_id": "RIKSat.cy",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_RIK_Sat_2017.svg/500px-Logo_RIK_Sat_2017.svg.png",
+      "group": "Cyprus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 975
+        }
+      ]
+    },
+    {
+      "id": "rtv",
+      "name": "RTV",
+      "tvg_id": "RTV.at",
+      "logo": "https://i.imgur.com/oD7GQxT.png",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://iptv.rtv-ooe.at/stream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 778
+        }
+      ]
+    },
+    {
+      "id": "rtvbn",
+      "name": "RTV BN",
+      "tvg_id": "BNTV.ba",
+      "logo": "https://i.imgur.com/DUBvfWb.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 452
+        }
+      ]
+    },
+    {
+      "id": "rtvhb",
+      "name": "RTV HB Ⓢ",
+      "tvg_id": "RTVHB.ba",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/6/60/Logo_of_TV_Herceg-Bosne.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 697
+        }
+      ]
+    },
+    {
+      "id": "rtvze",
+      "name": "RTV ZE Ⓢ",
+      "tvg_id": "RTVZenica.ba",
+      "logo": "https://i.imgur.com/TKUaflB.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.rtvze.ba/live/123/123.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 942
+        }
+      ]
+    },
+    {
+      "id": "savoirmdia",
+      "name": "Savoir Média",
+      "tvg_id": "CFTUDT.ca",
+      "logo": "https://i.imgur.com/pa4wOVY.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://hls.savoir.media/live/stream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 588
+        }
+      ]
+    },
+    {
+      "id": "sbs",
+      "name": "SBS Ⓖ",
+      "tvg_id": "SBSTV.au",
+      "logo": "https://i.imgur.com/GBl1ynA.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://allanf181.github.io/adaptive-streams/streams/kr/SBSTV.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 115
+        }
+      ]
+    },
+    {
+      "id": "sbt",
+      "name": "SBT Ⓨ",
+      "tvg_id": "SBTNacional.br",
+      "logo": "https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/watch?v=ABVQXgr2LW4",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "sbtv",
+      "name": "SBTV",
+      "tvg_id": "SBTV.hr",
+      "logo": "https://i.imgur.com/MIampxZ.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.leveex.hr/hls/live.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1047
+        }
+      ]
+    },
+    {
+      "id": "servus",
+      "name": "Servus TV Ⓖ",
+      "tvg_id": "ServusTVOsterreich.at",
+      "logo": "https://i.imgur.com/zDWhSxq.png",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rbmn-live.akamaized.net/hls/live/2002825/geoSTVATweb/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1819
+        }
+      ]
+    },
+    {
+      "id": "seven",
+      "name": "Seven",
+      "tvg_id": "SevenNetwork.au",
+      "logo": "https://i.imgur.com/6zwKJaa.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://i.mjh.nz/.r/seven-syd.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1271
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://cdn4.skygo.mn/live/disk1/TV7/HLS-FTA/TV7.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1697
+        }
+      ]
+    },
+    {
+      "id": "solotv",
+      "name": "SoloTV",
+      "tvg_id": "SoloTV.cl",
+      "logo": "https://i.imgur.com/Ad2ueID.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.making.cl/memfs/ee909361-73e9-4e74-8391-5f1b0b8006c2.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 319
+        }
+      ]
+    },
+    {
+      "id": "supertv",
+      "name": "SuperTV",
+      "tvg_id": "SuperTV.ba",
+      "logo": "https://i.imgur.com/XYWgd3E.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 882
+        }
+      ]
+    },
+    {
+      "id": "syri",
+      "name": "Syri",
+      "tvg_id": "Syri.al",
+      "logo": "https://i.imgur.com/4zVyj1M.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream.syritv.al/live/syritv/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 8604
+        }
+      ]
+    },
+    {
+      "id": "t13envivo",
+      "name": "T13 en vivo",
+      "tvg_id": "T13.cl",
+      "logo": "https://i.imgur.com/3CEijac.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 693
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://redirector.dps.live/hls/t13/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 842
+        }
+      ]
+    },
+    {
+      "id": "telemax",
+      "name": "Telemax",
+      "tvg_id": "Telemax.ar",
+      "logo": "https://i.imgur.com/gfX0hdB.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 656
+        }
+      ]
+    },
+    {
+      "id": "televisinpblica",
+      "name": "Televisión Pública Ⓨ",
+      "tvg_id": "TVPublica.ar",
+      "logo": "https://i.imgur.com/4hYYpiu.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/user/TVPublicaArgentina/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "televizija5",
+      "name": "Televizija 5",
+      "tvg_id": "Televizija5.ba",
+      "logo": "https://i.imgur.com/znpvJys.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://balkanmedia.dynu.net/hls/tv5web.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 773
+        }
+      ]
+    },
+    {
+      "id": "televizijarepublikesrpske",
+      "name": "Televizija Republike Srpske (RTRS)",
+      "tvg_id": "RTRSTV.ba",
+      "logo": "https://i.imgur.com/2Sgs5gM.png",
+      "group": "Bosnia and Herzegovina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://parh.rtrs.tv/tv/live/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 915
+        }
+      ]
+    },
+    {
+      "id": "televizijaslavonijeibaranje",
+      "name": "Televizija Slavonije i Baranje (STV)",
+      "tvg_id": "STV.hr",
+      "logo": "https://upload.wikimedia.org/wikipedia/hr/0/04/STV.PNG",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://89.201.163.244:8080/hls/hdmi.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 303
+        }
+      ]
+    },
+    {
+      "id": "tirol",
+      "name": "Tirol TV Ⓖ",
+      "tvg_id": "TirolTV.at",
+      "logo": "https://i.imgur.com/1E7Nflo.jpg",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 722
+        }
+      ]
+    },
+    {
+      "id": "tn",
+      "name": "TN Live",
+      "tvg_id": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=Nova%20TN%20Live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2240
+        }
+      ]
+    },
+    {
+      "id": "tntodonoticias",
+      "name": "TN Todo Noticias Ⓨ",
+      "tvg_id": "TodoNoticias.ar",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/250px-TN_todo_noticias_logo.svg.png",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/c/todonoticias/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "topnews",
+      "name": "Top News Ⓣ",
+      "tvg_id": "TopNews.al",
+      "logo": "https://i.imgur.com/tBAXkOW.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.twitch.tv/topnewsal",
+          "headers": {},
+          "online": true,
+          "latency_ms": 114
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://live.topnews.co.th/hls/topnews_a_720.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1589
+        }
+      ]
+    },
+    {
+      "id": "toronto360",
+      "name": "Toronto 360 TV",
+      "tvg_id": "Toronto360.tv",
+      "logo": "https://i.imgur.com/PkWndsv.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 257
+        }
+      ]
+    },
+    {
+      "id": "tropoja",
+      "name": "Tropoja",
+      "tvg_id": "TropojaTelevizion.al",
+      "logo": "https://i.imgur.com/D3hNOVS.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 997
+        }
+      ]
+    },
+    {
+      "id": "2020",
+      "name": "TV 2020 Ⓨ",
+      "tvg_id": "TV2020.cy",
+      "logo": "https://i.imgur.com/rtfsNdd.png",
+      "group": "Cyprus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/@TV2020KIBRIS/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "7albania",
+      "name": "TV 7 Albania",
+      "tvg_id": "TV7Albania.al",
+      "logo": "https://i.imgur.com/k9WqPLZ.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 276
+        }
+      ]
+    },
+    {
+      "id": "bricschinese",
+      "name": "TV BRICS Chinese",
+      "tvg_id": "TVBRICSChinese.cn",
+      "logo": "https://i.imgur.com/896132Z.png",
+      "group": "China",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1773
+        }
+      ]
+    },
+    {
+      "id": "cultura",
+      "name": "TV Cultura",
+      "tvg_id": "TVCultura.br",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1490
+        }
+      ]
+    },
+    {
+      "id": "cmara",
+      "name": "TV Câmara",
+      "tvg_id": "TVCamara.br",
+      "logo": "https://i.imgur.com/UpV2PRk.png",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 2099
+        }
+      ]
+    },
+    {
+      "id": "jadran",
+      "name": "TV Jadran",
+      "tvg_id": "TVJadran.hr",
+      "logo": "https://upload.wikimedia.org/wikipedia/hr/9/9a/Tv_jadran_logo.png",
+      "group": "Croatia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1268
+        }
+      ]
+    },
+    {
+      "id": "tv",
+      "name": "TV+",
+      "tvg_id": "TVPlus.cl",
+      "logo": "https://i.imgur.com/NtuZIEJ.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 787
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 978
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1093
+        }
+      ]
+    },
+    {
+      "id": "tva",
+      "name": "TVA Ⓖ",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/1GR8Szn.png",
+      "group": "Canada",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://hls.cdn.ua/tva.ua_live/livestream/chunklist_.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 964
+        }
+      ]
+    },
+    {
+      "id": "tvers",
+      "name": "TVE RS",
+      "tvg_id": "TVERS.br",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png",
+      "group": "Brazil",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1337
+        }
+      ]
+    },
+    {
+      "id": "tvn3",
+      "name": "TVN 3",
+      "tvg_id": "TVN3.cl",
+      "logo": "https://i.imgur.com/84lWqRi.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 261
+        }
+      ]
+    },
+    {
+      "id": "tvsn",
+      "name": "TVSN",
+      "tvg_id": "TVSN.au",
+      "logo": "https://i.imgur.com/p3QCBOo.png",
+      "group": "Australia",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 546
+        }
+      ]
+    },
+    {
+      "id": "tltchad",
+      "name": "Télé Tchad Ⓢ",
+      "tvg_id": "TeleTchad.td",
+      "logo": "https://upload.wikimedia.org/wikipedia/fr/b/b6/Logo_T%C3%A9l%C3%A9_Tchad.png",
+      "group": "Chad",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 657
+        }
+      ]
+    },
+    {
+      "id": "ucvtelevisin",
+      "name": "UCV Televisión",
+      "tvg_id": "UCVTV.cl",
+      "logo": "https://i.imgur.com/2VL4Pts.png",
+      "group": "Chile",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://unlimited1-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 953
+        }
+      ]
+    },
+    {
+      "id": "urbanatev",
+      "name": "Urbana Tevé",
+      "tvg_id": "UrbanaTeve.ar",
+      "logo": "https://yt3.ggpht.com/ytc/AKedOLQLeFMWMeoumi-o24ohLPXSEdNL5-oJ9W5oP5KnnA=s900-c-k-c0x00ffffff-no-rj",
+      "group": "Argentina",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://www.youtube.com/channel/UCTnbbQUGmWEKeCq9wWoyN0g/live",
+          "headers": {},
+          "online": true,
+          "latency_ms": 9999
+        }
+      ]
+    },
+    {
+      "id": "vizionplus",
+      "name": "Vizion Plus",
+      "tvg_id": "VizionPlus.al",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png",
+      "group": "Albania",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1034
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "name": "W24",
+      "tvg_id": "W24.at",
+      "logo": "https://i.imgur.com/PGb4wYw.png",
+      "group": "Austria",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 999
+        }
+      ]
+    },
+    {
+      "id": "td",
+      "name": "ČT :D",
+      "tvg_id": "CTDecko.cz",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=CT_D",
+          "headers": {},
+          "online": true,
+          "latency_ms": 585
+        }
+      ]
+    },
+    {
+      "id": "tsportplus",
+      "name": "ČT sport Plus",
+      "tvg_id": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",
+      "group": "Czech Republic",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus",
+          "headers": {},
+          "online": true,
+          "latency_ms": 587
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Беларусь 1",
+      "tvg_id": "Belarus1.by",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1496
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Беларусь 2",
+      "tvg_id": "Belarus2.by",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Belarus_2_logo.svg/960px-Belarus_2_logo.svg.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 479
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Беларусь 24",
+      "tvg_id": "Belarus24.by",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Belarus_24_logo.svg/960px-Belarus_24_logo.svg.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 305
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 813
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1031
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Беларусь 3",
+      "tvg_id": "Belarus3.by",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Belarus_3_logo.svg/960px-Belarus_3_logo.svg.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1111
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Беларусь 5",
+      "tvg_id": "Belarus5.by",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png",
+      "group": "Belarus",
+      "is_sl": false,
+      "servers": [
+        {
+          "rank": 1,
+          "label": "Server 1 (Primary)",
+          "url": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 900
+        },
+        {
+          "rank": 2,
+          "label": "Server 2 (Standby 1)",
+          "url": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 974
+        },
+        {
+          "rank": 3,
+          "label": "Server 3 (Standby 2)",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
+          "headers": {},
+          "online": true,
+          "latency_ms": 1403
+        }
+      ]
+    }
+  ]
+}
