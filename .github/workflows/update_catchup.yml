@@ -1,9 +1,9 @@
-name: Update NSV TV Catch-up JSON
+name: Update NSV TV Live & Catch-up JSON
 
 on:
   schedule:
     - cron: "0 */2 * * *" # Runs automatically every 2 hours
-  workflow_dispatch: # Allows manual Run button for testing
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -20,15 +20,18 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Verify Live IPTV Servers (SL + Global)
+        run: python fetch_live.py
+
       - name: Fetch Sri Lankan Catch-up Videos
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python fetch_catchup.py
 
-      - name: Commit updated catchup.json
+      - name: Commit updated JSON feeds
         run: |
           git config user.name "NSV TV Bot"
           git config user.email "bot@nsvtv.local"
-          git add catchup.json
-          git diff --staged --quiet || git commit -m "Auto-update catchup.json"
+          git add live_channels.json catchup.json
+          git diff --staged --quiet || git commit -m "Auto-update live_channels.json & catchup.json"
           git push
