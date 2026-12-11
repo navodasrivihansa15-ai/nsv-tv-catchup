@@ -5,7 +5,6 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 
-# Strictly NO viulk / zero links
 M3U_SOURCES = [
     {"url": "https://iptv-org.github.io/iptv/countries/lk.m3u", "country_hint": "LK", "weight": 100},
     {"url": "https://iptv-org.github.io/iptv/languages/sin.m3u", "country_hint": "LK", "weight": 95},
@@ -27,35 +26,23 @@ SL_KEYWORDS = [
     "art tv", "hari tv", "charana", "jaya tv", "verbum", "star tamil",
 ]
 
-# Guaranteed SL Channel Roster + Official Live Standby Fallbacks (Server 3)
-SL_ROSTER_FALLBACKS = [
-    {"name": "TV Derana", "logo": "", "youtube_live": "https://www.youtube.com/@TVDeranaOfficial/live"},
-    {"name": "Ada Derana 24", "logo": "", "youtube_live": "https://www.youtube.com/@AdaDeranaNews/live"},
-    {"name": "Hiru TV", "logo": "", "youtube_live": "https://www.youtube.com/@HiruTVOfficial/live"},
-    {"name": "Hiru News", "logo": "", "youtube_live": "https://www.youtube.com/@HiruNewsOfficial/live"},
-    {"name": "Sirasa TV", "logo": "", "youtube_live": "https://www.youtube.com/@SirasaOfficial/live"},
-    {"name": "Swarnavahini", "logo": "", "youtube_live": "https://www.youtube.com/@swarnavahinitv/live"},
-    {"name": "ITN Sri Lanka", "logo": "", "youtube_live": "https://www.youtube.com/@ITNSriLanka/live"},
-    {"name": "Rupavahini", "logo": "", "youtube_live": "https://www.youtube.com/@srilankarupavahinitv/live"},
-    {"name": "Siyatha TV", "logo": "", "youtube_live": "https://www.youtube.com/@siyathatvofficial/live"},
-    {"name": "TV 1", "logo": "", "youtube_live": ""},
-    {"name": "Shakthi TV", "logo": "", "youtube_live": ""},
-    {"name": "Supreme TV", "logo": "", "youtube_live": ""},
-    {"name": "Nethra TV", "logo": "", "youtube_live": ""},
-    {"name": "Vasantham TV", "logo": "", "youtube_live": ""},
-    {"name": "Channel Eye", "logo": "", "youtube_live": ""},
-    {"name": "Shraddha TV", "logo": "", "youtube_live": "https://www.youtube.com/@shraddhatv/live"},
-    {"name": "The Buddhist", "logo": "", "youtube_live": ""},
-    {"name": "Rangiri Sri Lanka", "logo": "", "youtube_live": ""},
-    {"name": "TNL TV", "logo": "", "youtube_live": ""},
-    {"name": "EX TV", "logo": "", "youtube_live": ""},
-    {"name": "Didula TV", "logo": "", "youtube_live": ""},
-    {"name": "Ridee TV", "logo": "", "youtube_live": ""},
+# Used ONLY when 0 working IPTV streams exist for a Sri Lankan channel
+SL_YT_FALLBACKS = [
+    {"name": "TV Derana", "youtube_live": "https://www.youtube.com/@TVDeranaOfficial/live"},
+    {"name": "Ada Derana 24", "youtube_live": "https://www.youtube.com/@AdaDeranaNews/live"},
+    {"name": "Hiru TV", "youtube_live": "https://www.youtube.com/@HiruTVOfficial/live"},
+    {"name": "Hiru News", "youtube_live": "https://www.youtube.com/@HiruNewsOfficial/live"},
+    {"name": "Sirasa TV", "youtube_live": "https://www.youtube.com/@SirasaOfficial/live"},
+    {"name": "Swarnavahini", "youtube_live": "https://www.youtube.com/@swarnavahinitv/live"},
+    {"name": "ITN Sri Lanka", "youtube_live": "https://www.youtube.com/@ITNSriLanka/live"},
+    {"name": "Rupavahini", "youtube_live": "https://www.youtube.com/@srilankarupavahinitv/live"},
+    {"name": "Siyatha TV", "youtube_live": "https://www.youtube.com/@siyathatvofficial/live"},
+    {"name": "Shraddha TV", "youtube_live": "https://www.youtube.com/@shraddhatv/live"},
 ]
 
 
 def fetch_text(url, timeout=15):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 NSV-TV-Bot/2.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 NSV-TV-Bot/3.0"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="ignore")
 
@@ -64,8 +51,8 @@ def normalize_name(name):
     n = name.lower().strip()
     n = re.sub(r"\[.*?\]|\(.*?\)", "", n)
     n = re.sub(r"\b(hd|fhd|sd|4k|1080p|720p|live|tv|channel|sri lanka|lk)\b", "", n)
-    n = re.sub(r"[^a-z0-9]", "", n)
-    return n or re.sub(r"[^a-z0-9]", "", name.lower())
+    clean = "".join(ch for ch in n if ch.isalnum())
+    return clean if clean else "".join(ch for ch in name.lower() if ch.isalnum())
 
 
 def is_sri_lankan(name, group, country_hint):
@@ -102,7 +89,8 @@ def parse_m3u(content, country_hint, base_weight):
             elif opt.lower().startswith("http-user-agent="):
                 cur_headers["User-Agent"] = opt.split("=", 1)[1].strip()
         elif not line.startswith("#") and line.startswith("http"):
-            if "viulk" in line.lower():
+            low = line.lower()
+            if "viulk" in low or "youtube.com" in low or "youtu.be" in low:
                 continue
             name = cur_meta.get("name", "Unknown")
             group = cur_meta.get("group", "General")
@@ -116,27 +104,28 @@ def parse_m3u(content, country_hint, base_weight):
                 "is_sl": is_sl,
                 "url": line,
                 "headers": cur_headers.copy(),
-                "weight": base_weight + (20 if is_sl else 0),
+                "weight": base_weight,
             })
             cur_meta = {}
             cur_headers = {}
     return entries
 
 
-def probe_stream(url, headers):
-    if "youtube.com" in url or "youtu.be" in url:
-        return True, 9999
+def probe_iptv_stream(url, headers):
     req_headers = {"User-Agent": "Mozilla/5.0 (Linux; Android 9) AppleWebKit/537.36"}
     req_headers.update(headers or {})
     start = time.monotonic()
     try:
         req = urllib.request.Request(url, headers=req_headers)
-        with urllib.request.urlopen(req, timeout=4.5) as resp:
+        with urllib.request.urlopen(req, timeout=3.5) as resp:
             code = resp.getcode()
-            chunk = resp.read(512).decode("utf-8", errors="ignore")
+            chunk = resp.read(1024).decode("utf-8", errors="ignore")
             latency_ms = int((time.monotonic() - start) * 1000)
-            if code in (200, 206, 301, 302) and len(chunk) > 10:
-                return True, latency_ms
+            if code in (200, 206):
+                # Prefer real HLS manifests or valid stream payloads
+                is_hls = "#EXTM3U" in chunk or ".m3u8" in url.lower()
+                if is_hls or len(chunk) > 64:
+                    return True, latency_ms
     except Exception:
         pass
     return False, 99999
@@ -150,9 +139,8 @@ def main():
             txt = fetch_text(src["url"], timeout=15)
             parsed = parse_m3u(txt, src["country_hint"], src["weight"])
             raw_entries.extend(parsed)
-            print(f"Loaded {len(parsed)} from {src['url']}")
         except Exception as e:
-            print(f"Failed source {src['url']}: {e}")
+            print(f"Source warning {src['url']}: {e}")
 
     try:
         ch_api = json.loads(fetch_text(IPTV_ORG_CHANNELS_API, timeout=20))
@@ -161,7 +149,8 @@ def main():
         for s in st_api:
             cid = s.get("channel")
             surl = s.get("url", "")
-            if cid in lk_channels and surl.startswith("http") and "viulk" not in surl.lower():
+            low = surl.lower()
+            if cid in lk_channels and surl.startswith("http") and "viulk" not in low and "youtube" not in low:
                 cinfo = lk_channels[cid]
                 hdrs = {}
                 if s.get("referrer"):
@@ -176,10 +165,10 @@ def main():
                     "is_sl": True,
                     "url": surl,
                     "headers": hdrs,
-                    "weight": 115,
+                    "weight": 110,
                 })
     except Exception as e:
-        print(f"iptv-org API warning: {e}")
+        print(f"API warning: {e}")
 
     grouped = {}
     for item in raw_entries:
@@ -193,7 +182,8 @@ def main():
                 "logo": item["logo"],
                 "group": item["group"],
                 "is_sl": item["is_sl"],
-                "candidates": {},
+                "iptv_candidates": {},
+                "yt_fallback": "",
             }
         else:
             if not grouped[key]["logo"] and item["logo"]:
@@ -203,82 +193,84 @@ def main():
                 grouped[key]["group"] = "Sri Lanka"
 
         u = item["url"]
-        if u not in grouped[key]["candidates"]:
-            grouped[key]["candidates"][u] = {
-                "url": u,
-                "headers": item["headers"],
-                "weight": item["weight"],
-            }
+        if u not in grouped[key]["iptv_candidates"]:
+            grouped[key]["iptv_candidates"][u] = {"url": u, "headers": item["headers"]}
 
-    for sl_item in SL_ROSTER_FALLBACKS:
-        key = normalize_name(sl_item["name"])
+    # Register YouTube fallback separately (NOT mixed into iptv_candidates)
+    for fb in SL_YT_FALLBACKS:
+        key = normalize_name(fb["name"])
         if key not in grouped:
             grouped[key] = {
-                "name": sl_item["name"],
+                "name": fb["name"],
                 "tvg_id": key,
-                "logo": sl_item["logo"],
+                "logo": "",
                 "group": "Sri Lanka",
                 "is_sl": True,
-                "candidates": {},
+                "iptv_candidates": {},
+                "yt_fallback": fb["youtube_live"],
             }
-        elif not grouped[key]["logo"] and sl_item["logo"]:
-            grouped[key]["logo"] = sl_item["logo"]
-
-        if sl_item["youtube_live"]:
-            yt_u = sl_item["youtube_live"]
-            grouped[key]["candidates"][yt_u] = {
-                "url": yt_u,
-                "headers": {},
-                "weight": 10,
-            }
+        else:
+            grouped[key]["yt_fallback"] = fb["youtube_live"]
 
     sl_keys = [k for k, v in grouped.items() if v["is_sl"]]
     other_keys = [k for k, v in grouped.items() if not v["is_sl"]][:250]
     active_keys = sl_keys + other_keys
 
+    # Probe ONLY IPTV links in parallel
     to_probe = {}
     for k in active_keys:
-        for u, cobj in grouped[k]["candidates"].items():
+        for u, cobj in grouped[k]["iptv_candidates"].items():
             if u not in to_probe:
                 to_probe[u] = cobj["headers"]
 
     probe_results = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=24) as ex:
-        fut_map = {ex.submit(probe_stream, u, h): u for u, h in to_probe.items()}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=28) as ex:
+        fut_map = {ex.submit(probe_iptv_stream, u, h): u for u, h in to_probe.items()}
         for fut in concurrent.futures.as_completed(fut_map):
-            u = fut_map[fut]
-            probe_results[u] = fut.result()
+            probe_results[fut_map[fut]] = fut.result()
 
     final_channels = []
     for k in active_keys:
         ch = grouped[k]
-        ranked_servers = []
-        for u, cobj in ch["candidates"].items():
+        live_iptv = []
+        for u, cobj in ch["iptv_candidates"].items():
             ok, lat = probe_results.get(u, (False, 99999))
-            if ok or ch["is_sl"]:
-                score = (10000 if ok else 0) + cobj["weight"] - min(lat // 50, 200)
-                ranked_servers.append({
+            if ok:
+                live_iptv.append({
                     "url": u,
                     "headers": cobj["headers"],
-                    "online": ok,
                     "latency_ms": lat,
-                    "score": score,
+                    "type": "iptv",
                 })
 
-        ranked_servers.sort(key=lambda x: x["score"], reverse=True)
-        top_3 = ranked_servers[:3]
-        if not top_3:
+        # Sort strictly by lowest latency (fastest server first for minimal buffering)
+        live_iptv.sort(key=lambda x: x["latency_ms"])
+        top_servers = live_iptv[:3]
+
+        # STRICT RULE: Attach YouTube fallback ONLY if ALL IPTV links are dead
+        if not top_servers and ch["yt_fallback"]:
+            top_servers = [{
+                "url": ch["yt_fallback"],
+                "headers": {},
+                "latency_ms": 0,
+                "type": "youtube_fallback",
+            }]
+
+        if not top_servers:
             continue
 
         servers_payload = []
-        for idx, srv in enumerate(top_3, start=1):
-            label = "Server 1 (Primary)" if idx == 1 else f"Server {idx} (Standby {idx - 1})"
+        for idx, srv in enumerate(top_servers, start=1):
+            if srv["type"] == "youtube_fallback":
+                label = "YouTube Live (IPTV Offline Fallback)"
+            else:
+                label = "IPTV Server 1 (Fastest)" if idx == 1 else f"IPTV Server {idx} (Standby)"
             servers_payload.append({
                 "rank": idx,
                 "label": label,
+                "type": srv["type"],
                 "url": srv["url"],
                 "headers": srv["headers"],
-                "online": srv["online"],
                 "latency_ms": srv["latency_ms"],
             })
 
