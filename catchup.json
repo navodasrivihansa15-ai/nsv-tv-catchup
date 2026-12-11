@@ -1,9 +1,53 @@
 {
-  "updated_at": "2026-12-11T16:13:13.066977+00:00",
+  "updated_at": "2026-12-11T17:48:39.467277+00:00",
   "window_hours": 72,
-  "total_videos": 115,
+  "total_videos": 123,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "LNYsX_H6dPk",
+        "title": "පුවත් කෙටියෙන්... 2026.12.11 | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-11T17:42:17Z",
+        "duration_sec": 183,
+        "duration_text": "3:03",
+        "thumbnail": "https://i.ytimg.com/vi/LNYsX_H6dPk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=LNYsX_H6dPk"
+      },
+      {
+        "video_id": "Cn0kHBZXcWw",
+        "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.11 | Ada Derana Late Night News Bulletin",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-11T17:14:21Z",
+        "duration_sec": 2590,
+        "duration_text": "43:10",
+        "thumbnail": "https://i.ytimg.com/vi/Cn0kHBZXcWw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Cn0kHBZXcWw"
+      },
+      {
+        "video_id": "HTcTTEy96rE",
+        "title": "MP Chamara Sampath Dassanayake granted bail in case filed over bribery allegations",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-11T17:11:04Z",
+        "duration_sec": 321,
+        "duration_text": "5:21",
+        "thumbnail": "https://i.ytimg.com/vi/HTcTTEy96rE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=HTcTTEy96rE"
+      },
+      {
+        "video_id": "5iLgEFcKjrs",
+        "title": "Man Adarei (මං ආදරෙයි) | Episode 289 | 11th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-11T16:00:10Z",
+        "duration_sec": 1057,
+        "duration_text": "17:37",
+        "thumbnail": "https://i.ytimg.com/vi/5iLgEFcKjrs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=5iLgEFcKjrs"
+      },
       {
         "video_id": "QUZpTUcdkWs",
         "title": "Hathweni Manali (හත්වෙනි මනාලි) | Episode 46 | 11th December 2026 | TV Derana",
@@ -61,7 +105,7 @@
       },
       {
         "video_id": "ZOfCBcNMvFU",
-        "title": "LIVE🔴 අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.11 | Ada Derana Prime Time News Bulletin",
+        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.11 | Ada Derana Prime Time News Bulletin",
         "channel": "TV Derana",
         "category": "News",
         "published_at": "2026-12-11T14:13:24Z",
@@ -159,17 +203,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=QEEpKkAP440"
       },
       {
-        "video_id": "dYwILxN61zA",
-        "title": "බ්ලීචිං අගය ගැන ජාතික ජල සම්පාදන මණ්ඩලයෙන් පැහැදිලි කිරීමක්... | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-11T11:10:53Z",
-        "duration_sec": 258,
-        "duration_text": "4:18",
-        "thumbnail": "https://i.ytimg.com/vi/dYwILxN61zA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=dYwILxN61zA"
-      },
-      {
         "video_id": "K9Hga-EtdJA",
         "title": "Man Adarei (මං ආදරෙයි) | Episode 288 | 10th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -226,6 +259,83 @@
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "mY1cNpz0hGE",
+        "title": "ලංකාවත් ඇතුළු රටවල් 6ක ආගමන විගමන දත්ත අනතුරේ ?Hiru News#HiruNews #HiruNewslk #TruthAtAllCosts",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-11T17:42:50Z",
+        "duration_sec": 223,
+        "duration_text": "3:43",
+        "thumbnail": "https://i.ytimg.com/vi/mY1cNpz0hGE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=mY1cNpz0hGE"
+      },
+      {
+        "video_id": "7_FVnSEiJTo",
+        "title": "\"කානී\" කළ කාලගුණ වින්නැහියෙන් 80,000කට තවමත් පීඩා  - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-11T17:30:20Z",
+        "duration_sec": 499,
+        "duration_text": "8:19",
+        "thumbnail": "https://i.ytimg.com/vi/7_FVnSEiJTo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=7_FVnSEiJTo"
+      },
+      {
+        "video_id": "xopQbjm50SU",
+        "title": "වැස්ස ගියත් අතහැර වැහි වතුර තවමත් වෙලාගත් රටවට මං තොට - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-11T17:29:58Z",
+        "duration_sec": 269,
+        "duration_text": "4:29",
+        "thumbnail": "https://i.ytimg.com/vi/xopQbjm50SU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=xopQbjm50SU"
+      },
+      {
+        "video_id": "89TCcOe1V9E",
+        "title": "හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE | 2026-12-11",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-11T17:18:47Z",
+        "duration_sec": 3030,
+        "duration_text": "50:30",
+        "thumbnail": "https://i.ytimg.com/vi/89TCcOe1V9E/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=89TCcOe1V9E"
+      },
+      {
+        "video_id": "1qZ7_D6QEUM",
+        "title": "“අපේ ඊළඟ ජනාධිපති නිදහස් කරපල්ලා” - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-11T16:45:48Z",
+        "duration_sec": 380,
+        "duration_text": "6:20",
+        "thumbnail": "https://i.ytimg.com/vi/1qZ7_D6QEUM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=1qZ7_D6QEUM"
+      },
+      {
+        "video_id": "wTDpw5ua-8k",
+        "title": "Marambari - මාරම්බරී | Episode 36 | 2026-12-11 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-11T16:30:06Z",
+        "duration_sec": 1041,
+        "duration_text": "17:21",
+        "thumbnail": "https://i.ytimg.com/vi/wTDpw5ua-8k/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=wTDpw5ua-8k"
+      },
+      {
+        "video_id": "BilMNU6lZpY",
+        "title": "Aththamai Man Oyata Adarei - ඇත්තමයි මං ඔයාට ආදරෙයි. | Episode 155 | 2026-12-11 | HiruTV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-11T16:00:08Z",
+        "duration_sec": 1035,
+        "duration_text": "17:15",
+        "thumbnail": "https://i.ytimg.com/vi/BilMNU6lZpY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=BilMNU6lZpY"
+      },
       {
         "video_id": "ZCcRb5oDy9E",
         "title": "බොස්ගේ දුව ප්‍රොපෝසල් එකට කැමතිවෙයිද?",
@@ -331,8 +441,8 @@
         "channel": "Hiru TV",
         "category": "News",
         "published_at": "2026-12-11T14:20:28Z",
-        "duration_sec": 3266,
-        "duration_text": "54:26",
+        "duration_sec": 2628,
+        "duration_text": "43:48",
         "thumbnail": "https://i.ytimg.com/vi/hH5gvsIAc1M/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=hH5gvsIAc1M"
       },
@@ -392,28 +502,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=3nj6kVN-EDw"
       },
       {
-        "video_id": "BtfGHSkS5lw",
-        "title": "\"ජනාධිපතිතුමා බලයට පත් කරපු කණ්ඩායමට FB එකේ POST එකක් දාන්න බැරි තත්වෙට පත්වෙලා",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-11T12:41:38Z",
-        "duration_sec": 357,
-        "duration_text": "5:57",
-        "thumbnail": "https://i.ytimg.com/vi/BtfGHSkS5lw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=BtfGHSkS5lw"
-      },
-      {
-        "video_id": "N1fNkIcI5OQ",
-        "title": "''ජලයට අවැඩක් වෙන්න අපි කොහෙත්ම ඉඩ දෙන්නේ නෑ..''",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-11T12:40:16Z",
-        "duration_sec": 235,
-        "duration_text": "3:55",
-        "thumbnail": "https://i.ytimg.com/vi/N1fNkIcI5OQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=N1fNkIcI5OQ"
-      },
-      {
         "video_id": "f8NC2fO0RsY",
         "title": "නලුවො එහෙම නිළියෝ එනකල් ඉනට අත්දෙක තියාගෙන බලාගෙන ඉන්න ඈ...",
         "channel": "Hiru TV",
@@ -423,20 +511,20 @@
         "duration_text": "4:43",
         "thumbnail": "https://i.ytimg.com/vi/f8NC2fO0RsY/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=f8NC2fO0RsY"
-      },
-      {
-        "video_id": "R_a5SSO2qww",
-        "title": "විජේ කියන්නේ එක ඉත්තෙක් කපන්න දුන්නොත් අනිත් පැත්තෙන් ඉත්තෝ පහක් කපන මිනිහෙක්...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-11T08:53:00Z",
-        "duration_sec": 224,
-        "duration_text": "3:44",
-        "thumbnail": "https://i.ytimg.com/vi/R_a5SSO2qww/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=R_a5SSO2qww"
       }
     ],
     "Sirasa TV": [
+      {
+        "video_id": "o3sS3J0CKgs",
+        "title": "Prema Dadayama (ප්‍රේම දඩයම) නව ආගමනය | Episode 61 | 11th December 2026 | Sirasa TV",
+        "channel": "Sirasa TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-11T16:15:08Z",
+        "duration_sec": 1254,
+        "duration_text": "20:54",
+        "thumbnail": "https://i.ytimg.com/vi/o3sS3J0CKgs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=o3sS3J0CKgs"
+      },
       {
         "video_id": "V4UwgRPoTVw",
         "title": "Ahankara Adare (අහංකාර ආදරේ) | Episode 170 | 11th December 2026 | Sirasa TV",
@@ -539,6 +627,83 @@
     ],
     "Swarnavahini": [
       {
+        "video_id": "fGJoyuY1YfA",
+        "title": "පා.ම. ඩී.වී. චානකගේ පානීය ජලය පිරිපහදුව ගැන ගැටළුවට ජල සම්පාදන මණ්ඩලයෙන් දුන් පිළිතුර",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-11T17:02:15Z",
+        "duration_sec": 216,
+        "duration_text": "3:36",
+        "thumbnail": "https://i.ytimg.com/vi/fGJoyuY1YfA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=fGJoyuY1YfA"
+      },
+      {
+        "video_id": "Dn3j_isyP74",
+        "title": "පා.ම. කෞසල්‍යාගෙන් හිටපු පා.ම. අර්ච්චුනාට ලැබුණු  අලුත් තනතුරු",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-11T17:01:50Z",
+        "duration_sec": 201,
+        "duration_text": "3:21",
+        "thumbnail": "https://i.ytimg.com/vi/Dn3j_isyP74/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Dn3j_isyP74"
+      },
+      {
+        "video_id": "fqEfYwB9e7w",
+        "title": "කඩාවැටුණු දීඝවාපිය චෛත්‍යය නිරීක්ෂණයට පැමිණිජනපති අනුර",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-11T17:01:01Z",
+        "duration_sec": 235,
+        "duration_text": "3:55",
+        "thumbnail": "https://i.ytimg.com/vi/fqEfYwB9e7w/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=fqEfYwB9e7w"
+      },
+      {
+        "video_id": "0qTVbw7L3Zs",
+        "title": "වතු පිටි, ගොවිතැන් ඇතුළු දේපළ රැසක් විනාශ කරමින් හානි කළ 'කානි' දිවයිනෙන් ඈතට",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-11T16:58:49Z",
+        "duration_sec": 284,
+        "duration_text": "4:44",
+        "thumbnail": "https://i.ytimg.com/vi/0qTVbw7L3Zs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=0qTVbw7L3Zs"
+      },
+      {
+        "video_id": "-KR-01TVkXo",
+        "title": "ඊශ්‍රායල ඉතිහාසයේ වැඩිම කලක් අගමැතිව සිටි නෙතන්යාහුට  අහිමිවූ අගමැති පුටුව",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-11T16:58:20Z",
+        "duration_sec": 285,
+        "duration_text": "4:45",
+        "thumbnail": "https://i.ytimg.com/vi/-KR-01TVkXo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-KR-01TVkXo"
+      },
+      {
+        "video_id": "N-ZqKquHNh4",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.11",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-11T16:57:49Z",
+        "duration_sec": 2556,
+        "duration_text": "42:36",
+        "thumbnail": "https://i.ytimg.com/vi/N-ZqKquHNh4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=N-ZqKquHNh4"
+      },
+      {
+        "video_id": "QUHqcss8RZk",
+        "title": "Jahuta (ජහුටා) | දෙවන ජවනිකාව | Episode 246 | 11th December 2026 | Swarnavahini TV",
+        "channel": "Swarnavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-11T16:00:21Z",
+        "duration_sec": 1508,
+        "duration_text": "25:08",
+        "thumbnail": "https://i.ytimg.com/vi/QUHqcss8RZk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=QUHqcss8RZk"
+      },
+      {
         "video_id": "Bd355H61rXg",
         "title": "Aluth Sir (අලුත් සර්) | Episode 150 | 11th December 2026 | Swarnavahini TV",
         "channel": "Swarnavahini",
@@ -594,17 +759,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=VYXBW1dhJHE"
       },
       {
-        "video_id": "N-ZqKquHNh4",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.11",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T13:06:30Z",
-        "duration_sec": 2543,
-        "duration_text": "42:23",
-        "thumbnail": "https://i.ytimg.com/vi/N-ZqKquHNh4/hqdefault.jpg?v=6b1bf558",
-        "youtube_url": "https://www.youtube.com/watch?v=N-ZqKquHNh4"
-      },
-      {
         "video_id": "EaG7KbRK7cE",
         "title": "මිලියන 24000 ක ලංකා  සතොස පාඩුව අපි මිලියන 50කට අඩු ගානකට අඩු කලා- අමාත්‍ය වසන්ත සමරසිංහ -",
         "channel": "Swarnavahini",
@@ -625,72 +779,6 @@
         "duration_text": "5:53",
         "thumbnail": "https://i.ytimg.com/vi/xXSILykILcc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=xXSILykILcc"
-      },
-      {
-        "video_id": "F0gE4UiBRaw",
-        "title": "වරුණ රාජපක්ෂ දේශපාලන බිල්ලක් කිරීමට සූදානමක්? සජිත්ගෙන් ආණ්ඩුවට දැඩි චෝදනාවක්...",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T09:48:09Z",
-        "duration_sec": 183,
-        "duration_text": "3:03",
-        "thumbnail": "https://i.ytimg.com/vi/F0gE4UiBRaw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=F0gE4UiBRaw"
-      },
-      {
-        "video_id": "HEuDWY7dD-Q",
-        "title": "නෙතන්යාහුගේ අගමැති සිහිනය බොදවෙයි... ගාඩි අයිසන්කොට් ඊශ්‍රායල නව අග්‍රාමාත්‍ය ධුරයට",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T09:47:46Z",
-        "duration_sec": 453,
-        "duration_text": "7:33",
-        "thumbnail": "https://i.ytimg.com/vi/HEuDWY7dD-Q/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=HEuDWY7dD-Q"
-      },
-      {
-        "video_id": "Gv7CASRIJQQ",
-        "title": "🔴 Live | Rathu Ira | රවී කරුණානායක | 10th DECEMBER  2026 | Swarnavahini",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T06:52:10Z",
-        "duration_sec": 6681,
-        "duration_text": "1:51:21",
-        "thumbnail": "https://i.ytimg.com/vi/Gv7CASRIJQQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Gv7CASRIJQQ"
-      },
-      {
-        "video_id": "XJCbsV69vCs",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.11",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T04:34:21Z",
-        "duration_sec": 2952,
-        "duration_text": "49:12",
-        "thumbnail": "https://i.ytimg.com/vi/XJCbsV69vCs/hqdefault.jpg?v=6b1b7d4f",
-        "youtube_url": "https://www.youtube.com/watch?v=XJCbsV69vCs"
-      },
-      {
-        "video_id": "H42kn9pg6HY",
-        "title": "🔴 සජීව විකාශය | අද ‘රට හදන තැන' තොරතුරු | 11th December 2026 | Swarnavahini News",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T04:01:47Z",
-        "duration_sec": 10259,
-        "duration_text": "2:50:59",
-        "thumbnail": "https://i.ytimg.com/vi/H42kn9pg6HY/hqdefault.jpg?v=6b1b75ad",
-        "youtube_url": "https://www.youtube.com/watch?v=H42kn9pg6HY"
-      },
-      {
-        "video_id": "w9OC1sZZYwk",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.10",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-11T02:33:31Z",
-        "duration_sec": 2686,
-        "duration_text": "44:46",
-        "thumbnail": "https://i.ytimg.com/vi/w9OC1sZZYwk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=w9OC1sZZYwk"
       },
       {
         "video_id": "3hb0CYumrCE",
