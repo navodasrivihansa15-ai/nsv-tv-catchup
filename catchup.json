@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-12-17T18:52:37.480337+00:00",
+  "updated_at": "2026-12-17T23:25:42.858019+00:00",
   "window_hours": 72,
-  "total_videos": 113,
+  "total_videos": 126,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "1joC61pLawU",
+        "title": "🔴LIVE EVENT: හාලිඇල ආසන්නයේ ඊයේ (16) ඇතිවූ භූ චලන ගැන දැනුම්වත් කිරීමේ ප්‍රවෘත්ති සාකච්ඡාව.",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-17T22:10:44Z",
+        "duration_sec": 3545,
+        "duration_text": "59:05",
+        "thumbnail": "https://i.ytimg.com/vi/1joC61pLawU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=1joC61pLawU"
+      },
+      {
+        "video_id": "eO_sYkkSmqA",
+        "title": "BIG FOCUS | විෂ මත්ද්‍රව්‍ය භාවිතයට ඇබ්බැහිවූවන්ට යළි ජීවය දීම  | 2026.12.17",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-17T20:15:21Z",
+        "duration_sec": 3035,
+        "duration_text": "50:35",
+        "thumbnail": "https://i.ytimg.com/vi/eO_sYkkSmqA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=eO_sYkkSmqA"
+      },
       {
         "video_id": "rSxZ3LIpfI8",
         "title": "Ada Derana First At 9.00 - English News 17.12.2026",
@@ -36,6 +58,17 @@
         "duration_text": "31:36",
         "thumbnail": "https://i.ytimg.com/vi/csb5f5eVmmk/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=csb5f5eVmmk"
+      },
+      {
+        "video_id": "Ux6y1zeG07o",
+        "title": "REBUILD SRI LANKA | මත්පැන් රටේ ආර්ථිකයට හානිදායකද..? | 2026.12.17",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-17T16:07:06Z",
+        "duration_sec": 6243,
+        "duration_text": "1:44:03",
+        "thumbnail": "https://i.ytimg.com/vi/Ux6y1zeG07o/hqdefault.jpg?v=6b2430bb",
+        "youtube_url": "https://www.youtube.com/watch?v=Ux6y1zeG07o"
       },
       {
         "video_id": "VC5vMOgEyFY",
@@ -137,17 +170,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=wO9NQQ_nSF8"
       },
       {
-        "video_id": "v5TlkVjGxSg",
-        "title": "\"අනේ දෙයියෝ.. යන්න අප්ච්චි කිව්වා...  ඒත් අහන්නේ නැතිව ගේ කැඩුවා..\"",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-17T13:30:59Z",
-        "duration_sec": 199,
-        "duration_text": "3:19",
-        "thumbnail": "https://i.ytimg.com/vi/v5TlkVjGxSg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=v5TlkVjGxSg"
-      },
-      {
         "video_id": "ymvqUfZ2OdM",
         "title": "I Love You Santhush (අයි ලව් යු සන්තුෂ්) | Episode 23 | 17th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -205,6 +227,127 @@
     ],
     "Hiru TV": [
       {
+        "video_id": "aKEjI0NYmMI",
+        "title": "\"යුරෝපයේ නිවැරදිකරුවෙක් රිමාන්ඩ් කළොත් ආණ්ඩුවෙන් ගාණක් ගෙවන්න ඕනි\" - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T20:43:26Z",
+        "duration_sec": 555,
+        "duration_text": "9:15",
+        "thumbnail": "https://i.ytimg.com/vi/aKEjI0NYmMI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=aKEjI0NYmMI"
+      },
+      {
+        "video_id": "jzlJvj5-ilw",
+        "title": "\"ශ්‍රීලන්කන් එකට මිලියන 20,000ක් දාලා කියනවා දැන් නම් තත්ත්වේ අවුල් ලු\"  - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T20:40:10Z",
+        "duration_sec": 476,
+        "duration_text": "7:56",
+        "thumbnail": "https://i.ytimg.com/vi/jzlJvj5-ilw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=jzlJvj5-ilw"
+      },
+      {
+        "video_id": "YIZJLa3lh6w",
+        "title": "\"වැලි කොට්ට ගැහුවට කමක් නෑ.. තමන්ට පුළුවන් දේවල් විතරක් කරන්න ඕනි\" \" - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T20:23:04Z",
+        "duration_sec": 271,
+        "duration_text": "4:31",
+        "thumbnail": "https://i.ytimg.com/vi/YIZJLa3lh6w/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=YIZJLa3lh6w"
+      },
+      {
+        "video_id": "2bih1yEdkn0",
+        "title": "\"මේ ආණ්ඩුවේ ප්‍රධාන ප්‍රකාශක කුණුහරුපෙන් යූටියුබ් කරන මිනිහා.. සඟ රජු රාජාංගනේ\"  - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T20:02:07Z",
+        "duration_sec": 281,
+        "duration_text": "4:41",
+        "thumbnail": "https://i.ytimg.com/vi/2bih1yEdkn0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=2bih1yEdkn0"
+      },
+      {
+        "video_id": "i0eVMKpdAX4",
+        "title": "\"ඖෂධ සංස්ථාවට දාපු ප්‍රගීත්ට තියෙන සුදුසුකම මොකක්ද?\"  - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:46:49Z",
+        "duration_sec": 307,
+        "duration_text": "5:07",
+        "thumbnail": "https://i.ytimg.com/vi/i0eVMKpdAX4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=i0eVMKpdAX4"
+      },
+      {
+        "video_id": "arEpyk8Npf4",
+        "title": "කොළඹ සුර සැප විඳින ඇමති කල්ලියක් ගැන වරුණගෙන් අනාවරණයක්  - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:46:02Z",
+        "duration_sec": 199,
+        "duration_text": "3:19",
+        "thumbnail": "https://i.ytimg.com/vi/arEpyk8Npf4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=arEpyk8Npf4"
+      },
+      {
+        "video_id": "JZ4ijLcIAiw",
+        "title": "\"මාව නිහඬ කරනවාමයි කියලා ආණ්ඩුව තීරණය කළාම මම හිරු එකට ආවේ\"  - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:34:06Z",
+        "duration_sec": 382,
+        "duration_text": "6:22",
+        "thumbnail": "https://i.ytimg.com/vi/JZ4ijLcIAiw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=JZ4ijLcIAiw"
+      },
+      {
+        "video_id": "IcOM3dEeUZg",
+        "title": "Hiru TV Balaya Live | Episode 671 | 2026-12-17 | Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:32:59Z",
+        "duration_sec": 8106,
+        "duration_text": "2:15:06",
+        "thumbnail": "https://i.ytimg.com/vi/IcOM3dEeUZg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=IcOM3dEeUZg"
+      },
+      {
+        "video_id": "7W7PFPBdW5M",
+        "title": "නාමල්ව දේශපාලන පිටියෙන් ඉවත් කළ හේතුව \"සාක්ෂි දුන්නා කියන මිනිහවවත් අපි තවම දන්නේ නෑ - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:23:16Z",
+        "duration_sec": 421,
+        "duration_text": "7:01",
+        "thumbnail": "https://i.ytimg.com/vi/7W7PFPBdW5M/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=7W7PFPBdW5M"
+      },
+      {
+        "video_id": "O7iqgtow8z0",
+        "title": "\"දත්ත ලීක් වෙලා ප්‍රශ්නයක් වුණොත් එහෙම කොන්ත්‍රාත් සමාගම වගකීම ගන්නේ 10%යි\" - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:22:12Z",
+        "duration_sec": 364,
+        "duration_text": "6:04",
+        "thumbnail": "https://i.ytimg.com/vi/O7iqgtow8z0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=O7iqgtow8z0"
+      },
+      {
+        "video_id": "SBjP_iw3aAw",
+        "title": "රටවල් වෙට්ටුවට එරෙහි යෝජනාවට ලංකාව ඡන්දය නොදුන්නේ ඇයි? - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T19:06:31Z",
+        "duration_sec": 328,
+        "duration_text": "5:28",
+        "thumbnail": "https://i.ytimg.com/vi/SBjP_iw3aAw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=SBjP_iw3aAw"
+      },
+      {
         "video_id": "YR0-N_PGk-0",
         "title": "ආණ්ඩුවෙන් ජනතාවට අමතක කරවන්න හදන අවුරුදු දෙක - Hiru News",
         "channel": "Hiru TV",
@@ -214,39 +357,6 @@
         "duration_text": "5:58",
         "thumbnail": "https://i.ytimg.com/vi/YR0-N_PGk-0/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=YR0-N_PGk-0"
-      },
-      {
-        "video_id": "JvTHGHlyN1s",
-        "title": "දීමනා ඉල්ලා අදත් රටවට කර නැගුණු විරෝධතා.. - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-17T17:53:02Z",
-        "duration_sec": 193,
-        "duration_text": "3:13",
-        "thumbnail": "https://i.ytimg.com/vi/JvTHGHlyN1s/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=JvTHGHlyN1s"
-      },
-      {
-        "video_id": "XfJy0ZWS4B4",
-        "title": "රුසියාවෙන් ඉන්ධන ගේන්න ශ්‍රී ලංකාව සූදානම්.. - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-17T17:35:29Z",
-        "duration_sec": 190,
-        "duration_text": "3:10",
-        "thumbnail": "https://i.ytimg.com/vi/XfJy0ZWS4B4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=XfJy0ZWS4B4"
-      },
-      {
-        "video_id": "0WcEAkLin2A",
-        "title": "විධායක නිළධාරීන්ගේ සංගමය  සහ පරිපාලන සේවා සංගමය ජනපති හමුවෙයි - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-17T17:23:09Z",
-        "duration_sec": 183,
-        "duration_text": "3:03",
-        "thumbnail": "https://i.ytimg.com/vi/0WcEAkLin2A/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=0WcEAkLin2A"
       },
       {
         "video_id": "Zw84P_C2eck",
@@ -269,17 +379,6 @@
         "duration_text": "3:19",
         "thumbnail": "https://i.ytimg.com/vi/NqfYXlORGvg/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=NqfYXlORGvg"
-      },
-      {
-        "video_id": "gmW7YFZdLHM",
-        "title": "හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE | 2026-12-17",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-17T17:17:05Z",
-        "duration_sec": 2616,
-        "duration_text": "43:36",
-        "thumbnail": "https://i.ytimg.com/vi/gmW7YFZdLHM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=gmW7YFZdLHM"
       },
       {
         "video_id": "Fecydma8cwo",
@@ -583,6 +682,116 @@
     ],
     "Swarnavahini": [
       {
+        "video_id": "NmDOk64nEzw",
+        "title": "වාහන වලට ගහපු අමතර බද්ද අයින් වෙනවා නම්... ආණ්ඩුවට ඇති පීඩනය..",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:46:29Z",
+        "duration_sec": 226,
+        "duration_text": "3:46",
+        "thumbnail": "https://i.ytimg.com/vi/NmDOk64nEzw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=NmDOk64nEzw"
+      },
+      {
+        "video_id": "uI78z_nX80c",
+        "title": ".මහා බැංකුවේ ස්වාධීනත්වය ගැන ආයෙත් ආණ්ඩුවෙන් ඇහෙන කතාව...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:45:50Z",
+        "duration_sec": 384,
+        "duration_text": "6:24",
+        "thumbnail": "https://i.ytimg.com/vi/uI78z_nX80c/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=uI78z_nX80c"
+      },
+      {
+        "video_id": "0IFPT0tIfQo",
+        "title": "උද්ධමනය පාලනය කරන්නේ ආණ්ඩුව ද මහ බැංකුව ද? ඒක තනි ප්‍රයත්නයක් නෙවෙයි...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:45:23Z",
+        "duration_sec": 239,
+        "duration_text": "3:59",
+        "thumbnail": "https://i.ytimg.com/vi/0IFPT0tIfQo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=0IFPT0tIfQo"
+      },
+      {
+        "video_id": "iFhmkOczDPs",
+        "title": "ඒ ඔක්කොම හරි කෝ ආයෝජන.. ගැටලු ගණනාවක් තියෙනවා...නිකන් හිටිය නෙවෙයි..හෙමින් යනවා",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:44:58Z",
+        "duration_sec": 228,
+        "duration_text": "3:48",
+        "thumbnail": "https://i.ytimg.com/vi/iFhmkOczDPs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=iFhmkOczDPs"
+      },
+      {
+        "video_id": "dGFlS8c_tkg",
+        "title": "ඉස්සර ඩීල් දාලා රටට ආයෝජන ගෙනාවේ.. දූෂණයට පාර කැපුනේ එහෙම...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:44:33Z",
+        "duration_sec": 240,
+        "duration_text": "4:00",
+        "thumbnail": "https://i.ytimg.com/vi/dGFlS8c_tkg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=dGFlS8c_tkg"
+      },
+      {
+        "video_id": "f_g5TZBj1mA",
+        "title": "ආණ්ඩුවේ ණය ගැනීමේ සීමාව | ණය ගැනීමේ අර්බුදයන් ඇතිකරේ අපි නෙමෙයි...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:44:10Z",
+        "duration_sec": 427,
+        "duration_text": "7:07",
+        "thumbnail": "https://i.ytimg.com/vi/f_g5TZBj1mA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=f_g5TZBj1mA"
+      },
+      {
+        "video_id": "kQwgUARO9ZE",
+        "title": ".රටේ බඩු මිල වැඩිවෙන්නේ ලෝක තෙල් මිල වැඩිවෙන නිසාද? ඒකෙන් වෙන්නේ අපේ ආර්ථිකයට සෘණාත්මක බලපෑමක්...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T22:43:37Z",
+        "duration_sec": 539,
+        "duration_text": "8:59",
+        "thumbnail": "https://i.ytimg.com/vi/kQwgUARO9ZE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=kQwgUARO9ZE"
+      },
+      {
+        "video_id": "zKE1ybCkPoE",
+        "title": "රනිල්ගේ වැඩ පිළිවෙල නේද තාමත්  දුවන්නේ... 2032 ඉලක්කය 2025දීම අරගත්තා....",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T21:00:48Z",
+        "duration_sec": 270,
+        "duration_text": "4:30",
+        "thumbnail": "https://i.ytimg.com/vi/zKE1ybCkPoE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=zKE1ybCkPoE"
+      },
+      {
+        "video_id": "b3g8RN_6rpc",
+        "title": "මේ අවුරුදු දෙකේ අපි අත්පත් කරගත් දේවල් හැම තැනම තියෙනවා..",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T21:00:20Z",
+        "duration_sec": 202,
+        "duration_text": "3:22",
+        "thumbnail": "https://i.ytimg.com/vi/b3g8RN_6rpc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=b3g8RN_6rpc"
+      },
+      {
+        "video_id": "iEsQvovONww",
+        "title": "අයවැය තවත් කඩදහියයක් නොවෙන්නට අපි වග බලා ගන්නවා... සාර්ථකත්වය වෙනුවෙන් පිම්මක් ඉදිරියට...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T20:58:18Z",
+        "duration_sec": 333,
+        "duration_text": "5:33",
+        "thumbnail": "https://i.ytimg.com/vi/iEsQvovONww/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=iEsQvovONww"
+      },
+      {
         "video_id": "hLDVmH6fSwE",
         "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.17",
         "channel": "Swarnavahini",
@@ -592,28 +801,6 @@
         "duration_text": "42:15",
         "thumbnail": "https://i.ytimg.com/vi/hLDVmH6fSwE/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=hLDVmH6fSwE"
-      },
-      {
-        "video_id": "d4Qh72sNlS4",
-        "title": "\"අයවැය සාර්ථකව ක්‍රියාත්මක කිරීම සියළු රාජ්‍ය සේවකයින්ගේ වගකීමක්\" - ජනපති අනුර කියයි",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-17T17:42:01Z",
-        "duration_sec": 225,
-        "duration_text": "3:45",
-        "thumbnail": "https://i.ytimg.com/vi/d4Qh72sNlS4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=d4Qh72sNlS4"
-      },
-      {
-        "video_id": "oZo97CaYIps",
-        "title": "බදුල්ල සෙලවූ භූ කම්පනය \"කලබල වෙන්න එපා, හැබැයි සැළකිල්ලෙන් සිටින්න\"",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-17T17:39:21Z",
-        "duration_sec": 313,
-        "duration_text": "5:13",
-        "thumbnail": "https://i.ytimg.com/vi/oZo97CaYIps/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=oZo97CaYIps"
       },
       {
         "video_id": "naUhGrrPoLk",
@@ -680,50 +867,6 @@
         "duration_text": "18:00",
         "thumbnail": "https://i.ytimg.com/vi/jZ5w2Cx5t-A/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=jZ5w2Cx5t-A"
-      },
-      {
-        "video_id": "3PBc0jVDfSM",
-        "title": "තහනම් සංවිධානයේ නිර්මාතෘ  හා පාට මාරු වුණු කෞශල්‍යා ගැන  හිටපු මන්ත්‍රී අර්චුනා හෙළිදරව්ව",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-17T11:19:44Z",
-        "duration_sec": 1850,
-        "duration_text": "30:50",
-        "thumbnail": "https://i.ytimg.com/vi/3PBc0jVDfSM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=3PBc0jVDfSM"
-      },
-      {
-        "video_id": "zuT8i9pgBwE",
-        "title": "විශ්ව විද්‍යාලවල නවක වදය වැළැක්වීමට ප්‍රතිපත්තිවලින් ඔබ්බට ගොස් ඵලදායී ආයතනික ක්‍රියා මාර්ග ගතයුතුයි",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-17T10:54:16Z",
-        "duration_sec": 202,
-        "duration_text": "3:22",
-        "thumbnail": "https://i.ytimg.com/vi/zuT8i9pgBwE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=zuT8i9pgBwE"
-      },
-      {
-        "video_id": "MdSuAGJIZjA",
-        "title": "අතිරේක භෝග ප්‍රවර්ධනය උදෙසා රජයෙන් විශේෂ වගා කිරීමේ වැඩසටහනක්...",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-17T09:44:48Z",
-        "duration_sec": 236,
-        "duration_text": "3:56",
-        "thumbnail": "https://i.ytimg.com/vi/MdSuAGJIZjA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=MdSuAGJIZjA"
-      },
-      {
-        "video_id": "WUTWcnlVziU",
-        "title": "කොළඹ විශ්ව විද්‍යාලයේ මානව සම්පත් අභිවර්ධන ආයතනය සංවිධානය කළ ජාත්‍යන්තර පර්යේෂණ සමුළුව",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-17T09:44:36Z",
-        "duration_sec": 241,
-        "duration_text": "4:01",
-        "thumbnail": "https://i.ytimg.com/vi/WUTWcnlVziU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=WUTWcnlVziU"
       },
       {
         "video_id": "LdMIdoqGT6M",
