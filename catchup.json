@@ -1,9 +1,42 @@
 {
-  "updated_at": "2026-12-16T22:56:58.811342+00:00",
+  "updated_at": "2026-12-17T05:03:26.751051+00:00",
   "window_hours": 72,
-  "total_videos": 102,
+  "total_videos": 95,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "0G72qeFtDRA",
+        "title": "හාලිඇල භූ කම්පන 2කින් මධ්‍යම කඳුකරය හෙල්ලෙයි | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-17T02:10:50Z",
+        "duration_sec": 198,
+        "duration_text": "3:18",
+        "thumbnail": "https://i.ytimg.com/vi/0G72qeFtDRA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=0G72qeFtDRA"
+      },
+      {
+        "video_id": "XYD3vxj60g8",
+        "title": "ලංකාව අමෙරිකා බැංකු නඩුවකින් පරදී - ඩොලර් මිලියන 370ක් ගෙවන්න වෙයි | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-17T02:10:16Z",
+        "duration_sec": 330,
+        "duration_text": "5:30",
+        "thumbnail": "https://i.ytimg.com/vi/XYD3vxj60g8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=XYD3vxj60g8"
+      },
+      {
+        "video_id": "enOIIA6MOt0",
+        "title": "\"Derana Aruna දෙරණ අරුණ | Sri Lanka's Breakfast Show - 2026.12.17 - TV Derana\"",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-17T02:05:26Z",
+        "duration_sec": 3971,
+        "duration_text": "1:06:11",
+        "thumbnail": "https://i.ytimg.com/vi/enOIIA6MOt0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=enOIIA6MOt0"
+      },
       {
         "video_id": "9aUBpqHdFsA",
         "title": "Global Angle |  සෙලෙන්ස්කිගේ පරිත්‍යාගය?  | 2026.12.16",
@@ -36,39 +69,6 @@
         "duration_text": "29:38",
         "thumbnail": "https://i.ytimg.com/vi/1df92Q22xHc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=1df92Q22xHc"
-      },
-      {
-        "video_id": "z3BbhIX-pKg",
-        "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.16 | Ada Derana Late Night News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-16T17:13:08Z",
-        "duration_sec": 2218,
-        "duration_text": "36:58",
-        "thumbnail": "https://i.ytimg.com/vi/z3BbhIX-pKg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=z3BbhIX-pKg"
-      },
-      {
-        "video_id": "qz9t5kWNV_U",
-        "title": "Sri Lanka to seek legal advice after Hamilton Reserve Bank wins $370 million judgment from US court",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-16T16:45:56Z",
-        "duration_sec": 221,
-        "duration_text": "3:41",
-        "thumbnail": "https://i.ytimg.com/vi/qz9t5kWNV_U/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=qz9t5kWNV_U"
-      },
-      {
-        "video_id": "3IZIesmuEqw",
-        "title": "MP Namal Rajapaksa remains remanded as Magistrate's Court refuses to issue order on bail motion",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-16T16:45:41Z",
-        "duration_sec": 338,
-        "duration_text": "5:38",
-        "thumbnail": "https://i.ytimg.com/vi/3IZIesmuEqw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=3IZIesmuEqw"
       },
       {
         "video_id": "z3srdhr0yEc",
@@ -126,39 +126,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=g-E8mQ3TXec"
       },
       {
-        "video_id": "GDjNr2Ks6vY",
-        "title": "නාමල් රිමාන්ඩ් ද ? නැද්ද ? - \"මෝසමට අදාළව නියෝගයක් නෑ...\" | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-16T14:16:37Z",
-        "duration_sec": 235,
-        "duration_text": "3:55",
-        "thumbnail": "https://i.ytimg.com/vi/GDjNr2Ks6vY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=GDjNr2Ks6vY"
-      },
-      {
-        "video_id": "d1zMI8BX7ro",
-        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.16 | Ada Derana Prime Time News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-16T14:10:26Z",
-        "duration_sec": 2023,
-        "duration_text": "33:43",
-        "thumbnail": "https://i.ytimg.com/vi/d1zMI8BX7ro/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=d1zMI8BX7ro"
-      },
-      {
-        "video_id": "lGL9mCp-zEY",
-        "title": "ණය ඉල්ලන් පස්සෙන් එන හැමිල්ටන් \"අභියාචනා කරන්න තව එක අවස්ථාවක් තියෙනවා....\"",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-16T14:00:13Z",
-        "duration_sec": 234,
-        "duration_text": "3:54",
-        "thumbnail": "https://i.ytimg.com/vi/lGL9mCp-zEY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=lGL9mCp-zEY"
-      },
-      {
         "video_id": "SlQGr-n2r4o",
         "title": "Sammane (සම්මානේ) | Episode 28 | 16th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -190,31 +157,42 @@
         "duration_text": "2:12:57",
         "thumbnail": "https://i.ytimg.com/vi/shXAO77nmfA/hqdefault.jpg?v=6b228cd2",
         "youtube_url": "https://www.youtube.com/watch?v=shXAO77nmfA"
-      },
-      {
-        "video_id": "nD5mJjy2Ckc",
-        "title": "Man Adarei (මං ආදරෙයි) | Episode 291 | 15th December 2026 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2026-12-15T16:00:08Z",
-        "duration_sec": 1041,
-        "duration_text": "17:21",
-        "thumbnail": "https://i.ytimg.com/vi/nD5mJjy2Ckc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=nD5mJjy2Ckc"
-      },
-      {
-        "video_id": "PCB9oUD9CjE",
-        "title": "Hathweni Manali (හත්වෙනි මනාලි) | Episode 48 | 15th December 2026 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2026-12-15T15:30:07Z",
-        "duration_sec": 1257,
-        "duration_text": "20:57",
-        "thumbnail": "https://i.ytimg.com/vi/PCB9oUD9CjE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=PCB9oUD9CjE"
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "B6jzhJHuI1o",
+        "title": "\"ඊයේ ඇති වුණේ සුළු භූ කම්පන තත්ත්වයක්...",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T04:41:12Z",
+        "duration_sec": 567,
+        "duration_text": "9:27",
+        "thumbnail": "https://i.ytimg.com/vi/B6jzhJHuI1o/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=B6jzhJHuI1o"
+      },
+      {
+        "video_id": "obiNyLgk1-I",
+        "title": "Hiru TV Paththare Visthare - හිරු ටීවී පත්තරේ විස්තරේ LIVE | 2026-12-17 | Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T02:20:53Z",
+        "duration_sec": 4101,
+        "duration_text": "1:08:21",
+        "thumbnail": "https://i.ytimg.com/vi/obiNyLgk1-I/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=obiNyLgk1-I"
+      },
+      {
+        "video_id": "Nt6bjoxj8mQ",
+        "title": "හාලිඇල භූ කම්පන දෙකක්ජලාශ ආශ්‍රිත පාෂාණ තට්ටුවලට එල්ලවන පීඩනය චලනයට හේතුවිය හැකියි- Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-17T01:33:44Z",
+        "duration_sec": 190,
+        "duration_text": "3:10",
+        "thumbnail": "https://i.ytimg.com/vi/Nt6bjoxj8mQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Nt6bjoxj8mQ"
+      },
       {
         "video_id": "y3KwA02hNVo",
         "title": "Muragala - මුරගල | සද්ද ශබ්ද සහ අර්ථ | Episode 44 | 2026-12-16",
@@ -225,28 +203,6 @@
         "duration_text": "1:34:51",
         "thumbnail": "https://i.ytimg.com/vi/y3KwA02hNVo/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=y3KwA02hNVo"
-      },
-      {
-        "video_id": "XhNohody530",
-        "title": "කැකිරාවේ නිවාස රැසක ජනතාවට රු.40000 සිට ලක්ෂ 3ක් දක්වා වතුර බිල්- Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-16T20:29:47Z",
-        "duration_sec": 216,
-        "duration_text": "3:36",
-        "thumbnail": "https://i.ytimg.com/vi/XhNohody530/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=XhNohody530"
-      },
-      {
-        "video_id": "uGNk24Hbtcc",
-        "title": "තලාව හෝටලයක වරිපනම් ගැටළුවක් නිසා මතුවූ උණුසුම - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-16T18:00:55Z",
-        "duration_sec": 242,
-        "duration_text": "4:02",
-        "thumbnail": "https://i.ytimg.com/vi/uGNk24Hbtcc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=uGNk24Hbtcc"
       },
       {
         "video_id": "ceqHVidtAsM",
@@ -269,39 +225,6 @@
         "duration_text": "3:11",
         "thumbnail": "https://i.ytimg.com/vi/SynA2EE-PNE/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=SynA2EE-PNE"
-      },
-      {
-        "video_id": "OaptHgp04kc",
-        "title": "චන්දරේට ලෙඩේ තියෙන්නේ හිතේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-16T17:30:04Z",
-        "duration_sec": 265,
-        "duration_text": "4:25",
-        "thumbnail": "https://i.ytimg.com/vi/OaptHgp04kc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=OaptHgp04kc"
-      },
-      {
-        "video_id": "_XSlvqhErBM",
-        "title": "කෝච්චියයි දුවයි එක වගේ කියන්නේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-16T17:29:05Z",
-        "duration_sec": 202,
-        "duration_text": "3:22",
-        "thumbnail": "https://i.ytimg.com/vi/_XSlvqhErBM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=_XSlvqhErBM"
-      },
-      {
-        "video_id": "mkWLc7IQMAQ",
-        "title": "LIVE 🔴 හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE |2026-12-16",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-16T17:17:57Z",
-        "duration_sec": 2249,
-        "duration_text": "37:29",
-        "thumbnail": "https://i.ytimg.com/vi/mkWLc7IQMAQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=mkWLc7IQMAQ"
       }
     ],
     "Sirasa TV": [
@@ -417,6 +340,17 @@
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "0ubhy9moyt0",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 17th December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-17T02:20:25Z",
+        "duration_sec": 4376,
+        "duration_text": "1:12:56",
+        "thumbnail": "https://i.ytimg.com/vi/0ubhy9moyt0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=0ubhy9moyt0"
+      },
       {
         "video_id": "WPhbi-y4o9k",
         "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.16",
@@ -570,17 +504,6 @@
         "duration_text": "4:57",
         "thumbnail": "https://i.ytimg.com/vi/Ti38fZGRUug/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=Ti38fZGRUug"
-      },
-      {
-        "video_id": "hs_54dVAncw",
-        "title": "ඉල්ලීම්වලට ප්‍රතිචාර නොලැබීම ගැන විරෝධය පළ කරමින් දිවයින පුරා රාජ්‍ය විශ්වවිද්‍යාල සේවකයින් වර්ජනයක්",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-16T09:26:17Z",
-        "duration_sec": 186,
-        "duration_text": "3:06",
-        "thumbnail": "https://i.ytimg.com/vi/hs_54dVAncw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=hs_54dVAncw"
       },
       {
         "video_id": "kb1uTvLyWXE",
@@ -864,6 +787,61 @@
     ],
     "Siyatha TV": [
       {
+        "video_id": "HRZoJfaC8Kk",
+        "title": "පවුලක් විදියට ධනාත්මකව හිතන්නේ කොහොමද? | Adaraneeya Jeewithaya | 17 - 12 - 2026",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-17T04:53:27Z",
+        "duration_sec": 1528,
+        "duration_text": "25:28",
+        "thumbnail": "https://i.ytimg.com/vi/HRZoJfaC8Kk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=HRZoJfaC8Kk"
+      },
+      {
+        "video_id": "83mlyJyzLKU",
+        "title": "🔴 Live | Siyatha Paththare | සියත පත්තරේ | 17 -  12 - 2026 | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-17T01:59:29Z",
+        "duration_sec": 4180,
+        "duration_text": "1:09:40",
+        "thumbnail": "https://i.ytimg.com/vi/83mlyJyzLKU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=83mlyJyzLKU"
+      },
+      {
+        "video_id": "5Wb2Hdj5YnA",
+        "title": "අයි.පී.එල් ඉතිහාසයේ වැඩිම ලන්සුව මතීෂට ඒත් ලැබෙන්නේ ඉන්දීය කෝටි 18යි",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-17T01:55:59Z",
+        "duration_sec": 234,
+        "duration_text": "3:54",
+        "thumbnail": "https://i.ytimg.com/vi/5Wb2Hdj5YnA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=5Wb2Hdj5YnA"
+      },
+      {
+        "video_id": "W9l4NFJaTLU",
+        "title": "සුද්දන්ට රා කට්ටක් දෙන්න ලෑස්තිය",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-17T01:17:13Z",
+        "duration_sec": 241,
+        "duration_text": "4:01",
+        "thumbnail": "https://i.ytimg.com/vi/W9l4NFJaTLU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=W9l4NFJaTLU"
+      },
+      {
+        "video_id": "Ioj1iq7eArg",
+        "title": "ලංකාව ඇමෙරිකා බැංකු නඩුවකින් පරදී",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-17T01:02:41Z",
+        "duration_sec": 312,
+        "duration_text": "5:12",
+        "thumbnail": "https://i.ytimg.com/vi/Ioj1iq7eArg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Ioj1iq7eArg"
+      },
+      {
         "video_id": "3r_y9lhew78",
         "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 26 || 16th December 2026 || Siyatha TV #teledrama",
         "channel": "Siyatha TV",
@@ -1071,61 +1049,6 @@
         "duration_text": "24:11",
         "thumbnail": "https://i.ytimg.com/vi/CzrANnwIdt4/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=CzrANnwIdt4"
-      },
-      {
-        "video_id": "lKjzKb_i5TM",
-        "title": "යොවුන් වියේදී දරුවන් තුළ සිදුවන වෙනස්වීම්වලට අවබෝධයෙන් මුහුණ දීමට උපදෙස් රැසක්",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-15T04:36:35Z",
-        "duration_sec": 1212,
-        "duration_text": "20:12",
-        "thumbnail": "https://i.ytimg.com/vi/lKjzKb_i5TM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=lKjzKb_i5TM"
-      },
-      {
-        "video_id": "N2TldnSLimg",
-        "title": "පවුල තුළ පවතින අන්‍යෝන්‍ය පිළිගැනීම පුද්ගලයකුගේ පෞරුෂය හා අනාගතය තීරණය කිරීමට කොතරම් වැදගත්ද?",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-15T04:18:00Z",
-        "duration_sec": 1657,
-        "duration_text": "27:37",
-        "thumbnail": "https://i.ytimg.com/vi/N2TldnSLimg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=N2TldnSLimg"
-      },
-      {
-        "video_id": "w8OJsoJIolk",
-        "title": "🔴 Live | Siyatha Paththare | සියත පත්තරේ | 15 -  12 - 2026 | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-15T01:57:56Z",
-        "duration_sec": 4022,
-        "duration_text": "1:07:02",
-        "thumbnail": "https://i.ytimg.com/vi/w8OJsoJIolk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=w8OJsoJIolk"
-      },
-      {
-        "video_id": "kG1TPQj3hFI",
-        "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 24 || 14th December 2026 || Siyatha TV #teledrama",
-        "channel": "Siyatha TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-14T15:30:09Z",
-        "duration_sec": 1104,
-        "duration_text": "18:24",
-        "thumbnail": "https://i.ytimg.com/vi/kG1TPQj3hFI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=kG1TPQj3hFI"
-      },
-      {
-        "video_id": "6-ihmVu198o",
-        "title": "Duvili (දූවිලි) || Episode 91 || 14th December 2026 || Siyatha TV #teledrama",
-        "channel": "Siyatha TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-14T15:00:11Z",
-        "duration_sec": 1091,
-        "duration_text": "18:11",
-        "thumbnail": "https://i.ytimg.com/vi/6-ihmVu198o/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6-ihmVu198o"
       }
     ],
     "Shraddha TV": [
