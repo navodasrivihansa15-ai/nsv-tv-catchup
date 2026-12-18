@@ -1,9 +1,20 @@
 {
-  "updated_at": "2026-12-18T18:41:31.689914+00:00",
+  "updated_at": "2026-12-18T23:26:09.166970+00:00",
   "window_hours": 72,
-  "total_videos": 111,
+  "total_videos": 112,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "Y8YRWAR7y14",
+        "title": "BIG FOCUS | හැමිල්ටන් රිසර්ව් නඩු තීන්දුවට ශ්‍රී ලංකාවේ ප්‍රතිචාරය ? |  2026.12.18",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-18T20:08:10Z",
+        "duration_sec": 3052,
+        "duration_text": "50:52",
+        "thumbnail": "https://i.ytimg.com/vi/Y8YRWAR7y14/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Y8YRWAR7y14"
+      },
       {
         "video_id": "8FfXaVdQTo4",
         "title": "ජනපති සමග සාකච්ඡා කළ GMOA ඉල්ලීම් ගැන ජනපති මාධ්‍ය අංශයෙන් නිවේදනයක්...  | Ada Derana",
@@ -260,6 +271,17 @@
     ],
     "Hiru TV": [
       {
+        "video_id": "9YqCbbHqc9Q",
+        "title": "HOUSE FULL | Episode 155 | 2026-12-18 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-18T19:03:29Z",
+        "duration_sec": 5257,
+        "duration_text": "1:27:37",
+        "thumbnail": "https://i.ytimg.com/vi/9YqCbbHqc9Q/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=9YqCbbHqc9Q"
+      },
+      {
         "video_id": "SezRg7cL6AU",
         "title": "ඔයා මට අඬන්නවත් දෙන්නේ නැද්ද ?",
         "channel": "Hiru TV",
@@ -456,17 +478,6 @@
         "duration_text": "4:06",
         "thumbnail": "https://i.ytimg.com/vi/zzlxDuMfmY8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=zzlxDuMfmY8"
-      },
-      {
-        "video_id": "kBH_mqkDBy0",
-        "title": "සෙල්ලක්කාර දොස්තර කෙල්ලෙක්ගේ ජිවිතයක් එක්ක කරන සෙල්ලම්",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T08:43:05Z",
-        "duration_sec": 204,
-        "duration_text": "3:24",
-        "thumbnail": "https://i.ytimg.com/vi/kBH_mqkDBy0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=kBH_mqkDBy0"
       }
     ],
     "Sirasa TV": [
