@@ -1,9 +1,42 @@
 {
-  "updated_at": "2026-12-20T23:10:20.895679+00:00",
+  "updated_at": "2026-12-21T04:38:46.995093+00:00",
   "window_hours": 72,
-  "total_videos": 106,
+  "total_videos": 95,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "BXm09S7nk7s",
+        "title": "මැදගම්පිටියේ විජිත ධම්ම හිමිගෙන් ජනපතිට උපදෙස් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-21T04:10:05Z",
+        "duration_sec": 436,
+        "duration_text": "7:16",
+        "thumbnail": "https://i.ytimg.com/vi/BXm09S7nk7s/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=BXm09S7nk7s"
+      },
+      {
+        "video_id": "kfZfbXWMDH8",
+        "title": "Derana Aruna | දෙරණ අරුණ | Sri Lanka's Breakfast Show - 2026.12.21 - TV Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-21T02:06:37Z",
+        "duration_sec": 4105,
+        "duration_text": "1:08:25",
+        "thumbnail": "https://i.ytimg.com/vi/kfZfbXWMDH8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=kfZfbXWMDH8"
+      },
+      {
+        "video_id": "VnmF3mNDFJw",
+        "title": "අඩුපීඩන කලාපය අද පීඩන අවපාතයක් වන ලකුණු!  | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-21T01:48:17Z",
+        "duration_sec": 330,
+        "duration_text": "5:30",
+        "thumbnail": "https://i.ytimg.com/vi/VnmF3mNDFJw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=VnmF3mNDFJw"
+      },
       {
         "video_id": "_P8qYz_ASjk",
         "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.20 | Ada Derana Late Night News Bulletin",
@@ -49,50 +82,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=TGuIlAB-33w"
       },
       {
-        "video_id": "yO7kwArRJ_I",
-        "title": "වී විසිවේ - බඩඉරිඟු පැළවේ... \"තව ටික කාලයයි.. අපිට කරන්න පුළුවන් දේ කතිරය ගහලා කරනවා\" | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-20T14:30:15Z",
-        "duration_sec": 235,
-        "duration_text": "3:55",
-        "thumbnail": "https://i.ytimg.com/vi/yO7kwArRJ_I/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=yO7kwArRJ_I"
-      },
-      {
-        "video_id": "d1VaogKJFe4",
-        "title": "රෑ නවය හමාරයි - සාදය හමාරයි...උඩවලවේ බඩුත් එක්ක මාට්ටු වෙච්ච අය ඇපපිට එළියට.. | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-20T14:09:58Z",
-        "duration_sec": 222,
-        "duration_text": "3:42",
-        "thumbnail": "https://i.ytimg.com/vi/d1VaogKJFe4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=d1VaogKJFe4"
-      },
-      {
-        "video_id": "6WKMkYYzgCg",
-        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.20 | Ada Derana Prime Time News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-20T14:08:48Z",
-        "duration_sec": 2599,
-        "duration_text": "43:19",
-        "thumbnail": "https://i.ytimg.com/vi/6WKMkYYzgCg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6WKMkYYzgCg"
-      },
-      {
-        "video_id": "LwYK63O_PXw",
-        "title": "මහ දවාලේ සිදු වූ කොල්ලුපිටියේ කොල්ලය ගැන අලුත්ම හෝඩුවාව...\"පොලිසියෙන් අපිට සාධාරණයක් ඉටුවුණේ නැහැ\"",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-20T13:56:48Z",
-        "duration_sec": 240,
-        "duration_text": "4:00",
-        "thumbnail": "https://i.ytimg.com/vi/LwYK63O_PXw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=LwYK63O_PXw"
-      },
-      {
         "video_id": "4cVJwDjmco8",
         "title": "Bodin Gedara (බෝඩිං ගෙදර) | Episode 31 | 20th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -102,17 +91,6 @@
         "duration_text": "36:02",
         "thumbnail": "https://i.ytimg.com/vi/4cVJwDjmco8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=4cVJwDjmco8"
-      },
-      {
-        "video_id": "t_oE3ngTdKU",
-        "title": "ප්‍රදේශ කිහිපයකට මි.මී 100 ඉක්මවූ වැසි... | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-20T12:57:28Z",
-        "duration_sec": 243,
-        "duration_text": "4:03",
-        "thumbnail": "https://i.ytimg.com/vi/t_oE3ngTdKU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=t_oE3ngTdKU"
       },
       {
         "video_id": "5u8ifO2xynk",
@@ -135,17 +113,6 @@
         "duration_text": "21:22",
         "thumbnail": "https://i.ytimg.com/vi/AuhIN809o3Q/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=AuhIN809o3Q"
-      },
-      {
-        "video_id": "2YfKfghDClA",
-        "title": "ලැබෙන වැස්ස ගැන අවධානයෙන් ඉන්න! - නාය ලක්ෂණ දුටු විගස ජීවිත ආරක්ෂාව සලසා ගන්න... | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-20T11:11:52Z",
-        "duration_sec": 205,
-        "duration_text": "3:25",
-        "thumbnail": "https://i.ytimg.com/vi/2YfKfghDClA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=2YfKfghDClA"
       },
       {
         "video_id": "GpTt_Y44hQI",
@@ -260,6 +227,39 @@
     ],
     "Hiru TV": [
       {
+        "video_id": "wKwjnQx-gjM",
+        "title": "වින්දනීය උදෑසන | බුධ - ධනු රාශිගත වීම  | විශේෂ ජ්‍යොතිෂ විග්‍රහය | 2026-12-21",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-21T03:46:11Z",
+        "duration_sec": 2675,
+        "duration_text": "44:35",
+        "thumbnail": "https://i.ytimg.com/vi/wKwjnQx-gjM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=wKwjnQx-gjM"
+      },
+      {
+        "video_id": "K_lc6opXZrQ",
+        "title": "පාස්කු ප්‍රහාරකයන්ට ගිනිඅවි දුන් හමුදා නිලධාරියා රඳවාගෙන ප්‍රශ්න කරයි - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-21T02:33:25Z",
+        "duration_sec": 329,
+        "duration_text": "5:29",
+        "thumbnail": "https://i.ytimg.com/vi/K_lc6opXZrQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=K_lc6opXZrQ"
+      },
+      {
+        "video_id": "EKW2AH0Vk_c",
+        "title": "Hiru TV Paththare Visthare - හිරු ටීවී පත්තරේ විස්තරේ LIVE | 2026-12-21 | Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-21T02:15:55Z",
+        "duration_sec": 4871,
+        "duration_text": "1:21:11",
+        "thumbnail": "https://i.ytimg.com/vi/EKW2AH0Vk_c/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=EKW2AH0Vk_c"
+      },
+      {
         "video_id": "rHTKKnyPeu8",
         "title": "\"මේක කෙටියි.. දැහැමෙන් සෙමෙන් පාලනය කරන්න- Hiru News#",
         "channel": "Hiru TV",
@@ -313,61 +313,6 @@
         "duration_text": "30:43",
         "thumbnail": "https://i.ytimg.com/vi/cEdJQM8yM_Y/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=cEdJQM8yM_Y"
-      },
-      {
-        "video_id": "ox-NZYAk97s",
-        "title": "ඉන්දියාව එක්ක යළිත් එට්කා ගහන්න සැරසෙන ලංකාව - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-20T14:47:05Z",
-        "duration_sec": 192,
-        "duration_text": "3:12",
-        "thumbnail": "https://i.ytimg.com/vi/ox-NZYAk97s/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ox-NZYAk97s"
-      },
-      {
-        "video_id": "xsu43ZL1FUg",
-        "title": "කොල්ලුපිටියේ ගෙදරකට පැන යකා නැටූ අටේ කල්ලිය.. CCTV කැමරාවේ සාක්ෂි එළියට\" - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-20T14:24:39Z",
-        "duration_sec": 252,
-        "duration_text": "4:12",
-        "thumbnail": "https://i.ytimg.com/vi/xsu43ZL1FUg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=xsu43ZL1FUg"
-      },
-      {
-        "video_id": "Agq3PIn-LPM",
-        "title": "තද මීදුමකින් ප්‍රදේශ රැසක් වැසෙයි..  - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-20T14:18:02Z",
-        "duration_sec": 276,
-        "duration_text": "4:36",
-        "thumbnail": "https://i.ytimg.com/vi/Agq3PIn-LPM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Agq3PIn-LPM"
-      },
-      {
-        "video_id": "iM-z93OJn1I",
-        "title": "හිරු සවස 6.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 6:55 PM LIVE | 2026-12-20 | Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-20T14:15:04Z",
-        "duration_sec": 2264,
-        "duration_text": "37:44",
-        "thumbnail": "https://i.ytimg.com/vi/iM-z93OJn1I/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=iM-z93OJn1I"
-      },
-      {
-        "video_id": "QU4ES2jIiRQ",
-        "title": "පාස්කු ප්‍රහාරයට ඇල්ලූ ලුතිනන් කර්නල්ගේ පැටිකිරිය  - Hiru News#HiruNews #HiruNewsLK #TruthAtAllCosts",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-20T13:58:13Z",
-        "duration_sec": 288,
-        "duration_text": "4:48",
-        "thumbnail": "https://i.ytimg.com/vi/QU4ES2jIiRQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=QU4ES2jIiRQ"
       },
       {
         "video_id": "Q7tBAGzVL4w",
@@ -472,7 +417,7 @@
     "Sirasa TV": [
       {
         "video_id": "JQ7d8kCKZCE",
-        "title": "YakBandi Gedara (යක්බැඳි ගෙදර) Episode 22 | 21st December 2026 | Sirasa TV",
+        "title": "YakBandi Gedara (යක්බැඳි ගෙදර) Episode 22 | 20th December 2026 | Sirasa TV",
         "channel": "Sirasa TV",
         "category": "Teledramas",
         "published_at": "2026-12-20T16:15:10Z",
@@ -583,6 +528,28 @@
     ],
     "Swarnavahini": [
       {
+        "video_id": "SJUW0RyA20o",
+        "title": "උත්සව සමයේ තර වූ පොලිස් ආරක්ෂාව ගැනපොලිස් මාධ්‍ය ප්‍රකාශක දැක් වූ අදහස්",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-21T03:45:55Z",
+        "duration_sec": 781,
+        "duration_text": "13:01",
+        "thumbnail": "https://i.ytimg.com/vi/SJUW0RyA20o/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=SJUW0RyA20o"
+      },
+      {
+        "video_id": "bAX4KmfZtaw",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 21st December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-20T23:34:36Z",
+        "duration_sec": 4379,
+        "duration_text": "1:12:59",
+        "thumbnail": "https://i.ytimg.com/vi/bAX4KmfZtaw/hqdefault.jpg?v=6b28660e",
+        "youtube_url": "https://www.youtube.com/watch?v=bAX4KmfZtaw"
+      },
+      {
         "video_id": "Qp1Es_on4kA",
         "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.20",
         "channel": "Swarnavahini",
@@ -680,17 +647,6 @@
         "duration_text": "3:04",
         "thumbnail": "https://i.ytimg.com/vi/5D2dmB68Hmg/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=5D2dmB68Hmg"
-      },
-      {
-        "video_id": "Z8TR_9NWEFQ",
-        "title": "එකම කොන්ත්‍රාත්කරුවෙකුට ව්‍යාපෘති 629ක්... කෝපා කමිටුවේ අවධානය යොමුවෙයි",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-20T11:59:03Z",
-        "duration_sec": 192,
-        "duration_text": "3:12",
-        "thumbnail": "https://i.ytimg.com/vi/Z8TR_9NWEFQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Z8TR_9NWEFQ"
       },
       {
         "video_id": "NJdIE7BwR1E",
@@ -832,8 +788,8 @@
         "channel": "ITN Sri Lanka",
         "category": "Teledramas",
         "published_at": "2026-12-19T15:40:07Z",
-        "duration_sec": 1157,
-        "duration_text": "19:17",
+        "duration_sec": 1156,
+        "duration_text": "19:16",
         "thumbnail": "https://i.ytimg.com/vi/x6JloWOeIdA/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=x6JloWOeIdA"
       },
@@ -985,6 +941,17 @@
     ],
     "Siyatha TV": [
       {
+        "video_id": "t8_qyQ-OorY",
+        "title": "🔴 Live | Siyatha Paththare | සියත පත්තරේ | 21 -  12 - 2026 | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-21T02:06:14Z",
+        "duration_sec": 4461,
+        "duration_text": "1:14:21",
+        "thumbnail": "https://i.ytimg.com/vi/t8_qyQ-OorY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=t8_qyQ-OorY"
+      },
+      {
         "video_id": "Xf4awAkXNLY",
         "title": "ආරාධනා වෙනුවෙන් ගයාන් වෙනස් කරගත්තු දේ 🥰",
         "channel": "Siyatha TV",
@@ -1034,8 +1001,8 @@
         "channel": "Siyatha TV",
         "category": "Programs",
         "published_at": "2026-12-20T02:04:52Z",
-        "duration_sec": 4441,
-        "duration_text": "1:14:01",
+        "duration_sec": 4427,
+        "duration_text": "1:13:47",
         "thumbnail": "https://i.ytimg.com/vi/zVZGf2c75Kw/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=zVZGf2c75Kw"
       },
@@ -1082,94 +1049,6 @@
         "duration_text": "4:17",
         "thumbnail": "https://i.ytimg.com/vi/I4WiI0qyjww/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=I4WiI0qyjww"
-      },
-      {
-        "video_id": "5GgImGbpmCg",
-        "title": "Maa Malata (මෑ මලට) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T14:45:38Z",
-        "duration_sec": 278,
-        "duration_text": "4:38",
-        "thumbnail": "https://i.ytimg.com/vi/5GgImGbpmCg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=5GgImGbpmCg"
-      },
-      {
-        "video_id": "LTwHnYLec9Y",
-        "title": "Wadum Geya (වැඳුම් ගෙය) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T14:45:19Z",
-        "duration_sec": 370,
-        "duration_text": "6:10",
-        "thumbnail": "https://i.ytimg.com/vi/LTwHnYLec9Y/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=LTwHnYLec9Y"
-      },
-      {
-        "video_id": "4t6vWzDF1FE",
-        "title": "Kaanthi (කාන්ති) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T14:30:25Z",
-        "duration_sec": 240,
-        "duration_text": "4:00",
-        "thumbnail": "https://i.ytimg.com/vi/4t6vWzDF1FE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=4t6vWzDF1FE"
-      },
-      {
-        "video_id": "VAeB21Ojv9U",
-        "title": "Vethala Vethala - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T14:15:33Z",
-        "duration_sec": 239,
-        "duration_text": "3:59",
-        "thumbnail": "https://i.ytimg.com/vi/VAeB21Ojv9U/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=VAeB21Ojv9U"
-      },
-      {
-        "video_id": "FvxPztWAP_4",
-        "title": "Blues Wannam (Blues වන්නම) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T14:00:22Z",
-        "duration_sec": 260,
-        "duration_text": "4:20",
-        "thumbnail": "https://i.ytimg.com/vi/FvxPztWAP_4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=FvxPztWAP_4"
-      },
-      {
-        "video_id": "rKEUz_a0Xp8",
-        "title": "Hithe Banda Ale ( හිතේ බැන්ද ආලේ ) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T13:45:39Z",
-        "duration_sec": 224,
-        "duration_text": "3:44",
-        "thumbnail": "https://i.ytimg.com/vi/rKEUz_a0Xp8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=rKEUz_a0Xp8"
-      },
-      {
-        "video_id": "feF1lbOQCuU",
-        "title": "Chai Wala (චායි වලා) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T13:30:08Z",
-        "duration_sec": 207,
-        "duration_text": "3:27",
-        "thumbnail": "https://i.ytimg.com/vi/feF1lbOQCuU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=feF1lbOQCuU"
-      },
-      {
-        "video_id": "THQs_6hbkBI",
-        "title": "Kakuli (කැකුලී) - Ravi Royster | Prime Studio | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-18T13:16:31Z",
-        "duration_sec": 277,
-        "duration_text": "4:37",
-        "thumbnail": "https://i.ytimg.com/vi/THQs_6hbkBI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=THQs_6hbkBI"
       }
     ],
     "Shraddha TV": [
