@@ -1,9 +1,119 @@
 {
-  "updated_at": "2026-12-21T22:53:10.375674+00:00",
+  "updated_at": "2026-12-22T05:56:04.723386+00:00",
   "window_hours": 72,
-  "total_videos": 128,
+  "total_videos": 124,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "-wGLSuHUCas",
+        "title": "දොස්තර සිහිනය හිතේ තියාගෙන ජීව විද්‍යාවෙන් ලංකාවේ අංක 1 වුණ ත්‍රිත්ව විද්‍යාලයේ මෙවිදු | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T05:53:12Z",
+        "duration_sec": 233,
+        "duration_text": "3:53",
+        "thumbnail": "https://i.ytimg.com/vi/-wGLSuHUCas/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-wGLSuHUCas"
+      },
+      {
+        "video_id": "er4Vg5-Yz9g",
+        "title": "ලංකාවෙන්ම ගණන්වලින් ප්‍රථමයා වූ ආනන්දේ සෙතුල් හීන සැබෑකර ගත් හැටි...",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T05:47:58Z",
+        "duration_sec": 323,
+        "duration_text": "5:23",
+        "thumbnail": "https://i.ytimg.com/vi/er4Vg5-Yz9g/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=er4Vg5-Yz9g"
+      },
+      {
+        "video_id": "up0p2mJcpG0",
+        "title": "ජෛව පද්ධති තාක්ෂණවේදයෙන් දිවයිනේ ප්‍රථමයා... ගම්පහ බණ්ඩාරනායකයේ ඉඳුවර රටටම කිව්ව කතාව | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T05:06:20Z",
+        "duration_sec": 259,
+        "duration_text": "4:19",
+        "thumbnail": "https://i.ytimg.com/vi/up0p2mJcpG0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=up0p2mJcpG0"
+      },
+      {
+        "video_id": "Kc1zFMViolQ",
+        "title": "විෂය ධාරා අනුව ලංකාවම හොල්ලපු විශිෂ්ටයෝ මෙන්න - ප්‍රථමයින් කොළඹ, ගම්පහ සහ මහනුවරින් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T04:01:45Z",
+        "duration_sec": 338,
+        "duration_text": "5:38",
+        "thumbnail": "https://i.ytimg.com/vi/Kc1zFMViolQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Kc1zFMViolQ"
+      },
+      {
+        "video_id": "lrYre76ANBs",
+        "title": "පාසල් අයදුම්කරුවන් 151,054ක් සරසවි වරම් ලබයි - විභාග කොමසාරිස්ගෙන් නිවේදනයක් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T03:49:36Z",
+        "duration_sec": 209,
+        "duration_text": "3:29",
+        "thumbnail": "https://i.ytimg.com/vi/lrYre76ANBs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lrYre76ANBs"
+      },
+      {
+        "video_id": "DZ9u5GAMy9w",
+        "title": "🔴LIVE EVENT | 2026 උ.පෙළ ප්‍රතිඵල නිකුත් කිරීම පිළිබඳ විශේෂ ප්‍රවෘත්ති සාකච්ඡාව..",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T02:24:21Z",
+        "duration_sec": 1146,
+        "duration_text": "19:06",
+        "thumbnail": "https://i.ytimg.com/vi/DZ9u5GAMy9w/hqdefault.jpg?v=6b29e8f1",
+        "youtube_url": "https://www.youtube.com/watch?v=DZ9u5GAMy9w"
+      },
+      {
+        "video_id": "Ms-IGoTtl50",
+        "title": "Derana Aruna | දෙරණ අරුණ | Sri Lanka's Breakfast Show - 2026.12.22 - TV Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T02:09:55Z",
+        "duration_sec": 4286,
+        "duration_text": "1:11:26",
+        "thumbnail": "https://i.ytimg.com/vi/Ms-IGoTtl50/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Ms-IGoTtl50"
+      },
+      {
+        "video_id": "mIFH8vXrtQc",
+        "title": "මන්ත්‍රී හිමිකම් - වරප්‍රසාද දෙන්න බෑ කී චිත්‍රසිරි වාර්තාව එළියට | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T02:05:38Z",
+        "duration_sec": 198,
+        "duration_text": "3:18",
+        "thumbnail": "https://i.ytimg.com/vi/mIFH8vXrtQc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=mIFH8vXrtQc"
+      },
+      {
+        "video_id": "asyCiLp6j_Q",
+        "title": "උද්ධමනය උඩ පනී - බත් පිඟානෙන් එළවළු විසිවෙයි | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T01:55:01Z",
+        "duration_sec": 210,
+        "duration_text": "3:30",
+        "thumbnail": "https://i.ytimg.com/vi/asyCiLp6j_Q/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=asyCiLp6j_Q"
+      },
+      {
+        "video_id": "xxjijxtd9S0",
+        "title": "උසස් පෙළ ප්‍රතිඵල නිකුත් වෙයි - 184,148කට සරසවි වරම් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T01:39:07Z",
+        "duration_sec": 194,
+        "duration_text": "3:14",
+        "thumbnail": "https://i.ytimg.com/vi/xxjijxtd9S0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=xxjijxtd9S0"
+      },
       {
         "video_id": "7pQvNlEll3E",
         "title": "Ada Derana First At 9.00 - English News 21.12.2026 | Ada Derana",
@@ -21,8 +131,8 @@
         "channel": "TV Derana",
         "category": "News",
         "published_at": "2026-12-21T18:56:00Z",
-        "duration_sec": 6079,
-        "duration_text": "1:41:19",
+        "duration_sec": 5186,
+        "duration_text": "1:26:26",
         "thumbnail": "https://i.ytimg.com/vi/9YKT4r0xXsg/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=9YKT4r0xXsg"
       },
@@ -47,116 +157,6 @@
         "duration_text": "9:12",
         "thumbnail": "https://i.ytimg.com/vi/vW4uZugrhbQ/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=vW4uZugrhbQ"
-      },
-      {
-        "video_id": "wPBtRAPM8_I",
-        "title": "BIG FOCUS | කොළඹින් එහා නගර සංවර්ධනයකට ඉඩක් නැද්ද? |  2026.12.21",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T18:35:03Z",
-        "duration_sec": 2982,
-        "duration_text": "49:42",
-        "thumbnail": "https://i.ytimg.com/vi/wPBtRAPM8_I/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=wPBtRAPM8_I"
-      },
-      {
-        "video_id": "Ej7Q0SdMhnk",
-        "title": "Cricket තනතීරුවලට පරිවර්තන කමිටුව කරන්න යන වෙනස | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T18:15:25Z",
-        "duration_sec": 314,
-        "duration_text": "5:14",
-        "thumbnail": "https://i.ytimg.com/vi/Ej7Q0SdMhnk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Ej7Q0SdMhnk"
-      },
-      {
-        "video_id": "soY66Z1KJLo",
-        "title": "ගැරීට දේශීය පුහුණුකරුවන් එක්ක වැඩකරන්න බැරිද? - ''සහතිකයක් ගත්ත පලියට Top Coach කෙනෙක් වෙන්න බෑ''",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T18:01:19Z",
-        "duration_sec": 493,
-        "duration_text": "8:13",
-        "thumbnail": "https://i.ytimg.com/vi/soY66Z1KJLo/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=soY66Z1KJLo"
-      },
-      {
-        "video_id": "JUDTSJlPpqs",
-        "title": "ක්‍රිකට් පරිවර්තන කමිටුවෙන් ක්‍රිකට්වලට කරන්න යන වෙනස - ''ඔය ප්‍රශ්න පොඩ්ඩ පොඩ්ඩ විසඳන්න ඕන''",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T17:58:58Z",
-        "duration_sec": 534,
-        "duration_text": "8:54",
-        "thumbnail": "https://i.ytimg.com/vi/JUDTSJlPpqs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=JUDTSJlPpqs"
-      },
-      {
-        "video_id": "U0wASRJtMAE",
-        "title": "සිදත් වෙත්තමුණි පරිවර්තන කමිටුවට ගියේ ඇයි? - ''ජනාධිපතිතුමා මට පෞද්ගලිකවම ඇරයුම් කළා'' | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T17:57:26Z",
-        "duration_sec": 336,
-        "duration_text": "5:36",
-        "thumbnail": "https://i.ytimg.com/vi/U0wASRJtMAE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=U0wASRJtMAE"
-      },
-      {
-        "video_id": "ENa2i2xOlrQ",
-        "title": "ඉන්දියාවේ තරගාවලි පරාජය ගැන ක්‍රිකට් පරිවර්තන කමිටුවේ අදහස | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T17:53:26Z",
-        "duration_sec": 244,
-        "duration_text": "4:04",
-        "thumbnail": "https://i.ytimg.com/vi/ENa2i2xOlrQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ENa2i2xOlrQ"
-      },
-      {
-        "video_id": "mK5Kd-abPsg",
-        "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.21 | Ada Derana Late Night News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T17:12:54Z",
-        "duration_sec": 2044,
-        "duration_text": "34:04",
-        "thumbnail": "https://i.ytimg.com/vi/mK5Kd-abPsg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=mK5Kd-abPsg"
-      },
-      {
-        "video_id": "5dqgHZJTrSo",
-        "title": "“We must embrace AI to promote Buddhism” | PM stresses need to preserve Sri Lankan Identity",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T16:30:05Z",
-        "duration_sec": 196,
-        "duration_text": "3:16",
-        "thumbnail": "https://i.ytimg.com/vi/5dqgHZJTrSo/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=5dqgHZJTrSo"
-      },
-      {
-        "video_id": "wW_XK2j7XI8",
-        "title": "“Agriculture suffers amid Govt's broken promises”",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T16:26:57Z",
-        "duration_sec": 246,
-        "duration_text": "4:06",
-        "thumbnail": "https://i.ytimg.com/vi/wW_XK2j7XI8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=wW_XK2j7XI8"
-      },
-      {
-        "video_id": "4yLB2QZTn5U",
-        "title": "Monks demand swift solution to Arisimale dispute ; Alleges deliberate encroachment on sacred land",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T16:25:53Z",
-        "duration_sec": 215,
-        "duration_text": "3:35",
-        "thumbnail": "https://i.ytimg.com/vi/4yLB2QZTn5U/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=4yLB2QZTn5U"
       },
       {
         "video_id": "AHHpagG7eno",
@@ -214,39 +214,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=Fm_VrC16NGo"
       },
       {
-        "video_id": "7gYIDkbaQVM",
-        "title": "\"ජනතාව හම්බු කරන මුදලින් මාසයක් තියා සති දෙකක් ජීවත් වෙන්න බෑ..\" | දේශපාලන වේදිකාව උණුසුම් කළ කතා..",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T14:18:20Z",
-        "duration_sec": 216,
-        "duration_text": "3:36",
-        "thumbnail": "https://i.ytimg.com/vi/7gYIDkbaQVM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=7gYIDkbaQVM"
-      },
-      {
-        "video_id": "8q3euGPSN00",
-        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.21 | Ada Derana Prime Time News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T14:09:43Z",
-        "duration_sec": 1905,
-        "duration_text": "31:45",
-        "thumbnail": "https://i.ytimg.com/vi/8q3euGPSN00/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=8q3euGPSN00"
-      },
-      {
-        "video_id": "QILSZnbs5SA",
-        "title": "දුරදිග යන අරිසිමලේ ගැටලුව... | කතාවේ සම්පූර්ණ විස්තරය මෙන්න..",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T14:01:18Z",
-        "duration_sec": 290,
-        "duration_text": "4:50",
-        "thumbnail": "https://i.ytimg.com/vi/QILSZnbs5SA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=QILSZnbs5SA"
-      },
-      {
         "video_id": "JXqif2Cnq9A",
         "title": "Sammane (සම්මානේ) | Episode 31 | 21st December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -258,17 +225,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=JXqif2Cnq9A"
       },
       {
-        "video_id": "dYu4ZrbhvEs",
-        "title": "නොවැම්බර් උද්ධමනය 9.8% දක්වා ඉහළට...",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T13:46:27Z",
-        "duration_sec": 226,
-        "duration_text": "3:46",
-        "thumbnail": "https://i.ytimg.com/vi/dYu4ZrbhvEs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=dYu4ZrbhvEs"
-      },
-      {
         "video_id": "cAPyuFYfbMk",
         "title": "I Love You Santhush (අයි ලව් යු සන්තුෂ්) | Episode 25 | 21st December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -278,17 +234,6 @@
         "duration_text": "17:21",
         "thumbnail": "https://i.ytimg.com/vi/cAPyuFYfbMk/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=cAPyuFYfbMk"
-      },
-      {
-        "video_id": "6Rb8nd94Dyg",
-        "title": "“මිතුරු - මිතුරෝ” හමුවට ගිය ජනපති | පුනරුත්ථාපනය වූවන් කළ සංවේදී හෙළිදරව්ව",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-21T13:01:49Z",
-        "duration_sec": 377,
-        "duration_text": "6:17",
-        "thumbnail": "https://i.ytimg.com/vi/6Rb8nd94Dyg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6Rb8nd94Dyg"
       },
       {
         "video_id": "eo3z936H2XY",
@@ -370,169 +315,81 @@
     ],
     "Hiru TV": [
       {
-        "video_id": "LmQJSwZRkQc",
-        "title": "“පොහොට්ටුවේ ප්‍රින්සිපල් කියනවා එට්කා ගිවිසුම හොඳයි ලු..” - Hiru News",
+        "video_id": "m5jQ7caEljM",
+        "title": "ශිෂ්‍යත්වය ෆේල් වුණා කියලා ජීවිතේ ඉවර නැ ජෛව පද්ධති තාක්ෂණවේදයෙන් දිවයිනේ ප්‍රථමයා රටටම කිව්ව කතාව",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T21:35:08Z",
-        "duration_sec": 280,
-        "duration_text": "4:40",
-        "thumbnail": "https://i.ytimg.com/vi/LmQJSwZRkQc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=LmQJSwZRkQc"
+        "published_at": "2026-12-22T05:45:19Z",
+        "duration_sec": 215,
+        "duration_text": "3:35",
+        "thumbnail": "https://i.ytimg.com/vi/m5jQ7caEljM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=m5jQ7caEljM"
       },
       {
-        "video_id": "PDFC_FBlmDI",
-        "title": "“මෝදී බැන්දොත් පළවෙනි මනමාලයා අනුර..”- Hiru News",
+        "video_id": "AxZ3vj2s3Qk",
+        "title": "පැය 6,000ක් වෙහෙසුණු, ලංකාවෙම අංක 1 වුණ ගණන්කාරයාගේ ජයග්‍රාහී කතාව!  - Hiru News",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T21:31:06Z",
-        "duration_sec": 1009,
-        "duration_text": "16:49",
-        "thumbnail": "https://i.ytimg.com/vi/PDFC_FBlmDI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=PDFC_FBlmDI"
+        "published_at": "2026-12-22T05:23:33Z",
+        "duration_sec": 332,
+        "duration_text": "5:32",
+        "thumbnail": "https://i.ytimg.com/vi/AxZ3vj2s3Qk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=AxZ3vj2s3Qk"
       },
       {
-        "video_id": "i7jEIlNh_8o",
-        "title": "ඩිජිටල් හැඳුනුම්පත ගැන තිත්ත ඇත්ත ඔක්කොම මෙන්න.. “අපිට නඩු දාන්නත් නවදිල්ලි යන්න වෙනවා” - Hiru News",
+        "video_id": "BESC1d7PuMQ",
+        "title": "උසස් පෙළින් ලංකාවම හෙල්ලූ විශිෂ්ටයෝ - පළමු, දෙවැනි හා තෙවැනි තැන් දිනූ හපන්නු මෙන්න",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T21:18:19Z",
-        "duration_sec": 1200,
-        "duration_text": "20:00",
-        "thumbnail": "https://i.ytimg.com/vi/i7jEIlNh_8o/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=i7jEIlNh_8o"
+        "published_at": "2026-12-22T03:49:42Z",
+        "duration_sec": 401,
+        "duration_text": "6:41",
+        "thumbnail": "https://i.ytimg.com/vi/BESC1d7PuMQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=BESC1d7PuMQ"
       },
       {
-        "video_id": "gBTuuwulR2c",
-        "title": "\"සමාජ මාධ්‍යයේ දැන් ඉන්න මතවාදී චොප්පෙලා සිංහල සමාජය හිරි වට්ටනවා\" - Hiru News",
+        "video_id": "QS-QeWed7lk",
+        "title": "🔴LIVE  | උසස් පෙළ ප්‍රතිපල ගැන විභාග දෙපාර්තමේන්තුවේ විශේෂ මාධ්‍ය හමුව",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T21:01:20Z",
-        "duration_sec": 214,
-        "duration_text": "3:34",
-        "thumbnail": "https://i.ytimg.com/vi/gBTuuwulR2c/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=gBTuuwulR2c"
+        "published_at": "2026-12-22T03:30:41Z",
+        "duration_sec": 1286,
+        "duration_text": "21:26",
+        "thumbnail": "https://i.ytimg.com/vi/QS-QeWed7lk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=QS-QeWed7lk"
       },
       {
-        "video_id": "de6tVIdw4fQ",
-        "title": "ඉන්දියාවෙන් 1%ක් ලංකාවට ආවොත් මෙහෙටලංකාවේ අයට කක්කුස්සි හෝඳන්න වෙන්නේ - Hiru News",
+        "video_id": "8YcL0pyXpKo",
+        "title": "වියළි මිරිස් ග්‍රෑම් 100ක් 350ට නගී",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T20:52:09Z",
-        "duration_sec": 339,
-        "duration_text": "5:39",
-        "thumbnail": "https://i.ytimg.com/vi/de6tVIdw4fQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=de6tVIdw4fQ"
+        "published_at": "2026-12-22T02:54:06Z",
+        "duration_sec": 269,
+        "duration_text": "4:29",
+        "thumbnail": "https://i.ytimg.com/vi/8YcL0pyXpKo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=8YcL0pyXpKo"
       },
       {
-        "video_id": "rdeUNx7VFPs",
-        "title": "\"අනුරාධපුරේට ගහපු ගැසට් එකේ 'බෞද්ධ' කෑල්ල හැලිලා..ඇයි ඒක ඇලජික්ද?\" - Hiru News",
+        "video_id": "P1F0J-_YSHU",
+        "title": "මන්ත්‍රී හිමිකම් වරප්‍රසාද දෙන්න බෑ කී චිත්‍රසිරි වාර්තාව එළියට -",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T20:46:12Z",
-        "duration_sec": 389,
-        "duration_text": "6:29",
-        "thumbnail": "https://i.ytimg.com/vi/rdeUNx7VFPs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=rdeUNx7VFPs"
+        "published_at": "2026-12-22T02:50:08Z",
+        "duration_sec": 180,
+        "duration_text": "3:00",
+        "thumbnail": "https://i.ytimg.com/vi/P1F0J-_YSHU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=P1F0J-_YSHU"
       },
       {
-        "video_id": "nx0bjrlptbI",
-        "title": "“හැඳුනුම්පත් දෙපාර්තමේන්තුව ඔක්කොම හදලා අනුර ගාවට ගියාම දුෂ්ඨකමෙන් ඉන්දියාවට දුන්නා- Hiru News",
+        "video_id": "gMO1Ttrr5j0",
+        "title": "LIVE 🔴 Hiru TV Paththare Visthare - හිරු ටීවී පත්තරේ විස්තරේ LIVE | 2026-12-22 | Hiru News",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-21T20:41:47Z",
-        "duration_sec": 207,
-        "duration_text": "3:27",
-        "thumbnail": "https://i.ytimg.com/vi/nx0bjrlptbI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=nx0bjrlptbI"
-      },
-      {
-        "video_id": "hX6WMfU2q4w",
-        "title": "\"මේ අයට රාජ්‍ය ගැන, සභ්‍යත්වය ගැන කිසිම හැඟීමක් නෑ\"\" - Hiru News#",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T20:33:41Z",
-        "duration_sec": 262,
-        "duration_text": "4:22",
-        "thumbnail": "https://i.ytimg.com/vi/hX6WMfU2q4w/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=hX6WMfU2q4w"
-      },
-      {
-        "video_id": "Zc0uJFWaylg",
-        "title": "\"වෙනස් වුණේ ඉන්දියාව නෙමෙයි ටිල්වින් මහත්තයෝ.. වෙනස් වුණේ ඔයගොල්ලෝ\" - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T20:28:39Z",
-        "duration_sec": 414,
-        "duration_text": "6:54",
-        "thumbnail": "https://i.ytimg.com/vi/Zc0uJFWaylg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Zc0uJFWaylg"
-      },
-      {
-        "video_id": "DKkj2hT4uaM",
-        "title": "දැනුම්දීමක් නැතුව ආපු ඉන්දියන් යාත්‍රාවක් කොළඹ වරායට රිංගපු හැටි  Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T20:10:41Z",
-        "duration_sec": 270,
-        "duration_text": "4:30",
-        "thumbnail": "https://i.ytimg.com/vi/DKkj2hT4uaM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=DKkj2hT4uaM"
-      },
-      {
-        "video_id": "BEwJGhZJopY",
-        "title": "Hiru TV Salakuna Live | Wimal Weerawansa | Episode 558 | 2026-12-21 | Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T19:13:26Z",
-        "duration_sec": 5710,
-        "duration_text": "1:35:10",
-        "thumbnail": "https://i.ytimg.com/vi/BEwJGhZJopY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=BEwJGhZJopY"
-      },
-      {
-        "video_id": "qDuBvBcHOo0",
-        "title": "අනුර කාගේ ගෝලයෙක්ද?ජවිපෙ පාලක ලේකම්ට මොකද වුනේ? - Hiru News#HiruNews #HiruNewslk #TruthAtAllCosts",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T19:12:49Z",
-        "duration_sec": 196,
-        "duration_text": "3:16",
-        "thumbnail": "https://i.ytimg.com/vi/qDuBvBcHOo0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=qDuBvBcHOo0"
-      },
-      {
-        "video_id": "lyfRWvbpPyY",
-        "title": "\"ඩිජිටල් ID එකට ඉන්දියාවෙන් ගන්න දත්ත රෝ එකට යනවා\"\" - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T18:58:23Z",
-        "duration_sec": 267,
-        "duration_text": "4:27",
-        "thumbnail": "https://i.ytimg.com/vi/lyfRWvbpPyY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=lyfRWvbpPyY"
-      },
-      {
-        "video_id": "qpVYKvOdhOs",
-        "title": "ඉන්දියාවේ ජනරජ දිනයට තාම ආරාධනාවක් නෑ! - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T18:43:42Z",
-        "duration_sec": 263,
-        "duration_text": "4:23",
-        "thumbnail": "https://i.ytimg.com/vi/qpVYKvOdhOs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=qpVYKvOdhOs"
-      },
-      {
-        "video_id": "NIIz2Jre_Xw",
-        "title": "“මේක ජවිපෙ ආණ්ඩුවක්,මාලිමාව ලෙස වේශ නිරූපනය කරාට” - Hiru News#HiruNews #HiruNewslk #TruthAtAllCosts",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-21T18:18:44Z",
-        "duration_sec": 277,
-        "duration_text": "4:37",
-        "thumbnail": "https://i.ytimg.com/vi/NIIz2Jre_Xw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=NIIz2Jre_Xw"
+        "published_at": "2026-12-22T02:44:26Z",
+        "duration_sec": 5131,
+        "duration_text": "1:25:31",
+        "thumbnail": "https://i.ytimg.com/vi/gMO1Ttrr5j0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=gMO1Ttrr5j0"
       },
       {
         "video_id": "Cu1e5kueB_I",
@@ -799,20 +656,174 @@
         "duration_text": "21:54",
         "thumbnail": "https://i.ytimg.com/vi/a73v-BwABho/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=a73v-BwABho"
-      },
-      {
-        "video_id": "RQEgroG67ok",
-        "title": "Andun Kundun (අන්දුන් කුන්දුන්) Secret සැන්ටා | 19th December 2026 | Sirasa TV",
-        "channel": "Sirasa TV",
-        "category": "Programs",
-        "published_at": "2026-12-19T04:30:39Z",
-        "duration_sec": 1082,
-        "duration_text": "18:02",
-        "thumbnail": "https://i.ytimg.com/vi/RQEgroG67ok/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=RQEgroG67ok"
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "2uHQj61MzT4",
+        "title": "ඔයත් අස්වැසුම ගන්නවද..?එහෙනම් අහන්නම ඕන කතාව",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:57:26Z",
+        "duration_sec": 280,
+        "duration_text": "4:40",
+        "thumbnail": "https://i.ytimg.com/vi/2uHQj61MzT4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=2uHQj61MzT4"
+      },
+      {
+        "video_id": "G5LG_hO-HHw",
+        "title": ".ආයේ වැහිච්ච කඩදාසි කර්මාන්ත ඇරලා වැඩක් නෑ...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:56:51Z",
+        "duration_sec": 356,
+        "duration_text": "5:56",
+        "thumbnail": "https://i.ytimg.com/vi/G5LG_hO-HHw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=G5LG_hO-HHw"
+      },
+      {
+        "video_id": "lgCwxmc94jc",
+        "title": "ආයේ වැහිච්ච කඩදාසි කර්මාන්ත ඇරලා වැඩක් නෑ...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:55:57Z",
+        "duration_sec": 279,
+        "duration_text": "4:39",
+        "thumbnail": "https://i.ytimg.com/vi/lgCwxmc94jc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lgCwxmc94jc"
+      },
+      {
+        "video_id": "astEoNeKl1U",
+        "title": "දරුවෝ ඉස්කෝලේ යවන්න අද දෙමව්පියන්ට වඳින්න වෙලා...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:54:43Z",
+        "duration_sec": 310,
+        "duration_text": "5:10",
+        "thumbnail": "https://i.ytimg.com/vi/astEoNeKl1U/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=astEoNeKl1U"
+      },
+      {
+        "video_id": "ZboAyk0jVkw",
+        "title": "බජට් ට්‍රැවල්ස්ලා ගෙන් සංචාරක කර්මාන්තය ගොඩදාන්න බෑ...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:53:30Z",
+        "duration_sec": 276,
+        "duration_text": "4:36",
+        "thumbnail": "https://i.ytimg.com/vi/ZboAyk0jVkw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=ZboAyk0jVkw"
+      },
+      {
+        "video_id": "Y8v6JFeNOA8",
+        "title": "රටකට ඕන නැතිම දේ",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:52:49Z",
+        "duration_sec": 288,
+        "duration_text": "4:48",
+        "thumbnail": "https://i.ytimg.com/vi/Y8v6JFeNOA8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Y8v6JFeNOA8"
+      },
+      {
+        "video_id": "lqEE3wn2DRQ",
+        "title": "රටේ කාර්යක්ෂම බව තියෙන්න ඕන තැන..",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:51:34Z",
+        "duration_sec": 269,
+        "duration_text": "4:29",
+        "thumbnail": "https://i.ytimg.com/vi/lqEE3wn2DRQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lqEE3wn2DRQ"
+      },
+      {
+        "video_id": "x4Ynn28ShP0",
+        "title": "අපේ FB Accountවලට නම් එබෙන්න එපා...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:50:00Z",
+        "duration_sec": 237,
+        "duration_text": "3:57",
+        "thumbnail": "https://i.ytimg.com/vi/x4Ynn28ShP0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=x4Ynn28ShP0"
+      },
+      {
+        "video_id": "ImhwGJ7MIsw",
+        "title": "රුවන් මන්ත්‍රීතුමාට ඕස්ට්‍රේලියාවෙන් ලැබෙන කෝල් එක..",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:49:08Z",
+        "duration_sec": 257,
+        "duration_text": "4:17",
+        "thumbnail": "https://i.ytimg.com/vi/ImhwGJ7MIsw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=ImhwGJ7MIsw"
+      },
+      {
+        "video_id": "PTj9uMz3FHs",
+        "title": "හැම ජයග්‍රහණයක්ම පිටුපස තියෙන්නේ කර්කශක අමිහිරි තීන්දු",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T01:47:52Z",
+        "duration_sec": 304,
+        "duration_text": "5:04",
+        "thumbnail": "https://i.ytimg.com/vi/PTj9uMz3FHs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=PTj9uMz3FHs"
+      },
+      {
+        "video_id": "AEb5ZcjtAIk",
+        "title": "රණවිරුවන්ගේ ගෞරවය රකින්න සටන් කරපු එකම දේශපාලන පක්ෂය අපි.....",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T00:55:17Z",
+        "duration_sec": 246,
+        "duration_text": "4:06",
+        "thumbnail": "https://i.ytimg.com/vi/AEb5ZcjtAIk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=AEb5ZcjtAIk"
+      },
+      {
+        "video_id": "qDL92w5aV3s",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 22nd December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T00:28:23Z",
+        "duration_sec": 4453,
+        "duration_text": "1:14:13",
+        "thumbnail": "https://i.ytimg.com/vi/qDL92w5aV3s/hqdefault.jpg?v=6b29c429",
+        "youtube_url": "https://www.youtube.com/watch?v=qDL92w5aV3s"
+      },
+      {
+        "video_id": "G3AMmN8wowQ",
+        "title": "මොන කතන්දර කිව්වත් තවමත් අපි ඉන්නේ සම්ප්‍රදායික ක්‍රමවල...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T00:23:57Z",
+        "duration_sec": 345,
+        "duration_text": "5:45",
+        "thumbnail": "https://i.ytimg.com/vi/G3AMmN8wowQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=G3AMmN8wowQ"
+      },
+      {
+        "video_id": "VwNoFxcg3qE",
+        "title": "වැඩි පඩි ඉල්ලන එක සාධාරණීකරණය වෙන හේතු...",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T00:23:15Z",
+        "duration_sec": 325,
+        "duration_text": "5:25",
+        "thumbnail": "https://i.ytimg.com/vi/VwNoFxcg3qE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=VwNoFxcg3qE"
+      },
+      {
+        "video_id": "CMOr10w-1-c",
+        "title": "රට තුළ වෙච්ච දේවල් හැටියට අද අපි මෙහෙම ඉන්න එක ලොකු දෙයක්....",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T00:22:23Z",
+        "duration_sec": 336,
+        "duration_text": "5:36",
+        "thumbnail": "https://i.ytimg.com/vi/CMOr10w-1-c/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=CMOr10w-1-c"
+      },
       {
         "video_id": "iJurw9yaOFU",
         "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.21",
@@ -856,17 +867,6 @@
         "duration_text": "3:13",
         "thumbnail": "https://i.ytimg.com/vi/YGQ0aBJ5fO8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=YGQ0aBJ5fO8"
-      },
-      {
-        "video_id": "bAX4KmfZtaw",
-        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 21st December 2026 | Swarnavahini News",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-21T17:35:03Z",
-        "duration_sec": 4400,
-        "duration_text": "1:13:20",
-        "thumbnail": "https://i.ytimg.com/vi/bAX4KmfZtaw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=bAX4KmfZtaw"
       },
       {
         "video_id": "ssr9lndaUTo",
@@ -924,17 +924,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=4Ov-mTkOQOk"
       },
       {
-        "video_id": "aiVGEywEIO0",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.21",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-21T14:21:17Z",
-        "duration_sec": 2571,
-        "duration_text": "42:51",
-        "thumbnail": "https://i.ytimg.com/vi/aiVGEywEIO0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=aiVGEywEIO0"
-      },
-      {
         "video_id": "YPaSZpmzD8w",
         "title": "Bolt Anayak (බෝල්ට් ඇණයක්) | Episode 142 | 21st December 2026 | Swarnavahini TV",
         "channel": "Swarnavahini",
@@ -944,28 +933,6 @@
         "duration_text": "17:54",
         "thumbnail": "https://i.ytimg.com/vi/YPaSZpmzD8w/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=YPaSZpmzD8w"
-      },
-      {
-        "video_id": "KHaNOJTn8nY",
-        "title": "ස්වාමීන් වහන්සේලා අනතුරේ ..විහාර  අනතුරේ ... අරිසිමලේ ඉඩම් ආරවුල ගැන පැවැති මාධ්‍ය හමුව",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-21T10:15:03Z",
-        "duration_sec": 191,
-        "duration_text": "3:11",
-        "thumbnail": "https://i.ytimg.com/vi/KHaNOJTn8nY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=KHaNOJTn8nY"
-      },
-      {
-        "video_id": "6CPAQICnSe0",
-        "title": "ගෝලීයකරණය හමුවේ ශ්‍රි  ලංකාවේ අනන්‍යතාවය තහවුරු කීරීමට භාෂා සාහිත්‍යය විශාල පිටිවහලක්",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-21T10:13:28Z",
-        "duration_sec": 260,
-        "duration_text": "4:20",
-        "thumbnail": "https://i.ytimg.com/vi/6CPAQICnSe0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6CPAQICnSe0"
       },
       {
         "video_id": "eu0WCPy8iB4",
@@ -1122,39 +1089,6 @@
         "duration_text": "21:05",
         "thumbnail": "https://i.ytimg.com/vi/B-ElSKmO3gw/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=B-ElSKmO3gw"
-      },
-      {
-        "video_id": "x6JloWOeIdA",
-        "title": "Sanwaraya (සංවරය) | Episode 51 - (2026-12-19) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-19T15:40:07Z",
-        "duration_sec": 1156,
-        "duration_text": "19:16",
-        "thumbnail": "https://i.ytimg.com/vi/x6JloWOeIdA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=x6JloWOeIdA"
-      },
-      {
-        "video_id": "Ze2XzOAaM4o",
-        "title": "Ma.da.ni (ම.ද.නි) | Episode 01 - (2026-12-19) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-19T15:10:07Z",
-        "duration_sec": 1280,
-        "duration_text": "21:20",
-        "thumbnail": "https://i.ytimg.com/vi/Ze2XzOAaM4o/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Ze2XzOAaM4o"
-      },
-      {
-        "video_id": "jA-YEIfSG7o",
-        "title": "Saree (සාරි) | Episode 13- (2026-12-19) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-19T14:40:09Z",
-        "duration_sec": 1166,
-        "duration_text": "19:26",
-        "thumbnail": "https://i.ytimg.com/vi/jA-YEIfSG7o/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=jA-YEIfSG7o"
       }
     ],
     "Rupavahini": [
@@ -1248,6 +1182,83 @@
       }
     ],
     "Siyatha TV": [
+      {
+        "video_id": "EOkecTgdQH0",
+        "title": "ස්වාභාවික සත්කාරයට නවීන තාක්ෂණය මුසු කරමින් හයිඩ්‍රා ෆේෂල් එකක් | Adaraneeya Jeewithaya",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T05:53:22Z",
+        "duration_sec": 1425,
+        "duration_text": "23:45",
+        "thumbnail": "https://i.ytimg.com/vi/EOkecTgdQH0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=EOkecTgdQH0"
+      },
+      {
+        "video_id": "JWvpMRo6Op8",
+        "title": "ජීවත් වීමට ආහාර ගත යුතුද? නැතහොත් ආහාර ගැනීමට ජීවත් විය යුතුද?",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T05:47:33Z",
+        "duration_sec": 1615,
+        "duration_text": "26:55",
+        "thumbnail": "https://i.ytimg.com/vi/JWvpMRo6Op8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=JWvpMRo6Op8"
+      },
+      {
+        "video_id": "FeAi7zDGquE",
+        "title": "ඒකාකාරීව ගෙවෙන ජීවිතයකට වෙනසක් අවශ්‍ය වන්නේ ඇයි? ජීවිතයට අරමුණක් තිබීම කොතරම් වටිනවාද?",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T05:35:47Z",
+        "duration_sec": 1416,
+        "duration_text": "23:36",
+        "thumbnail": "https://i.ytimg.com/vi/FeAi7zDGquE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=FeAi7zDGquE"
+      },
+      {
+        "video_id": "ZgP6QtU4Qjw",
+        "title": "මානව හිමිකම් හා මානව අයිතිවාසිකම්? සුරක්ෂිත කරගන්නා ආකාරයට සහ නීතිමය පසුබිම",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T05:27:37Z",
+        "duration_sec": 956,
+        "duration_text": "15:56",
+        "thumbnail": "https://i.ytimg.com/vi/ZgP6QtU4Qjw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=ZgP6QtU4Qjw"
+      },
+      {
+        "video_id": "TiRcH8Q3OjI",
+        "title": "ජනපති නත්තල් තෑග්ගක් දෙන බව කියන ව්ට්ස්ඇප් පණිවුඩය බොරුවක්",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T02:03:43Z",
+        "duration_sec": 183,
+        "duration_text": "3:03",
+        "thumbnail": "https://i.ytimg.com/vi/TiRcH8Q3OjI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=TiRcH8Q3OjI"
+      },
+      {
+        "video_id": "OeEajb605uk",
+        "title": "🔴 Live | Siyatha Paththare | සියත පත්තරේ | 22 -  12 - 2026 | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T02:02:24Z",
+        "duration_sec": 4326,
+        "duration_text": "1:12:06",
+        "thumbnail": "https://i.ytimg.com/vi/OeEajb605uk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=OeEajb605uk"
+      },
+      {
+        "video_id": "-KbO4T_WzVA",
+        "title": "උද්ධමනය උඩ පනී",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T01:49:25Z",
+        "duration_sec": 195,
+        "duration_text": "3:15",
+        "thumbnail": "https://i.ytimg.com/vi/-KbO4T_WzVA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-KbO4T_WzVA"
+      },
       {
         "video_id": "gdMeWpiddKw",
         "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 28 || 21st December 2026 || Siyatha TV #teledrama",
@@ -1346,61 +1357,6 @@
         "duration_text": "25:26",
         "thumbnail": "https://i.ytimg.com/vi/2gRIyKswuQ8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=2gRIyKswuQ8"
-      },
-      {
-        "video_id": "t8_qyQ-OorY",
-        "title": "🔴 Live | Siyatha Paththare | සියත පත්තරේ | 21 -  12 - 2026 | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-21T02:06:14Z",
-        "duration_sec": 4461,
-        "duration_text": "1:14:21",
-        "thumbnail": "https://i.ytimg.com/vi/t8_qyQ-OorY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=t8_qyQ-OorY"
-      },
-      {
-        "video_id": "Xf4awAkXNLY",
-        "title": "ආරාධනා වෙනුවෙන් ගයාන් වෙනස් කරගත්තු දේ 🥰",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-20T14:46:36Z",
-        "duration_sec": 428,
-        "duration_text": "7:08",
-        "thumbnail": "https://i.ytimg.com/vi/Xf4awAkXNLY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Xf4awAkXNLY"
-      },
-      {
-        "video_id": "cNjbe2-uhMM",
-        "title": "'මල් කළඹ ලඟ' ගීයට තුශිනි නටද්දී ලොවෙත් නැති ඩාන්ස් එකක් දුන්නු ගයාන් 💃🕺",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-20T12:36:23Z",
-        "duration_sec": 219,
-        "duration_text": "3:39",
-        "thumbnail": "https://i.ytimg.com/vi/cNjbe2-uhMM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=cNjbe2-uhMM"
-      },
-      {
-        "video_id": "q9jIQMX6mMk",
-        "title": "හිමාලි දන්න තායිලන්ත වචන ටික 😂",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-20T11:34:12Z",
-        "duration_sec": 258,
-        "duration_text": "4:18",
-        "thumbnail": "https://i.ytimg.com/vi/q9jIQMX6mMk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=q9jIQMX6mMk"
-      },
-      {
-        "video_id": "gyRBIEuZG7Y",
-        "title": "Siyatha Sihina Doratuwa - සියත සිහින දොරටුව | 20 Decemeber 2026 | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-20T11:00:11Z",
-        "duration_sec": 1429,
-        "duration_text": "23:49",
-        "thumbnail": "https://i.ytimg.com/vi/gyRBIEuZG7Y/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=gyRBIEuZG7Y"
       }
     ],
     "Shraddha TV": [
