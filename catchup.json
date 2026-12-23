@@ -1,9 +1,42 @@
 {
-  "updated_at": "2026-12-23T17:05:40.000339+00:00",
+  "updated_at": "2026-12-23T22:40:47.229438+00:00",
   "window_hours": 72,
-  "total_videos": 118,
+  "total_videos": 111,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "x9Q2PTuzzf0",
+        "title": "Ada Derana First At 9.00 - English News 23.12.2026 | Ada Derana | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-23T19:21:50Z",
+        "duration_sec": 1480,
+        "duration_text": "24:40",
+        "thumbnail": "https://i.ytimg.com/vi/x9Q2PTuzzf0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=x9Q2PTuzzf0"
+      },
+      {
+        "video_id": "j6mjgyXSnZM",
+        "title": "Trade Minister invites Pakistan investors to invest in Sri Lanka",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-23T19:15:25Z",
+        "duration_sec": 278,
+        "duration_text": "4:38",
+        "thumbnail": "https://i.ytimg.com/vi/j6mjgyXSnZM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=j6mjgyXSnZM"
+      },
+      {
+        "video_id": "jBOhYhqRg04",
+        "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.23 | Ada Derana Late Night News Bulletin",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-23T17:14:18Z",
+        "duration_sec": 1960,
+        "duration_text": "32:40",
+        "thumbnail": "https://i.ytimg.com/vi/jBOhYhqRg04/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=jBOhYhqRg04"
+      },
       {
         "video_id": "IzQBAKLcOos",
         "title": "Man Adarei (මං ආදරෙයි) | Episode 297 | 23rd December 2026 | TV Derana",
@@ -76,8 +109,8 @@
         "channel": "TV Derana",
         "category": "News",
         "published_at": "2026-12-23T14:07:26Z",
-        "duration_sec": 2515,
-        "duration_text": "41:55",
+        "duration_sec": 2324,
+        "duration_text": "38:44",
         "thumbnail": "https://i.ytimg.com/vi/0NZ-b2YiyBU/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=0NZ-b2YiyBU"
       },
@@ -91,17 +124,6 @@
         "duration_text": "58:56",
         "thumbnail": "https://i.ytimg.com/vi/dEyKTacAstI/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=dEyKTacAstI"
-      },
-      {
-        "video_id": "JQkKWWMwtKI",
-        "title": "මිණිපේ, වැල්ගහවාඩියේ විශාල නායයෑමක් සක්‍රිය වෙයි - බලා සිටියදී ගල්, පස් පෙරලෙයි | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-23T13:00:25Z",
-        "duration_sec": 326,
-        "duration_text": "5:26",
-        "thumbnail": "https://i.ytimg.com/vi/JQkKWWMwtKI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=JQkKWWMwtKI"
       },
       {
         "video_id": "6baZh3tWkZw",
@@ -124,17 +146,6 @@
         "duration_text": "39:44",
         "thumbnail": "https://i.ytimg.com/vi/9Arwn3mp2oc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=9Arwn3mp2oc"
-      },
-      {
-        "video_id": "QLR3nCPn9j4",
-        "title": "දූනගහ තාවකාලික පාලමේ  දැඩි අවදානම් තත්ත්වයක් | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-23T11:25:42Z",
-        "duration_sec": 187,
-        "duration_text": "3:07",
-        "thumbnail": "https://i.ytimg.com/vi/QLR3nCPn9j4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=QLR3nCPn9j4"
       },
       {
         "video_id": "dGiekQaWDY4",
@@ -168,20 +179,53 @@
         "duration_text": "21:50",
         "thumbnail": "https://i.ytimg.com/vi/wZTYw3CW3QM/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=wZTYw3CW3QM"
-      },
-      {
-        "video_id": "6omqIpvXPwU",
-        "title": "🔴LIVE | දෙරණාභිවන්දනා උඳුවප් පුන් පොහෝ දින සජීව විකාශය | සද්ධර්ම දේශනය",
-        "channel": "TV Derana",
-        "category": "Programs",
-        "published_at": "2026-12-23T05:28:13Z",
-        "duration_sec": 4975,
-        "duration_text": "1:22:55",
-        "thumbnail": "https://i.ytimg.com/vi/6omqIpvXPwU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6omqIpvXPwU"
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "BUw6gohLxm8",
+        "title": "රවීෂා කියන්නේ සැපට හැදෙන්න ඕනේ කෙල්ලෙක්...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T22:07:58Z",
+        "duration_sec": 199,
+        "duration_text": "3:19",
+        "thumbnail": "https://i.ytimg.com/vi/BUw6gohLxm8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=BUw6gohLxm8"
+      },
+      {
+        "video_id": "mD41dAMzWis",
+        "title": "ගිම්හාන් මාව දාලා යනවද... තාත්තා අකමැති වුණොත්?",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T22:06:23Z",
+        "duration_sec": 271,
+        "duration_text": "4:31",
+        "thumbnail": "https://i.ytimg.com/vi/mD41dAMzWis/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=mD41dAMzWis"
+      },
+      {
+        "video_id": "h8BtYs9_KU4",
+        "title": "හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE | 2026-12-23",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-23T17:16:03Z",
+        "duration_sec": 2464,
+        "duration_text": "41:04",
+        "thumbnail": "https://i.ytimg.com/vi/h8BtYs9_KU4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=h8BtYs9_KU4"
+      },
+      {
+        "video_id": "-OONOJBoLA0",
+        "title": "තාත්තාව වට්ටන්න කාටවත් බෑ..",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T17:13:58Z",
+        "duration_sec": 188,
+        "duration_text": "3:08",
+        "thumbnail": "https://i.ytimg.com/vi/-OONOJBoLA0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-OONOJBoLA0"
+      },
       {
         "video_id": "-aqmbve-KI0",
         "title": "අර කියපු විදිහට බොස්ලාගේ ගෙදර යයිද දන්නෙ නෑ..",
@@ -205,28 +249,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=Vjcxg9qE4IY"
       },
       {
-        "video_id": "xuwExzi2u7Y",
-        "title": "සඟමිත් මහ රහත් තෙරණිය ශ්‍රී මහා බෝධීන්වහන්සේගේ දක්ෂිණ ශාඛාව මෙරටට වැඩම කළ උඳුවප් පොහොය දිනය අදයි",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T16:07:41Z",
-        "duration_sec": 249,
-        "duration_text": "4:09",
-        "thumbnail": "https://i.ytimg.com/vi/xuwExzi2u7Y/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=xuwExzi2u7Y"
-      },
-      {
-        "video_id": "cu8uhOBp9AY",
-        "title": "හිරු සීල පාරමිතාව ආමිස හා ප්‍රතිපත්ති පූජාවන් රැසක් සමගින් අද දවස පුරා ඓතිහාසික වාරණ රජමහා විහාරයේදී",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T16:05:31Z",
-        "duration_sec": 210,
-        "duration_text": "3:30",
-        "thumbnail": "https://i.ytimg.com/vi/cu8uhOBp9AY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=cu8uhOBp9AY"
-      },
-      {
         "video_id": "MPq2k7jkHo4",
         "title": "Aththamai Man Oyata Adarei - ඇත්තමයි මං ඔයාට ආදරෙයි. | Episode 163 | 2026-12-23 | HiruTV",
         "channel": "Hiru TV",
@@ -238,46 +260,13 @@
         "youtube_url": "https://www.youtube.com/watch?v=MPq2k7jkHo4"
       },
       {
-        "video_id": "DivDfH1iX-o",
-        "title": "බස් පෝළිමේ කට්ට කන නත්තලට ගෙදර යන ජනතාව \"අමතර බස් දෙනවා කිව්වට එක බස් එකක්වත් නෑ.. කයිය විතරයි\"",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T15:57:14Z",
-        "duration_sec": 252,
-        "duration_text": "4:12",
-        "thumbnail": "https://i.ytimg.com/vi/DivDfH1iX-o/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=DivDfH1iX-o"
-      },
-      {
-        "video_id": "GMtgICKKdVc",
-        "title": "නත්තල් කටේ දිගට හරහට වටලන කෑම කඩ\"කල් ඉකුත් වෙලා අවුරුදු 6ක් වෙනවා.. මේවා හදලා අවුරුදු 10කට වැඩියි\"",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T15:55:34Z",
-        "duration_sec": 185,
-        "duration_text": "3:05",
-        "thumbnail": "https://i.ytimg.com/vi/GMtgICKKdVc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=GMtgICKKdVc"
-      },
-      {
-        "video_id": "THrgdZrz4n0",
-        "title": "රොකට්ටුවෙන් අහසට බිත්තර මිල\"උදේ 45යි.. දැන් 50යි.. බඩු මිලට දෙයියන්ගේ පිහිටයි\" - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T15:54:48Z",
-        "duration_sec": 187,
-        "duration_text": "3:07",
-        "thumbnail": "https://i.ytimg.com/vi/THrgdZrz4n0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=THrgdZrz4n0"
-      },
-      {
         "video_id": "toczHV8dGDA",
         "title": "Ron Soyaa - රොන් සොයා | Episode 484 | 2026-12-23 | Hiru TV",
         "channel": "Hiru TV",
         "category": "Teledramas",
         "published_at": "2026-12-23T15:40:45Z",
-        "duration_sec": 1307,
-        "duration_text": "21:47",
+        "duration_sec": 1283,
+        "duration_text": "21:23",
         "thumbnail": "https://i.ytimg.com/vi/toczHV8dGDA/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=toczHV8dGDA"
       },
@@ -293,17 +282,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=EDKTGqmK-Kg"
       },
       {
-        "video_id": "nuaQ2Q7tVIw",
-        "title": "මහ බැංකුවේ තීරණවලින් ජනතාවගේ  ජීවන වියදම වැඩිවෙන හැටි කියන රවී",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T14:43:15Z",
-        "duration_sec": 236,
-        "duration_text": "3:56",
-        "thumbnail": "https://i.ytimg.com/vi/nuaQ2Q7tVIw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=nuaQ2Q7tVIw"
-      },
-      {
         "video_id": "lGMUArhH9YM",
         "title": "Akurata Yana Welawe - අකුරට යන වෙලාවේ | Episode 990 | 2026-12-23 | Hiru TV",
         "channel": "Hiru TV",
@@ -313,28 +291,6 @@
         "duration_text": "15:21",
         "thumbnail": "https://i.ytimg.com/vi/lGMUArhH9YM/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=lGMUArhH9YM"
-      },
-      {
-        "video_id": "x1296UcybXc",
-        "title": "බලා ඉද්දි ගල් පෙරළෙන මිණිපේ,වැල්ලගහවාඩිය",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T14:25:23Z",
-        "duration_sec": 200,
-        "duration_text": "3:20",
-        "thumbnail": "https://i.ytimg.com/vi/x1296UcybXc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=x1296UcybXc"
-      },
-      {
-        "video_id": "Zd4mCv-YiCk",
-        "title": "හිරු සවස 6.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 6:55 PM LIVE | 2026-12-23 | Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-23T14:17:16Z",
-        "duration_sec": 2538,
-        "duration_text": "42:18",
-        "thumbnail": "https://i.ytimg.com/vi/Zd4mCv-YiCk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Zd4mCv-YiCk"
       },
       {
         "video_id": "oxzhzcRGz6A",
@@ -379,50 +335,6 @@
         "duration_text": "16:24",
         "thumbnail": "https://i.ytimg.com/vi/f0zWpK7AxoI/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=f0zWpK7AxoI"
-      },
-      {
-        "video_id": "LvYVPmZInXY",
-        "title": "හිරු සීල පාරමිතාව | උඳුවප් පෝදා සිත්පහන් මළුව | වාරණ  රාජමහා විහාරස්ථානයේ සිට සජීවීව...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T11:44:14Z",
-        "duration_sec": 4089,
-        "duration_text": "1:08:09",
-        "thumbnail": "https://i.ytimg.com/vi/LvYVPmZInXY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=LvYVPmZInXY"
-      },
-      {
-        "video_id": "gfxHAShekMU",
-        "title": "වික්‍රම ස්නේහා ගැන හිතන්න ගත්ත දවසෙමයි එයාව මට නැති වුණේ",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T10:46:14Z",
-        "duration_sec": 209,
-        "duration_text": "3:29",
-        "thumbnail": "https://i.ytimg.com/vi/gfxHAShekMU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=gfxHAShekMU"
-      },
-      {
-        "video_id": "2Cw726PFxOA",
-        "title": "බුදු අම්මෝ! හොල්මනක්....",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T10:34:40Z",
-        "duration_sec": 213,
-        "duration_text": "3:33",
-        "thumbnail": "https://i.ytimg.com/vi/2Cw726PFxOA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=2Cw726PFxOA"
-      },
-      {
-        "video_id": "r6xsKY89OHI",
-        "title": "මම ask කරන්නේ උඹේ මහ donkey ගැන",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T09:46:47Z",
-        "duration_sec": 291,
-        "duration_text": "4:51",
-        "thumbnail": "https://i.ytimg.com/vi/r6xsKY89OHI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=r6xsKY89OHI"
       }
     ],
     "Sirasa TV": [
@@ -539,6 +451,28 @@
     ],
     "Swarnavahini": [
       {
+        "video_id": "_7cQYj5Qwys",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.23",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-23T18:16:57Z",
+        "duration_sec": 2631,
+        "duration_text": "43:51",
+        "thumbnail": "https://i.ytimg.com/vi/_7cQYj5Qwys/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=_7cQYj5Qwys"
+      },
+      {
+        "video_id": "lhDl50KPqjI",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 23rd December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-23T17:26:16Z",
+        "duration_sec": 3585,
+        "duration_text": "59:45",
+        "thumbnail": "https://i.ytimg.com/vi/lhDl50KPqjI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lhDl50KPqjI"
+      },
+      {
         "video_id": "RHDvzulfmqY",
         "title": "කැකිරාවේ ගම්මාන රැසකට ලැබෙන අරුම පුදුම ජල බිල්පත්වල අභිරහස කුමක්ද?ගම්මාන රැසක්ම අන්දමන්ද වෙයි",
         "channel": "Swarnavahini",
@@ -625,17 +559,6 @@
         "duration_text": "17:59",
         "thumbnail": "https://i.ytimg.com/vi/mwKuYZIPuL4/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=mwKuYZIPuL4"
-      },
-      {
-        "video_id": "_7cQYj5Qwys",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.23",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-23T13:02:23Z",
-        "duration_sec": 2614,
-        "duration_text": "43:34",
-        "thumbnail": "https://i.ytimg.com/vi/_7cQYj5Qwys/hqdefault.jpg?v=6b2bc6b8",
-        "youtube_url": "https://www.youtube.com/watch?v=_7cQYj5Qwys"
       },
       {
         "video_id": "8D2jxVBforc",
@@ -1073,6 +996,39 @@
     ],
     "Siyatha TV": [
       {
+        "video_id": "6DphnjB60mM",
+        "title": "🔴 Live | දහවල් ධර්ම සාකච්ඡාව | උඳුවප් පුන් පොහෝදා දම්රස දහර | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T21:45:11Z",
+        "duration_sec": 6868,
+        "duration_text": "1:54:28",
+        "thumbnail": "https://i.ytimg.com/vi/6DphnjB60mM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=6DphnjB60mM"
+      },
+      {
+        "video_id": "iNzZSTT_muI",
+        "title": "Sanda Madala - සඳ මඩල || 23rd December 2026 || Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T19:57:09Z",
+        "duration_sec": 6014,
+        "duration_text": "1:40:14",
+        "thumbnail": "https://i.ytimg.com/vi/iNzZSTT_muI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=iNzZSTT_muI"
+      },
+      {
+        "video_id": "RMcSppWLf3M",
+        "title": "🔴 Live | උදෑසන ධර්මදේශනාව | උඳුවප් පුන් පොහෝදා දම්රස දහර | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T19:22:07Z",
+        "duration_sec": 3165,
+        "duration_text": "52:45",
+        "thumbnail": "https://i.ytimg.com/vi/RMcSppWLf3M/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=RMcSppWLf3M"
+      },
+      {
         "video_id": "8cwXWq4oHCc",
         "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 30 || 23rd December 2026 || Siyatha TV #teledrama",
         "channel": "Siyatha TV",
@@ -1139,17 +1095,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=-F6o5MphjOQ"
       },
       {
-        "video_id": "6DphnjB60mM",
-        "title": "🔴 Live | දහවල් ධර්ම සාකච්ඡාව | උඳුවප් පුන් පොහෝදා දම්රස දහර | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T07:13:07Z",
-        "duration_sec": 6918,
-        "duration_text": "1:55:18",
-        "thumbnail": "https://i.ytimg.com/vi/6DphnjB60mM/hqdefault.jpg?v=6b2b7483",
-        "youtube_url": "https://www.youtube.com/watch?v=6DphnjB60mM"
-      },
-      {
         "video_id": "I9CFABeWzH8",
         "title": "🔴 Live | ධර්ම සාකච්ඡාව සහ දහවල් සම්බුද්ධ පූජාව | උඳුවප් පුන් පොහෝදා දම්රස දහර | Siyatha TV",
         "channel": "Siyatha TV",
@@ -1192,17 +1137,6 @@
         "duration_text": "58:03",
         "thumbnail": "https://i.ytimg.com/vi/76NDcZSuFdc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=76NDcZSuFdc"
-      },
-      {
-        "video_id": "RMcSppWLf3M",
-        "title": "🔴 Live | උදෑසන ධර්මදේශනාව | උඳුවප් පුන් පොහෝදා දම්රස දහර | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T01:30:42Z",
-        "duration_sec": 3163,
-        "duration_text": "52:43",
-        "thumbnail": "https://i.ytimg.com/vi/RMcSppWLf3M/hqdefault.jpg?v=6b2b2442",
-        "youtube_url": "https://www.youtube.com/watch?v=RMcSppWLf3M"
       },
       {
         "video_id": "3ix0OdzyA7Y",
@@ -1269,17 +1203,6 @@
         "duration_text": "26:55",
         "thumbnail": "https://i.ytimg.com/vi/JWvpMRo6Op8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=JWvpMRo6Op8"
-      },
-      {
-        "video_id": "FeAi7zDGquE",
-        "title": "ඒකාකාරීව ගෙවෙන ජීවිතයකට වෙනසක් අවශ්‍ය වන්නේ ඇයි? ජීවිතයට අරමුණක් තිබීම කොතරම් වටිනවාද?",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-22T05:35:47Z",
-        "duration_sec": 1416,
-        "duration_text": "23:36",
-        "thumbnail": "https://i.ytimg.com/vi/FeAi7zDGquE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=FeAi7zDGquE"
       }
     ],
     "Shraddha TV": [
