@@ -1,9 +1,64 @@
 {
-  "updated_at": "2026-12-22T20:16:58.042438+00:00",
+  "updated_at": "2026-12-23T01:59:38.991353+00:00",
   "window_hours": 72,
   "total_videos": 115,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "JnoreKHheXI",
+        "title": "ශ්‍රී පාද වන්දනා සමය ඇරඹේ | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-23T01:29:16Z",
+        "duration_sec": 215,
+        "duration_text": "3:35",
+        "thumbnail": "https://i.ytimg.com/vi/JnoreKHheXI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=JnoreKHheXI"
+      },
+      {
+        "video_id": "KjiGGRM_foo",
+        "title": "🔴LIVE | දෙරණාභිවන්දනා උඳුවප් පුන් පොහෝ දින සජීව විකාශය | සම්බුද්ධ වන්දනාව සහ සීල සමාදානය",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2026-12-23T00:54:31Z",
+        "duration_sec": 2816,
+        "duration_text": "46:56",
+        "thumbnail": "https://i.ytimg.com/vi/KjiGGRM_foo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=KjiGGRM_foo"
+      },
+      {
+        "video_id": "9SFeueZrIxQ",
+        "title": "🔴LIVE EVENT | එළඹෙන උත්සව සමයේ ප්‍රවාහන පහසුකම් පිළිබඳ මාධ්‍ය සාකච්ඡාව",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T23:55:30Z",
+        "duration_sec": 2370,
+        "duration_text": "39:30",
+        "thumbnail": "https://i.ytimg.com/vi/9SFeueZrIxQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=9SFeueZrIxQ"
+      },
+      {
+        "video_id": "IXU1kR9CYmE",
+        "title": "🔴LIVE | කැබිනට් තීරණ දැනුම්දීමේ ප්‍රවෘත්ති සාකච්ඡාව | Press Briefing on Cabinet Decisions",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T22:37:11Z",
+        "duration_sec": 6581,
+        "duration_text": "1:49:41",
+        "thumbnail": "https://i.ytimg.com/vi/IXU1kR9CYmE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=IXU1kR9CYmE"
+      },
+      {
+        "video_id": "7AhroLP5RSU",
+        "title": "Global Angle | වැරදුණු A.I. පරීක්ෂණය | 2026.12.22",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-22T21:32:42Z",
+        "duration_sec": 1729,
+        "duration_text": "28:49",
+        "thumbnail": "https://i.ytimg.com/vi/7AhroLP5RSU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=7AhroLP5RSU"
+      },
       {
         "video_id": "V6PtAJY6Jgw",
         "title": "🔴LIVE | Wada Pitiya | ඉහළ යන උද්ධමනය සහ ජනතා මතය | 2026.12.22",
@@ -54,8 +109,8 @@
         "channel": "TV Derana",
         "category": "News",
         "published_at": "2026-12-22T17:14:38Z",
-        "duration_sec": 2580,
-        "duration_text": "43:00",
+        "duration_sec": 2435,
+        "duration_text": "40:35",
         "thumbnail": "https://i.ytimg.com/vi/bMxoUG_-gJg/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=bMxoUG_-gJg"
       },
@@ -148,28 +203,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=ZzABfmpEYsk"
       },
       {
-        "video_id": "ex59BIJmtgc",
-        "title": "සරසවි සිහිනය සැබෑ කරගත් විශිෂ්ඨයෝ...උසස් පෙළ ප්‍රථම ස්ථාන කොළඹ, ගම්පහ සහ මහනුවරින් | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-22T14:24:37Z",
-        "duration_sec": 311,
-        "duration_text": "5:11",
-        "thumbnail": "https://i.ytimg.com/vi/ex59BIJmtgc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ex59BIJmtgc"
-      },
-      {
-        "video_id": "7sUrfyLabxw",
-        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.22 | Ada Derana Prime Time News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-22T14:13:14Z",
-        "duration_sec": 2115,
-        "duration_text": "35:15",
-        "thumbnail": "https://i.ytimg.com/vi/7sUrfyLabxw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=7sUrfyLabxw"
-      },
-      {
         "video_id": "eXsSwlXHzxQ",
         "title": "Sammane (සම්මානේ) | Episode 32 | 22nd December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -192,28 +225,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=JwC3TIl8D9M"
       },
       {
-        "video_id": "tFTtQo7crpw",
-        "title": "බාධක බිඳ උසස් පෙළ ජය ගත් දිරිය පුතෙක්..   | A-3ක්..දිස්ත්‍රික් Rank -7..දිවයිනෙන් 138 වැනියා..",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-22T12:24:59Z",
-        "duration_sec": 287,
-        "duration_text": "4:47",
-        "thumbnail": "https://i.ytimg.com/vi/tFTtQo7crpw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=tFTtQo7crpw"
-      },
-      {
-        "video_id": "RH4jJty2SXE",
-        "title": "\"වැව් 1000ක් යෝජනා කරලා..ගාණ බෙදුවාම - වැව් 100නේ හදන්න පුළුවන් ?\" - වැව් හැදිල්ලේ ගණන් පැටලිල්ල..",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-22T12:20:52Z",
-        "duration_sec": 556,
-        "duration_text": "9:16",
-        "thumbnail": "https://i.ytimg.com/vi/RH4jJty2SXE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=RH4jJty2SXE"
-      },
-      {
         "video_id": "DiPEgoZEJwE",
         "title": "Hadawatha Mage (හදවත මගේ) | Episode 10 | Derana Micro Drama Series",
         "channel": "TV Derana",
@@ -226,6 +237,17 @@
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "cvgDJ9YJur8",
+        "title": "LIVE 🔴 හිරු සීල පාරමිතාව | උඳුවප් පෝදා  සිල් දීම  | වාරණ  රාජමහා විහාරස්ථානයේ සිට සජීවීව...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T00:56:53Z",
+        "duration_sec": 2031,
+        "duration_text": "33:51",
+        "thumbnail": "https://i.ytimg.com/vi/cvgDJ9YJur8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=cvgDJ9YJur8"
+      },
       {
         "video_id": "a2pfw1GVt_Q",
         "title": "කතෝලික සභාවේ ඉල්ලීම පසෙක දමා නි. ඇමති අරුණ රකින නලින්ද - Hiru News",
@@ -381,28 +403,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=S2WyKLNivyU"
       },
       {
-        "video_id": "3aEcXxJIgHs",
-        "title": "සිහින මල්ඵල ගැන්වූ උසස් පෙළ ප්‍රතිඵල විශිෂ්ටයෝ සිය ජයග්‍රහණය ගැන කියූ කතා - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-22T15:04:31Z",
-        "duration_sec": 451,
-        "duration_text": "7:31",
-        "thumbnail": "https://i.ytimg.com/vi/3aEcXxJIgHs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=3aEcXxJIgHs"
-      },
-      {
-        "video_id": "OQJ7ySwySiw",
-        "title": "සාක්කුවට තට්ටු කරන දරාගන්න බැරි මිල ගණන් ගැන ආණ්ඩුවේ පැහැදිලි කිරිම - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-22T14:35:32Z",
-        "duration_sec": 253,
-        "duration_text": "4:13",
-        "thumbnail": "https://i.ytimg.com/vi/OQJ7ySwySiw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=OQJ7ySwySiw"
-      },
-      {
         "video_id": "LRWhpxMgIIU",
         "title": "Akurata Yana Welawe - අකුරට යන වෙලාවේ | Episode 989 | 2026-12-22 | Hiru TV",
         "channel": "Hiru TV",
@@ -412,17 +412,6 @@
         "duration_text": "15:19",
         "thumbnail": "https://i.ytimg.com/vi/LRWhpxMgIIU/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=LRWhpxMgIIU"
-      },
-      {
-        "video_id": "WlPAT4arEbo",
-        "title": "\"වී වගා අඩු කරන්න කියන කතාන ඇමති ලාල්‌ගේ මතයද? ආණ්ඩුවේ මතයද ? - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-22T14:24:03Z",
-        "duration_sec": 258,
-        "duration_text": "4:18",
-        "thumbnail": "https://i.ytimg.com/vi/WlPAT4arEbo/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=WlPAT4arEbo"
       },
       {
         "video_id": "kPxkA1r2Wkc",
@@ -445,17 +434,6 @@
         "duration_text": "16:24",
         "thumbnail": "https://i.ytimg.com/vi/cQ2CN934lrs/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=cQ2CN934lrs"
-      },
-      {
-        "video_id": "r2Ilp1qfOq8",
-        "title": "කොහෙන්ද කොන්ඩේ කැපුවේ තාත්තේ කබරයා දෙපැත්තෙන් හම ගහලා වගේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-22T09:23:49Z",
-        "duration_sec": 181,
-        "duration_text": "3:01",
-        "thumbnail": "https://i.ytimg.com/vi/r2Ilp1qfOq8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=r2Ilp1qfOq8"
       }
     ],
     "Sirasa TV": [
@@ -571,6 +549,28 @@
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "lhDl50KPqjI",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 23rd December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-23T00:44:02Z",
+        "duration_sec": 3569,
+        "duration_text": "59:29",
+        "thumbnail": "https://i.ytimg.com/vi/lhDl50KPqjI/hqdefault.jpg?v=6b2b1954",
+        "youtube_url": "https://www.youtube.com/watch?v=lhDl50KPqjI"
+      },
+      {
+        "video_id": "gcKPriCy_hk",
+        "title": "🔴 සජීව විකාශය | කැබිනට් තීරණ දැනුම්දීමේ මාධ්‍ය හමුව | 22th December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-22T22:58:52Z",
+        "duration_sec": 6035,
+        "duration_text": "1:40:35",
+        "thumbnail": "https://i.ytimg.com/vi/gcKPriCy_hk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=gcKPriCy_hk"
+      },
       {
         "video_id": "rEfjMvSuQuM",
         "title": "ආදායම එක තැන... වියදම දිනෙන් දින ඉහළට - උද්ධමනය හමුවේ ජනතාවගේ ජීවන අරගලය",
@@ -735,28 +735,6 @@
         "duration_text": "5:53",
         "thumbnail": "https://i.ytimg.com/vi/tDbMsMEz0sA/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=tDbMsMEz0sA"
-      },
-      {
-        "video_id": "gcKPriCy_hk",
-        "title": "🔴 සජීව විකාශය | කැබිනට් තීරණ දැනුම්දීමේ මාධ්‍ය හමුව | 22th December 2026 | Swarnavahini News",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-22T08:17:56Z",
-        "duration_sec": 6022,
-        "duration_text": "1:40:22",
-        "thumbnail": "https://i.ytimg.com/vi/gcKPriCy_hk/hqdefault.jpg?v=6b2a3236",
-        "youtube_url": "https://www.youtube.com/watch?v=gcKPriCy_hk"
-      },
-      {
-        "video_id": "ssr9lndaUTo",
-        "title": "🔴 NADIYA || නාඩිය || 2026 - 12 - 21",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-22T08:03:19Z",
-        "duration_sec": 6281,
-        "duration_text": "1:44:41",
-        "thumbnail": "https://i.ytimg.com/vi/ssr9lndaUTo/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ssr9lndaUTo"
       },
       {
         "video_id": "fKV9j32k3vs",
@@ -1084,6 +1062,17 @@
     ],
     "Siyatha TV": [
       {
+        "video_id": "76NDcZSuFdc",
+        "title": "🔴 Live | ශීල සමාදානය හා අනුශාසනාව | උඳුවප් පුන් පොහෝදා දම්රස දහර | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-23T01:35:50Z",
+        "duration_sec": 3483,
+        "duration_text": "58:03",
+        "thumbnail": "https://i.ytimg.com/vi/76NDcZSuFdc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=76NDcZSuFdc"
+      },
+      {
         "video_id": "3ix0OdzyA7Y",
         "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 29 || 22nd December 2026 || Siyatha TV #teledrama",
         "channel": "Siyatha TV",
@@ -1261,6 +1250,17 @@
       }
     ],
     "Shraddha TV": [
+      {
+        "video_id": "SGcOXXL_A1w",
+        "title": "දුකෙන් නිදහස් වන්නට නුවණින් විමසන ක්‍රම විස්සක් | පෝදා සදහම් සිසිල දේශනාව",
+        "channel": "Shraddha TV",
+        "category": "Programs",
+        "published_at": "2026-12-22T23:30:12Z",
+        "duration_sec": 3002,
+        "duration_text": "50:02",
+        "thumbnail": "https://i.ytimg.com/vi/SGcOXXL_A1w/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=SGcOXXL_A1w"
+      },
       {
         "video_id": "SN-NqStxuGk",
         "title": "බෝ රජුගෙන් පිහිට ලබමු | මාතර බෝධින් වහන්සේ අභියස සිදු කළ දේශනාව.",
