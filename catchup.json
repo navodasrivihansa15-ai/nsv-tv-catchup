@@ -1,9 +1,185 @@
 {
-  "updated_at": "2026-12-24T13:28:43.050815+00:00",
+  "updated_at": "2026-12-24T19:51:00.798305+00:00",
   "window_hours": 72,
-  "total_videos": 110,
+  "total_videos": 135,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "TirSL_PxlZo",
+        "title": "BIG FOCUS | වසර 22ක් සපිරෙන සුනාමි ව්‍යසනය හා ආපදා පෙර සූදානම  |  2026.12.24 | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T18:54:44Z",
+        "duration_sec": 2990,
+        "duration_text": "49:50",
+        "thumbnail": "https://i.ytimg.com/vi/TirSL_PxlZo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=TirSL_PxlZo"
+      },
+      {
+        "video_id": "pwXtwbLW570",
+        "title": "Champion Stars Unlimited | Christmas Special Programme | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2026-12-24T17:45:08Z",
+        "duration_sec": 1961,
+        "duration_text": "32:41",
+        "thumbnail": "https://i.ytimg.com/vi/pwXtwbLW570/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=pwXtwbLW570"
+      },
+      {
+        "video_id": "teS_9mTFL7M",
+        "title": "Ada Derana First At 9.00 - English News 24.12.2026",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T17:17:39Z",
+        "duration_sec": 1728,
+        "duration_text": "28:48",
+        "thumbnail": "https://i.ytimg.com/vi/teS_9mTFL7M/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=teS_9mTFL7M"
+      },
+      {
+        "video_id": "HHcrFUUrafc",
+        "title": "Police introduce special traffic management plan for Colombo city during festive season",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T17:15:53Z",
+        "duration_sec": 235,
+        "duration_text": "3:55",
+        "thumbnail": "https://i.ytimg.com/vi/HHcrFUUrafc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=HHcrFUUrafc"
+      },
+      {
+        "video_id": "GnO7Jg7FPFk",
+        "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.24 | Ada Derana Late Night News Bulletin",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T17:14:31Z",
+        "duration_sec": 2430,
+        "duration_text": "40:30",
+        "thumbnail": "https://i.ytimg.com/vi/GnO7Jg7FPFk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=GnO7Jg7FPFk"
+      },
+      {
+        "video_id": "reBgXs8f1eE",
+        "title": "Man Adarei (මං ආදරෙයි) | Episode 298 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T16:00:11Z",
+        "duration_sec": 1060,
+        "duration_text": "17:40",
+        "thumbnail": "https://i.ytimg.com/vi/reBgXs8f1eE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=reBgXs8f1eE"
+      },
+      {
+        "video_id": "OXNGQpcuNNE",
+        "title": "Hathweni Manali (හත්වෙනි මනාලි) | Episode 55 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:30:08Z",
+        "duration_sec": 1147,
+        "duration_text": "19:07",
+        "thumbnail": "https://i.ytimg.com/vi/OXNGQpcuNNE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=OXNGQpcuNNE"
+      },
+      {
+        "video_id": "bXV9qjAiX-4",
+        "title": "Husmak Lagin (හුස්මක් ළඟින්) | Episode 162 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:15:10Z",
+        "duration_sec": 1161,
+        "duration_text": "19:21",
+        "thumbnail": "https://i.ytimg.com/vi/bXV9qjAiX-4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=bXV9qjAiX-4"
+      },
+      {
+        "video_id": "TsRjaL5o2Xc",
+        "title": "Sangeethe (සංගීතේ) | Season 02 | Episode 583 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:00:09Z",
+        "duration_sec": 1173,
+        "duration_text": "19:33",
+        "thumbnail": "https://i.ytimg.com/vi/TsRjaL5o2Xc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=TsRjaL5o2Xc"
+      },
+      {
+        "video_id": "nnOJiMahrDc",
+        "title": "ගෑස් පෝලිම්වල ඇහෙන කතා...\"මං ආවට පස්සේ චිත්‍රපටි බලන්න විතරයි පෝලිම් කිව්වා... | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T14:41:48Z",
+        "duration_sec": 209,
+        "duration_text": "3:29",
+        "thumbnail": "https://i.ytimg.com/vi/nnOJiMahrDc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=nnOJiMahrDc"
+      },
+      {
+        "video_id": "8376Dq4VblI",
+        "title": "නත්තල් අසිරිය විඳගන්න කොලොම්පුරේ එන අයට අද, හෙට සහ 31 විශේෂ රථවාහන සැලැස්මක් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T14:31:13Z",
+        "duration_sec": 241,
+        "duration_text": "4:01",
+        "thumbnail": "https://i.ytimg.com/vi/8376Dq4VblI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=8376Dq4VblI"
+      },
+      {
+        "video_id": "PParjKg_Oj0",
+        "title": "Iskole (ඉස්කෝලේ) | Episode 1509 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:30:23Z",
+        "duration_sec": 1215,
+        "duration_text": "20:15",
+        "thumbnail": "https://i.ytimg.com/vi/PParjKg_Oj0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=PParjKg_Oj0"
+      },
+      {
+        "video_id": "DakZr00WyEY",
+        "title": "ජේසු බිලිඳාගේ උපත සිදුවූ අසිරිමත් නත්තල පිළිගන්න ලොවම සැරසෙයි... | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T14:26:07Z",
+        "duration_sec": 280,
+        "duration_text": "4:40",
+        "thumbnail": "https://i.ytimg.com/vi/DakZr00WyEY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=DakZr00WyEY"
+      },
+      {
+        "video_id": "EXxbGY1Zllw",
+        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.24 | Ada Derana Prime Time News Bulletin",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-24T14:10:17Z",
+        "duration_sec": 2038,
+        "duration_text": "33:58",
+        "thumbnail": "https://i.ytimg.com/vi/EXxbGY1Zllw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=EXxbGY1Zllw"
+      },
+      {
+        "video_id": "4aBVvMeqzgY",
+        "title": "Sammane (සම්මානේ) | Episode 33 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:00:09Z",
+        "duration_sec": 1068,
+        "duration_text": "17:48",
+        "thumbnail": "https://i.ytimg.com/vi/4aBVvMeqzgY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=4aBVvMeqzgY"
+      },
+      {
+        "video_id": "Rc65164jr2Y",
+        "title": "I Love You Santhush (අයි ලව් යු සන්තුෂ්) | Episode 27 | 24th December 2026 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T13:30:11Z",
+        "duration_sec": 1092,
+        "duration_text": "18:12",
+        "thumbnail": "https://i.ytimg.com/vi/Rc65164jr2Y/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Rc65164jr2Y"
+      },
       {
         "video_id": "-Mx6WBNf8GA",
         "title": "මෞර්ය අධිරාජ්‍යයා වගේ මෝදිව දකින වසන්ත...අඛණ්ඩ භාරත් සිතියම ගැනත් කියයි | Ada Derana",
@@ -38,70 +214,15 @@
         "youtube_url": "https://www.youtube.com/watch?v=O-QlN9HGX1k"
       },
       {
-        "video_id": "9j81wuT8V8M",
-        "title": "Global Angle | 2027ටත් ඇවිලෙන යුද්ධ | 2026.12.24 | Ada Derana",
+        "video_id": "_ckC5JAShNk",
+        "title": "ආදරයේ නත්තල් දේව මෙහෙය | කළුඅග්ගල වික්ෂෝප දේවමාතා දෙව් මැදුරේ සිට සජීවීව",
         "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-24T09:47:42Z",
-        "duration_sec": 1351,
-        "duration_text": "22:31",
-        "thumbnail": "https://i.ytimg.com/vi/9j81wuT8V8M/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=9j81wuT8V8M"
-      },
-      {
-        "video_id": "TNqfXbwpJZo",
-        "title": "සැලුට් දාගෙන ටවුමට බැස්ස චණ්ඩි | ගම්මු බයකරන හැටි CCTV කැමරාවේ...",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-24T07:58:46Z",
-        "duration_sec": 187,
-        "duration_text": "3:07",
-        "thumbnail": "https://i.ytimg.com/vi/TNqfXbwpJZo/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=TNqfXbwpJZo"
-      },
-      {
-        "video_id": "0AgQu9qYWos",
-        "title": "මෙදා සැරේ නත්තලට ජයටම හැඩ වුණු කොළඹ | ප්ලෑන් එක ගැන අද දෙරණට විස්තර කළ බස්නාහිර ආණ්ඩුකාර",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-24T07:25:54Z",
-        "duration_sec": 275,
-        "duration_text": "4:35",
-        "thumbnail": "https://i.ytimg.com/vi/0AgQu9qYWos/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=0AgQu9qYWos"
-      },
-      {
-        "video_id": "9Kz-M6OlFVk",
-        "title": "අද මැදියමෙන් උදාවන අසිරිමත් නත්තල  | ප්‍රධාන දේව මෙහෙය මීගමුවේදී...",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-24T07:14:41Z",
-        "duration_sec": 328,
-        "duration_text": "5:28",
-        "thumbnail": "https://i.ytimg.com/vi/9Kz-M6OlFVk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=9Kz-M6OlFVk"
-      },
-      {
-        "video_id": "vG2pML4Hozk",
-        "title": "අද දෙරණ 12.00 මධ්‍යාහ්න පුවත් විකාශය - 2026.12.24 | Ada Derana Midday Prime  News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-24T07:08:20Z",
-        "duration_sec": 1757,
-        "duration_text": "29:17",
-        "thumbnail": "https://i.ytimg.com/vi/vG2pML4Hozk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=vG2pML4Hozk"
-      },
-      {
-        "video_id": "qp8sL4CNXww",
-        "title": "අද සවස 5 සිට කොළඹට විශේෂ රථවාහන සැලැස්මක් - එන යන පාරවල් ගැන සම්පූර්ණ විස්තරේ මෙන්න | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-24T06:39:15Z",
-        "duration_sec": 220,
-        "duration_text": "3:40",
-        "thumbnail": "https://i.ytimg.com/vi/qp8sL4CNXww/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=qp8sL4CNXww"
+        "category": "Programs",
+        "published_at": "2026-12-24T05:57:10Z",
+        "duration_sec": 5471,
+        "duration_text": "1:31:11",
+        "thumbnail": "https://i.ytimg.com/vi/_ckC5JAShNk/hqdefault.jpg?v=6b2cb438",
+        "youtube_url": "https://www.youtube.com/watch?v=_ckC5JAShNk"
       },
       {
         "video_id": "7tunDfHptCE",
@@ -157,96 +278,228 @@
         "duration_text": "19:19",
         "thumbnail": "https://i.ytimg.com/vi/ewPretdyVJA/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=ewPretdyVJA"
-      },
-      {
-        "video_id": "06nA9y18Hm8",
-        "title": "Sangeethe (සංගීතේ) | Season 02 | Episode 582 | 23rd December 2026 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2026-12-23T15:00:07Z",
-        "duration_sec": 1196,
-        "duration_text": "19:56",
-        "thumbnail": "https://i.ytimg.com/vi/06nA9y18Hm8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=06nA9y18Hm8"
-      },
-      {
-        "video_id": "EZzXp2The1w",
-        "title": "Iskole (ඉස්කෝලේ) | Episode 1508 | 23rd December 2026 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2026-12-23T14:30:09Z",
-        "duration_sec": 1192,
-        "duration_text": "19:52",
-        "thumbnail": "https://i.ytimg.com/vi/EZzXp2The1w/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=EZzXp2The1w"
-      },
-      {
-        "video_id": "dEyKTacAstI",
-        "title": "🔴LIVE | දෙරණාභිවන්දනා උඳුවප් පුන් පොහෝ දින සජීව විකාශය | ආශිර්වාද පූජාව",
-        "channel": "TV Derana",
-        "category": "Programs",
-        "published_at": "2026-12-23T13:27:55Z",
-        "duration_sec": 3536,
-        "duration_text": "58:56",
-        "thumbnail": "https://i.ytimg.com/vi/dEyKTacAstI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=dEyKTacAstI"
-      },
-      {
-        "video_id": "6baZh3tWkZw",
-        "title": "Therani Banawara (තෙරණි බණවර) | 23rd December 2026 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Programs",
-        "published_at": "2026-12-23T11:30:39Z",
-        "duration_sec": 1261,
-        "duration_text": "21:01",
-        "thumbnail": "https://i.ytimg.com/vi/6baZh3tWkZw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6baZh3tWkZw"
-      },
-      {
-        "video_id": "9Arwn3mp2oc",
-        "title": "Arathi (අරතී) | Poya Program | Episode 10 | 23rd December 2026 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2026-12-23T11:30:21Z",
-        "duration_sec": 2384,
-        "duration_text": "39:44",
-        "thumbnail": "https://i.ytimg.com/vi/9Arwn3mp2oc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=9Arwn3mp2oc"
-      },
-      {
-        "video_id": "dGiekQaWDY4",
-        "title": "🔴LIVE | දෙරණාභිවන්දනා උඳුවප් පුන් පොහෝ දින සජීව විකාශය | සද්ධර්ම දේශනය",
-        "channel": "TV Derana",
-        "category": "Programs",
-        "published_at": "2026-12-23T11:16:22Z",
-        "duration_sec": 2781,
-        "duration_text": "46:21",
-        "thumbnail": "https://i.ytimg.com/vi/dGiekQaWDY4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=dGiekQaWDY4"
       }
     ],
     "Hiru TV": [
       {
-        "video_id": "JvZRbkBatNE",
-        "title": "ලංකාව සම්බන්ධව ඉන්දියාව හදලා තියෙන සිතියම ''ඉන්දියාව කොහොමද සැලසුම් කරන්නේ ත්‍රිකුණාමලය නගරයක්?''",
+        "video_id": "qBXXNFZAQPY",
+        "title": "ඔයා හිතන්නෙත් මම හිතන විදිහට.",
         "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T12:51:02Z",
-        "duration_sec": 251,
-        "duration_text": "4:11",
-        "thumbnail": "https://i.ytimg.com/vi/JvZRbkBatNE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=JvZRbkBatNE"
+        "category": "Programs",
+        "published_at": "2026-12-24T19:47:48Z",
+        "duration_sec": 223,
+        "duration_text": "3:43",
+        "thumbnail": "https://i.ytimg.com/vi/qBXXNFZAQPY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=qBXXNFZAQPY"
       },
       {
-        "video_id": "PTLvqjn8P1Y",
-        "title": "ඇමති විජිතගේ ඉංග්‍රීසියට රටේ විදේශ ප්‍රතිපත්තිය ලඝු කිරිම ගැන මහාචාර්ය නිර්මාල්ගේ නොසතුටට",
+        "video_id": "eFaYeUGXN9Y",
+        "title": "\"ආත්මාර්ථකාමිව වැපිරුවොත් ආත්මාර්ථකාමිත්වයෙන්ම ඵල දරාගන්න පුළුවන් වෙනවා",
         "channel": "Hiru TV",
         "category": "News",
-        "published_at": "2026-12-24T12:43:45Z",
-        "duration_sec": 253,
-        "duration_text": "4:13",
-        "thumbnail": "https://i.ytimg.com/vi/PTLvqjn8P1Y/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=PTLvqjn8P1Y"
+        "published_at": "2026-12-24T19:13:43Z",
+        "duration_sec": 201,
+        "duration_text": "3:21",
+        "thumbnail": "https://i.ytimg.com/vi/eFaYeUGXN9Y/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=eFaYeUGXN9Y"
+      },
+      {
+        "video_id": "aD3EfCB4Has",
+        "title": "මේ අසිරිමත් නත්තලේ, කොළඹ අගරදගුරු අති උතුම් මැල්කම් කාදිනල් රංජිත් හිමිපාණන් ඔබට ගෙන එන සුබ පණිවුඩය.",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-24T19:02:26Z",
+        "duration_sec": 196,
+        "duration_text": "3:16",
+        "thumbnail": "https://i.ytimg.com/vi/aD3EfCB4Has/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=aD3EfCB4Has"
+      },
+      {
+        "video_id": "DHMqjGIyp4c",
+        "title": "කරුණාකරලා මෙයාට කියන්න මට ගරු නම්බු දීලා කතා කරන්න කියලා",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-24T18:09:37Z",
+        "duration_sec": 206,
+        "duration_text": "3:26",
+        "thumbnail": "https://i.ytimg.com/vi/DHMqjGIyp4c/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=DHMqjGIyp4c"
+      },
+      {
+        "video_id": "BMshwlWNVZM",
+        "title": "\"මං හරිම බයයි වැරදි වැඩවලට\"විමසිල්ලෙන් සිතා බලා කතා කළ ගීතා- Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T18:01:16Z",
+        "duration_sec": 584,
+        "duration_text": "9:44",
+        "thumbnail": "https://i.ytimg.com/vi/BMshwlWNVZM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=BMshwlWNVZM"
+      },
+      {
+        "video_id": "sQPswmq88KE",
+        "title": "හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE | 2026-12-24",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T17:10:54Z",
+        "duration_sec": 2135,
+        "duration_text": "35:35",
+        "thumbnail": "https://i.ytimg.com/vi/sQPswmq88KE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=sQPswmq88KE"
+      },
+      {
+        "video_id": "oDswst7joDs",
+        "title": "පාර්ලිමේන්තුවේ මිරිස් කුඩු ගැහිලිත් සිහිපත් කරමින් පාඩමක් ඉගැන්වූ කතානායක - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T16:53:22Z",
+        "duration_sec": 229,
+        "duration_text": "3:49",
+        "thumbnail": "https://i.ytimg.com/vi/oDswst7joDs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=oDswst7joDs"
+      },
+      {
+        "video_id": "eF5-jJvNTY0",
+        "title": "Marambari - මාරම්බරී | Episode 45 | 2026-12-24 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T16:30:10Z",
+        "duration_sec": 1053,
+        "duration_text": "17:33",
+        "thumbnail": "https://i.ytimg.com/vi/eF5-jJvNTY0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=eF5-jJvNTY0"
+      },
+      {
+        "video_id": "dgB6Sr8usHM",
+        "title": "Aththamai Man Oyata Adarei - ඇත්තමයි මං ඔයාට ආදරෙයි. | Episode 164 | 2026-12-24 | HiruTV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T16:00:33Z",
+        "duration_sec": 1052,
+        "duration_text": "17:32",
+        "thumbnail": "https://i.ytimg.com/vi/dgB6Sr8usHM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=dgB6Sr8usHM"
+      },
+      {
+        "video_id": "3usUbJMGPaA",
+        "title": "Ron Soyaa - රොන් සොයා | Episode 485 | 2026-12-24 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:38:28Z",
+        "duration_sec": 1251,
+        "duration_text": "20:51",
+        "thumbnail": "https://i.ytimg.com/vi/3usUbJMGPaA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=3usUbJMGPaA"
+      },
+      {
+        "video_id": "qjO8YDUz2BU",
+        "title": "Paata Kurullo - පාට කුරුල්ලෝ | Episode 685 | 2026-12-24 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:00:07Z",
+        "duration_sec": 1292,
+        "duration_text": "21:32",
+        "thumbnail": "https://i.ytimg.com/vi/qjO8YDUz2BU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=qjO8YDUz2BU"
+      },
+      {
+        "video_id": "4IDHBnSxHmw",
+        "title": "කළුබෝවිල සලිත කළ වෙඩිල්ලේ හෙළිවන සුලමුල ..වෙඩිල්ලේ සැකය කැරකුන බ‌ඩෝවිට අසංකගේ දේපළවලට වෙච්ච දේ",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T14:37:00Z",
+        "duration_sec": 180,
+        "duration_text": "3:00",
+        "thumbnail": "https://i.ytimg.com/vi/4IDHBnSxHmw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=4IDHBnSxHmw"
+      },
+      {
+        "video_id": "_2_mxOP0s4c",
+        "title": "ඉන්දු - ලංකා පාලම ගැන ආන්දෝලනාත්මක ප්‍රකාශ දෙකක්... - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T14:34:45Z",
+        "duration_sec": 249,
+        "duration_text": "4:09",
+        "thumbnail": "https://i.ytimg.com/vi/_2_mxOP0s4c/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=_2_mxOP0s4c"
+      },
+      {
+        "video_id": "CmC8pOYvv8o",
+        "title": "Akurata Yana Welawe - අකුරට යන වෙලාවේ | Episode 991 | 2026-12-24 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:32:36Z",
+        "duration_sec": 926,
+        "duration_text": "15:26",
+        "thumbnail": "https://i.ytimg.com/vi/CmC8pOYvv8o/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=CmC8pOYvv8o"
+      },
+      {
+        "video_id": "Nlxhuux3Egs",
+        "title": "හිරු සවස 6.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 6:55 PM LIVE | 2026-12-24 | Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T14:22:32Z",
+        "duration_sec": 2790,
+        "duration_text": "46:30",
+        "thumbnail": "https://i.ytimg.com/vi/Nlxhuux3Egs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Nlxhuux3Egs"
+      },
+      {
+        "video_id": "FcElYHuSSa8",
+        "title": "අක්කා ගහපුවා හරියට වැදුණා නම් සජිතගේ ඉරණම...😂",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-24T14:14:20Z",
+        "duration_sec": 186,
+        "duration_text": "3:06",
+        "thumbnail": "https://i.ytimg.com/vi/FcElYHuSSa8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=FcElYHuSSa8"
+      },
+      {
+        "video_id": "Q2TG-4m_PZY",
+        "title": "ලෝකයේ එක් කෙළවරක සාමයේ නත්තල් සීනු නාද වෙයිලෝකයේ මුලින්ම නත්තල උදා වූ රටවලින් ආ පණිවුඩය- Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T14:10:49Z",
+        "duration_sec": 245,
+        "duration_text": "4:05",
+        "thumbnail": "https://i.ytimg.com/vi/Q2TG-4m_PZY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Q2TG-4m_PZY"
+      },
+      {
+        "video_id": "-mlVPdnRqXY",
+        "title": "අසිරිමත් නත්තල උදාවෙන්න තව පැය කිහිපයයි..මුළු රටම නත්තල් සිරියෙන් හැඩවෙයි.. - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T13:58:30Z",
+        "duration_sec": 250,
+        "duration_text": "4:10",
+        "thumbnail": "https://i.ytimg.com/vi/-mlVPdnRqXY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-mlVPdnRqXY"
+      },
+      {
+        "video_id": "Rv5BcB5RzPQ",
+        "title": "නත්තල් සීනු හඬට පෙර හැඩවෙන රටේම දේවස්ථාන... - Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-24T13:55:51Z",
+        "duration_sec": 190,
+        "duration_text": "3:10",
+        "thumbnail": "https://i.ytimg.com/vi/Rv5BcB5RzPQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Rv5BcB5RzPQ"
+      },
+      {
+        "video_id": "xrfDijepH0Q",
+        "title": "එහෙනම් පොඩි එකීගෙත් කසාදේ තීන්දුයි වගේ..",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-24T13:35:23Z",
+        "duration_sec": 188,
+        "duration_text": "3:08",
+        "thumbnail": "https://i.ytimg.com/vi/xrfDijepH0Q/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=xrfDijepH0Q"
       },
       {
         "video_id": "F-34fACEJ-c",
@@ -260,50 +513,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=F-34fACEJ-c"
       },
       {
-        "video_id": "zQzGpfzE0DU",
-        "title": "''පාලමෙන් ඉන්දියාවට ගිහින් සාරි ගේනවා, තුත්තුකුඩියෙන් ගේනවා, ටී.වී. බලනවා ෆිල්ම්, රස්සාවල් කරනවා''",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T12:36:06Z",
-        "duration_sec": 263,
-        "duration_text": "4:23",
-        "thumbnail": "https://i.ytimg.com/vi/zQzGpfzE0DU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=zQzGpfzE0DU"
-      },
-      {
-        "video_id": "uVY-jmVr2AI",
-        "title": "හොඬවැලෙන් තෑගි බෙදූ අලි සීයලා... තායිලන්තයේ අපූරු නත්තල් සැමරුම..- Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T11:57:23Z",
-        "duration_sec": 308,
-        "duration_text": "5:08",
-        "thumbnail": "https://i.ytimg.com/vi/uVY-jmVr2AI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=uVY-jmVr2AI"
-      },
-      {
-        "video_id": "CJvKtdkzevo",
-        "title": "''ප්‍රශ්නයක් තියෙනවා මිනිස්සුන්ට ජීවත් වෙන්න අමාරුයි'' - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T11:46:53Z",
-        "duration_sec": 242,
-        "duration_text": "4:02",
-        "thumbnail": "https://i.ytimg.com/vi/CJvKtdkzevo/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=CJvKtdkzevo"
-      },
-      {
-        "video_id": "iNRYKrBehII",
-        "title": "\"හොරු ජනාධිපතිතුමත් එක්ක පීත්ත පටි කප කප ලංකාවට වටේ යනවා Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T11:45:05Z",
-        "duration_sec": 221,
-        "duration_text": "3:41",
-        "thumbnail": "https://i.ytimg.com/vi/iNRYKrBehII/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=iNRYKrBehII"
-      },
-      {
         "video_id": "_1GBYrvCyoU",
         "title": "ගෑනු නැත්නම් පිරිමින්ට කිසිම දෙයක් කර ගන්න බෑ",
         "channel": "Hiru TV",
@@ -315,17 +524,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=_1GBYrvCyoU"
       },
       {
-        "video_id": "99p9CXwkEfc",
-        "title": "\"රටේ යුද්ධයක් පවා තියෙද්දිත් මහින්ද මහත්තයගේ කාලෙ මිනිස්සුන්ට ජීවත් වෙන්න සහන දුන්නා..\" - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T11:41:42Z",
-        "duration_sec": 196,
-        "duration_text": "3:16",
-        "thumbnail": "https://i.ytimg.com/vi/99p9CXwkEfc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=99p9CXwkEfc"
-      },
-      {
         "video_id": "WPCwY5KQ73o",
         "title": "රවීෂා හදලා තියෙන්නේ හිත හයිය ගෑනු ළමයෙක් විදියට",
         "channel": "Hiru TV",
@@ -335,39 +533,6 @@
         "duration_text": "4:08",
         "thumbnail": "https://i.ytimg.com/vi/WPCwY5KQ73o/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=WPCwY5KQ73o"
-      },
-      {
-        "video_id": "JlV4c4PmjA0",
-        "title": "ව්‍යවසායකයින් වෙනුවෙන් හඬ නඟන දයාසිරි  - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T10:59:01Z",
-        "duration_sec": 182,
-        "duration_text": "3:02",
-        "thumbnail": "https://i.ytimg.com/vi/JlV4c4PmjA0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=JlV4c4PmjA0"
-      },
-      {
-        "video_id": "zYD8bLXFpC4",
-        "title": "කොටුව දුම්රියපොළ අවට අවන්හල්වලට පාරිභෝගික අධිකාරිය කඩා පනී Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T10:45:58Z",
-        "duration_sec": 310,
-        "duration_text": "5:10",
-        "thumbnail": "https://i.ytimg.com/vi/zYD8bLXFpC4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=zYD8bLXFpC4"
-      },
-      {
-        "video_id": "fXiQiqNnsB8",
-        "title": "ඉස්සරනම් අපේ මිනිස්සු නත්තලට කෑවා... බිව්වා... දන් ලෙවකන්න වෙලා තියෙන්නේ - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T10:34:59Z",
-        "duration_sec": 191,
-        "duration_text": "3:11",
-        "thumbnail": "https://i.ytimg.com/vi/fXiQiqNnsB8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=fXiQiqNnsB8"
       },
       {
         "video_id": "pNo4vXSUDD8",
@@ -401,53 +566,64 @@
         "duration_text": "3:35",
         "thumbnail": "https://i.ytimg.com/vi/RqTTo7Q6_fE/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=RqTTo7Q6_fE"
-      },
-      {
-        "video_id": "PUqODl7Y78w",
-        "title": "බාලගිරි දෝසේ වගේ තමයි ටිකිස්ගේ වෙලාවට වැඩ කිරිල්ල...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-24T09:35:06Z",
-        "duration_sec": 229,
-        "duration_text": "3:49",
-        "thumbnail": "https://i.ytimg.com/vi/PUqODl7Y78w/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=PUqODl7Y78w"
-      },
-      {
-        "video_id": "ADE9csMcVDY",
-        "title": "ජීවමාන සාක්ෂියේ පූජනීය වස්තුව - ජේසුස්වහන්සේගේ අසිරිමත් සිරි සළුව - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-24T08:54:37Z",
-        "duration_sec": 456,
-        "duration_text": "7:36",
-        "thumbnail": "https://i.ytimg.com/vi/ADE9csMcVDY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ADE9csMcVDY"
-      },
-      {
-        "video_id": "cVDZbO9H198",
-        "title": "පුතාලට කවදාවත් තාත්තලා කරදරයක් වුණේ නෑ",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-24T08:34:56Z",
-        "duration_sec": 198,
-        "duration_text": "3:18",
-        "thumbnail": "https://i.ytimg.com/vi/cVDZbO9H198/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=cVDZbO9H198"
-      },
-      {
-        "video_id": "9O8__qkMios",
-        "title": "තමන්ගේ දරුවෝ තමන්ට වඩා ඉහළට යනවාට දෙමව්පියෝ කොහොමත් කැමතියි...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-24T07:33:54Z",
-        "duration_sec": 219,
-        "duration_text": "3:39",
-        "thumbnail": "https://i.ytimg.com/vi/9O8__qkMios/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=9O8__qkMios"
       }
     ],
     "Sirasa TV": [
+      {
+        "video_id": "cRhz6-_FtE0",
+        "title": "Prema Dadayama (ප්‍රේම දඩයම) නව ආගමනය | Episode 70 | 24th December 2026 | Sirasa TV",
+        "channel": "Sirasa TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T16:15:10Z",
+        "duration_sec": 1109,
+        "duration_text": "18:29",
+        "thumbnail": "https://i.ytimg.com/vi/cRhz6-_FtE0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=cRhz6-_FtE0"
+      },
+      {
+        "video_id": "wsaAtHuXcl0",
+        "title": "Ahankara Adare (අහංකාර ආදරේ) | Episode 179 | 24th December 2026 | Sirasa TV",
+        "channel": "Sirasa TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:45:07Z",
+        "duration_sec": 1135,
+        "duration_text": "18:55",
+        "thumbnail": "https://i.ytimg.com/vi/wsaAtHuXcl0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=wsaAtHuXcl0"
+      },
+      {
+        "video_id": "SLYGcj9DHCc",
+        "title": "Maayavi (මායාවී) | Episode 595 | 24th December 2026 | Sirasa TV",
+        "channel": "Sirasa TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:15:10Z",
+        "duration_sec": 1164,
+        "duration_text": "19:24",
+        "thumbnail": "https://i.ytimg.com/vi/SLYGcj9DHCc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=SLYGcj9DHCc"
+      },
+      {
+        "video_id": "i2ld7Jpuy_8",
+        "title": "Aaley (ආලේ) | Episode 296 | 24th December | Sirasa TV",
+        "channel": "Sirasa TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:45:11Z",
+        "duration_sec": 1129,
+        "duration_text": "18:49",
+        "thumbnail": "https://i.ytimg.com/vi/i2ld7Jpuy_8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=i2ld7Jpuy_8"
+      },
+      {
+        "video_id": "y7AEHGqxL3w",
+        "title": "Neela Samanalee (නීල සමනලී) | Episode 110 | 24th December 2026 | Sirasa TV",
+        "channel": "Sirasa TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:15:09Z",
+        "duration_sec": 1129,
+        "duration_text": "18:49",
+        "thumbnail": "https://i.ytimg.com/vi/y7AEHGqxL3w/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=y7AEHGqxL3w"
+      },
       {
         "video_id": "KapY_muFOrY",
         "title": "Prema Dadayama (ප්‍රේම දඩයම) නව ආගමනය | Episode 69 | 23rd December 2026 | Sirasa TV",
@@ -506,6 +682,160 @@
     ],
     "Swarnavahini": [
       {
+        "video_id": "pgxsqTBPIAo",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.24",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T19:34:45Z",
+        "duration_sec": 3071,
+        "duration_text": "51:11",
+        "thumbnail": "https://i.ytimg.com/vi/pgxsqTBPIAo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=pgxsqTBPIAo"
+      },
+      {
+        "video_id": "wGQZWq3g6kk",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 24th December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T17:40:09Z",
+        "duration_sec": 4291,
+        "duration_text": "1:11:31",
+        "thumbnail": "https://i.ytimg.com/vi/wGQZWq3g6kk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=wGQZWq3g6kk"
+      },
+      {
+        "video_id": "6ZKDJIVARl0",
+        "title": "මතභේදාත්මක ඉන්දු - ලංකා පාලම ගැන ඇමති වෛද්‍ය නලින්ද ජයතිස්ස කියන දේ",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T16:30:58Z",
+        "duration_sec": 220,
+        "duration_text": "3:40",
+        "thumbnail": "https://i.ytimg.com/vi/6ZKDJIVARl0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=6ZKDJIVARl0"
+      },
+      {
+        "video_id": "2uEBqhJOv-A",
+        "title": "පුද්ගලයෙකුට දිවි අහිමිකරමින් කළුබෝවිල දී පත්තු වූ වෙඩිල්ල මේකත් දෙහිවල සැන්ඩෝගේ වැඩක්ද...?",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T16:30:04Z",
+        "duration_sec": 202,
+        "duration_text": "3:22",
+        "thumbnail": "https://i.ytimg.com/vi/2uEBqhJOv-A/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=2uEBqhJOv-A"
+      },
+      {
+        "video_id": "Dd02hvp7_7A",
+        "title": "දහස් ගණනකගේ ප්‍රාර්ථනාවලට එළිය දෙන මග්ගොන ඉටිපන්දම්",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T16:29:15Z",
+        "duration_sec": 295,
+        "duration_text": "4:55",
+        "thumbnail": "https://i.ytimg.com/vi/Dd02hvp7_7A/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Dd02hvp7_7A"
+      },
+      {
+        "video_id": "-QJheVZ3os0",
+        "title": "අසිරිමත් නත්තලට සූදානම් වන ශ්‍රී ලාංකික ජනතාවගේ සූදානම",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T16:28:50Z",
+        "duration_sec": 187,
+        "duration_text": "3:07",
+        "thumbnail": "https://i.ytimg.com/vi/-QJheVZ3os0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-QJheVZ3os0"
+      },
+      {
+        "video_id": "L1j-VKzlpcw",
+        "title": "තවත් හෝරා කිහිපයකින් උදාවන අසිරිමත් නත්තල",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T16:28:24Z",
+        "duration_sec": 261,
+        "duration_text": "4:21",
+        "thumbnail": "https://i.ytimg.com/vi/L1j-VKzlpcw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=L1j-VKzlpcw"
+      },
+      {
+        "video_id": "WS0D6G9d4Uo",
+        "title": "විශිෂ්ටයන් අති විශිෂ්ටයන් බවට පත්කරන  Golden Business Excellence Awards - 2026",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T16:27:46Z",
+        "duration_sec": 544,
+        "duration_text": "9:04",
+        "thumbnail": "https://i.ytimg.com/vi/WS0D6G9d4Uo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=WS0D6G9d4Uo"
+      },
+      {
+        "video_id": "5D3dPrhEoxs",
+        "title": "Jahuta (ජහුටා) | දෙවන ජවනිකාව | Episode 255 | 24th December 2026 | Swarnavahini TV",
+        "channel": "Swarnavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T16:00:07Z",
+        "duration_sec": 1108,
+        "duration_text": "18:28",
+        "thumbnail": "https://i.ytimg.com/vi/5D3dPrhEoxs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=5D3dPrhEoxs"
+      },
+      {
+        "video_id": "gAFKLRdI53Q",
+        "title": "Aluth Sir (අලුත් සර්) | Episode 159 | 24th December 2026 | Swarnavahini TV",
+        "channel": "Swarnavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:30:10Z",
+        "duration_sec": 1089,
+        "duration_text": "18:09",
+        "thumbnail": "https://i.ytimg.com/vi/gAFKLRdI53Q/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=gAFKLRdI53Q"
+      },
+      {
+        "video_id": "j-mpbD2mwDo",
+        "title": "Amuthu Kalliya (අමුතු කල්ලිය) | Episode 137 | 24th December 2026 | Swarnavahini TV",
+        "channel": "Swarnavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:00:09Z",
+        "duration_sec": 1000,
+        "duration_text": "16:40",
+        "thumbnail": "https://i.ytimg.com/vi/j-mpbD2mwDo/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=j-mpbD2mwDo"
+      },
+      {
+        "video_id": "PlgOXSO0wkE",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.24",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-24T14:37:03Z",
+        "duration_sec": 2591,
+        "duration_text": "43:11",
+        "thumbnail": "https://i.ytimg.com/vi/PlgOXSO0wkE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=PlgOXSO0wkE"
+      },
+      {
+        "video_id": "hPEGoea31Lc",
+        "title": "Hiripoda Wessa (හිරිපොද වැස්ස) | Episode 590 | 24th December 2026 | Swarnavahini TV",
+        "channel": "Swarnavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:30:11Z",
+        "duration_sec": 1038,
+        "duration_text": "17:18",
+        "thumbnail": "https://i.ytimg.com/vi/hPEGoea31Lc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=hPEGoea31Lc"
+      },
+      {
+        "video_id": "HxiCriFcYWY",
+        "title": "Bolt Anayak (බෝල්ට් ඇණයක්) | Episode 145 | 24th December 2026 | Swarnavahini TV",
+        "channel": "Swarnavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:00:09Z",
+        "duration_sec": 1050,
+        "duration_text": "17:30",
+        "thumbnail": "https://i.ytimg.com/vi/HxiCriFcYWY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=HxiCriFcYWY"
+      },
+      {
         "video_id": "8ibOPl25h4g",
         "title": "අලුතින් හැදූ පාලමත් සැඩ පහරට ගිය නිසා ගම්මාන රැසක පවුල් 500ක ජන ජීවිතයට පීඩා රැසක්",
         "channel": "Swarnavahini",
@@ -561,17 +891,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=IjD_ibjr234"
       },
       {
-        "video_id": "pgxsqTBPIAo",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.24",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-24T05:54:22Z",
-        "duration_sec": 3058,
-        "duration_text": "50:58",
-        "thumbnail": "https://i.ytimg.com/vi/pgxsqTBPIAo/hqdefault.jpg?v=6b2cb390",
-        "youtube_url": "https://www.youtube.com/watch?v=pgxsqTBPIAo"
-      },
-      {
         "video_id": "YdhEVkVRg0I",
         "title": "කලුබෝවිල, සරණංකර පාරේ ඊයේ වෙඩි තැබීම සිදු වූ ස්ථානයේ අද උදෑසන තත්ත්වය",
         "channel": "Swarnavahini",
@@ -581,39 +900,6 @@
         "duration_text": "4:47",
         "thumbnail": "https://i.ytimg.com/vi/YdhEVkVRg0I/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=YdhEVkVRg0I"
-      },
-      {
-        "video_id": "_7cQYj5Qwys",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.23",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-23T18:16:57Z",
-        "duration_sec": 2631,
-        "duration_text": "43:51",
-        "thumbnail": "https://i.ytimg.com/vi/_7cQYj5Qwys/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=_7cQYj5Qwys"
-      },
-      {
-        "video_id": "wGQZWq3g6kk",
-        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 24th December 2026 | Swarnavahini News",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-23T17:41:58Z",
-        "duration_sec": 4277,
-        "duration_text": "1:11:17",
-        "thumbnail": "https://i.ytimg.com/vi/wGQZWq3g6kk/hqdefault.jpg?v=6b2c07ea",
-        "youtube_url": "https://www.youtube.com/watch?v=wGQZWq3g6kk"
-      },
-      {
-        "video_id": "lhDl50KPqjI",
-        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 23rd December 2026 | Swarnavahini News",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-23T17:26:16Z",
-        "duration_sec": 3585,
-        "duration_text": "59:45",
-        "thumbnail": "https://i.ytimg.com/vi/lhDl50KPqjI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=lhDl50KPqjI"
       },
       {
         "video_id": "E5nLDo5Db_k",
@@ -724,64 +1010,53 @@
         "duration_text": "18:04",
         "thumbnail": "https://i.ytimg.com/vi/IWXLVxSRNYU/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=IWXLVxSRNYU"
-      },
-      {
-        "video_id": "fKV9j32k3vs",
-        "title": "Jahuta (ජහුටා) | දෙවන ජවනිකාව | Episode 252 | 21st December 2026 | Swarnavahini TV",
-        "channel": "Swarnavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T16:00:10Z",
-        "duration_sec": 1475,
-        "duration_text": "24:35",
-        "thumbnail": "https://i.ytimg.com/vi/fKV9j32k3vs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=fKV9j32k3vs"
-      },
-      {
-        "video_id": "vfSqtzRMjQQ",
-        "title": "Aluth Sir (අලුත් සර්) | Episode 156 | 21st December 2026 | Swarnavahini TV",
-        "channel": "Swarnavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T15:30:10Z",
-        "duration_sec": 1080,
-        "duration_text": "18:00",
-        "thumbnail": "https://i.ytimg.com/vi/vfSqtzRMjQQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=vfSqtzRMjQQ"
-      },
-      {
-        "video_id": "YtjFtLzPnHE",
-        "title": "Amuthu Kalliya (අමුතු කල්ලිය) | Episode 134 | 21st December 2026 | Swarnavahini TV",
-        "channel": "Swarnavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T15:00:11Z",
-        "duration_sec": 1018,
-        "duration_text": "16:58",
-        "thumbnail": "https://i.ytimg.com/vi/YtjFtLzPnHE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=YtjFtLzPnHE"
-      },
-      {
-        "video_id": "4Ov-mTkOQOk",
-        "title": "Hiripoda Wessa (හිරිපොද වැස්ස) | Episode 587 | 21st December 2026 | Swarnavahini TV",
-        "channel": "Swarnavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T14:30:06Z",
-        "duration_sec": 1035,
-        "duration_text": "17:15",
-        "thumbnail": "https://i.ytimg.com/vi/4Ov-mTkOQOk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=4Ov-mTkOQOk"
-      },
-      {
-        "video_id": "YPaSZpmzD8w",
-        "title": "Bolt Anayak (බෝල්ට් ඇණයක්) | Episode 142 | 21st December 2026 | Swarnavahini TV",
-        "channel": "Swarnavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T14:00:08Z",
-        "duration_sec": 1074,
-        "duration_text": "17:54",
-        "thumbnail": "https://i.ytimg.com/vi/YPaSZpmzD8w/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=YPaSZpmzD8w"
       }
     ],
     "ITN Sri Lanka": [
+      {
+        "video_id": "P6D98n1uZWw",
+        "title": "Katu Matha Pipemi (කටු මත පිපෙමි) | Episode 19 - (2026-12-24) | ITN",
+        "channel": "ITN Sri Lanka",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:40:06Z",
+        "duration_sec": 1094,
+        "duration_text": "18:14",
+        "thumbnail": "https://i.ytimg.com/vi/P6D98n1uZWw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=P6D98n1uZWw"
+      },
+      {
+        "video_id": "NjJw7bG_bT8",
+        "title": "Sihineka Thaniwela (සිහිනෙක තනිවෙලා) | Episode 320 - (2026-12-24) | ITN",
+        "channel": "ITN Sri Lanka",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:10:08Z",
+        "duration_sec": 1220,
+        "duration_text": "20:20",
+        "thumbnail": "https://i.ytimg.com/vi/NjJw7bG_bT8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=NjJw7bG_bT8"
+      },
+      {
+        "video_id": "hD2wECT4_ek",
+        "title": "Haadu (හාදු) | Episode 29 - (2026-12-24) | ITN",
+        "channel": "ITN Sri Lanka",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:40:10Z",
+        "duration_sec": 1220,
+        "duration_text": "20:20",
+        "thumbnail": "https://i.ytimg.com/vi/hD2wECT4_ek/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=hD2wECT4_ek"
+      },
+      {
+        "video_id": "_yeZQ5cj8QM",
+        "title": "Meesha (මීෂා) | Episode 114 - (2026-12-24) | ITN",
+        "channel": "ITN Sri Lanka",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:10:10Z",
+        "duration_sec": 1175,
+        "duration_text": "19:35",
+        "thumbnail": "https://i.ytimg.com/vi/_yeZQ5cj8QM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=_yeZQ5cj8QM"
+      },
       {
         "video_id": "g217jvAI3U4",
         "title": "Sellam Gedara (සෙල්ලම් ගෙදර) | අපේ වැඩේ අපිත් කරමු - (2026-12-24) | ITN",
@@ -847,31 +1122,31 @@
         "duration_text": "21:15",
         "thumbnail": "https://i.ytimg.com/vi/0iJEml5_foI/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=0iJEml5_foI"
-      },
-      {
-        "video_id": "Y9YfXjBeopI",
-        "title": "Katu Matha Pipemi (කටු මත පිපෙමි) | Episode 17 - (2026-12-22) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-22T15:41:51Z",
-        "duration_sec": 1126,
-        "duration_text": "18:46",
-        "thumbnail": "https://i.ytimg.com/vi/Y9YfXjBeopI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Y9YfXjBeopI"
-      },
-      {
-        "video_id": "6HvVlrzuQa8",
-        "title": "Sihineka Thaniwela (සිහිනෙක තනිවෙලා) | Episode 318 - (2026-12-22) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-22T15:22:01Z",
-        "duration_sec": 1192,
-        "duration_text": "19:52",
-        "thumbnail": "https://i.ytimg.com/vi/6HvVlrzuQa8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6HvVlrzuQa8"
       }
     ],
     "Rupavahini": [
+      {
+        "video_id": "zylNPi-5KDg",
+        "title": "Sellakkarayo | සෙල්ලක්කාරයෝ | EPISODE 48 | 2026.12.24 | Rupavahini TeleDrama",
+        "channel": "Rupavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:00:07Z",
+        "duration_sec": 1437,
+        "duration_text": "23:57",
+        "thumbnail": "https://i.ytimg.com/vi/zylNPi-5KDg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=zylNPi-5KDg"
+      },
+      {
+        "video_id": "u4xIppbDJag",
+        "title": "Dharani | ධරණී | EPISODE 31 | 2026.12.24 | Rupavahini TeleDrama",
+        "channel": "Rupavahini",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:00:09Z",
+        "duration_sec": 1483,
+        "duration_text": "24:43",
+        "thumbnail": "https://i.ytimg.com/vi/u4xIppbDJag/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=u4xIppbDJag"
+      },
       {
         "video_id": "z8uap8X3rM4",
         "title": "එක වැරැද්දකින් මේ මුලු හැමදේම වුණත් නැතිවෙලා යන්න පුලුවන් |සෙල්ලක්කාරයෝ | සතියේ දිනවල රාත්‍රී 8.30ට",
@@ -981,42 +1256,53 @@
         "duration_text": "4:53",
         "thumbnail": "https://i.ytimg.com/vi/8eI5i9Z2hvA/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=8eI5i9Z2hvA"
-      },
-      {
-        "video_id": "M2TQFqKJ85E",
-        "title": "Sellakkarayo | සෙල්ලක්කාරයෝ | EPISODE 46 | 2026.12.21 | Rupavahini TeleDrama",
-        "channel": "Rupavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T15:00:09Z",
-        "duration_sec": 1404,
-        "duration_text": "23:24",
-        "thumbnail": "https://i.ytimg.com/vi/M2TQFqKJ85E/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=M2TQFqKJ85E"
-      },
-      {
-        "video_id": "Q6SwDtN8ti0",
-        "title": "මේක මාර ගණිතයක්නේ | සෙල්ලක්කාරයෝ | සතියේ දිනවල රාත්‍රී 8.30ට",
-        "channel": "Rupavahini",
-        "category": "Programs",
-        "published_at": "2026-12-21T14:48:56Z",
-        "duration_sec": 251,
-        "duration_text": "4:11",
-        "thumbnail": "https://i.ytimg.com/vi/Q6SwDtN8ti0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Q6SwDtN8ti0"
-      },
-      {
-        "video_id": "ijDgLeMIWk4",
-        "title": "Dharani | ධරණී | EPISODE 29 | 2026.12.21 | Rupavahini TeleDrama",
-        "channel": "Rupavahini",
-        "category": "Teledramas",
-        "published_at": "2026-12-21T14:00:09Z",
-        "duration_sec": 1323,
-        "duration_text": "22:03",
-        "thumbnail": "https://i.ytimg.com/vi/ijDgLeMIWk4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ijDgLeMIWk4"
       }
     ],
     "Siyatha TV": [
+      {
+        "video_id": "UAPWHmr5NMI",
+        "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 31 || 24th December 2026 || Siyatha TV #teledrama",
+        "channel": "Siyatha TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:30:11Z",
+        "duration_sec": 1128,
+        "duration_text": "18:48",
+        "thumbnail": "https://i.ytimg.com/vi/UAPWHmr5NMI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=UAPWHmr5NMI"
+      },
+      {
+        "video_id": "9H1nnYSpT_w",
+        "title": "Duvili (දූවිලි) || Episode 98 || 24th December 2026 || Siyatha TV #teledrama",
+        "channel": "Siyatha TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T15:00:09Z",
+        "duration_sec": 1117,
+        "duration_text": "18:37",
+        "thumbnail": "https://i.ytimg.com/vi/9H1nnYSpT_w/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=9H1nnYSpT_w"
+      },
+      {
+        "video_id": "xqF4Z2qSnXU",
+        "title": "Eyath Lassanai (එයත් ලස්සනයි) || Episode 99 || 24th December 2026 || Siyatha TV #teledrama",
+        "channel": "Siyatha TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:30:09Z",
+        "duration_sec": 1149,
+        "duration_text": "19:09",
+        "thumbnail": "https://i.ytimg.com/vi/xqF4Z2qSnXU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=xqF4Z2qSnXU"
+      },
+      {
+        "video_id": "o5U7kKXC3rE",
+        "title": "Yakada Pawla (යකඩ පවුල) || Episode 31 || 24th December 2026 || Siyatha TV #teledrama",
+        "channel": "Siyatha TV",
+        "category": "Teledramas",
+        "published_at": "2026-12-24T14:00:07Z",
+        "duration_sec": 1102,
+        "duration_text": "18:22",
+        "thumbnail": "https://i.ytimg.com/vi/o5U7kKXC3rE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=o5U7kKXC3rE"
+      },
       {
         "video_id": "XzmjAThMpkI",
         "title": "A Taste of Heaven – ලංකාවේ උසම වෙඩින් කේක් එක හදපු හැටි | Adaraneeya Jeewithaya",
@@ -1192,17 +1478,6 @@
         "duration_text": "2:18:36",
         "thumbnail": "https://i.ytimg.com/vi/I9CFABeWzH8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=I9CFABeWzH8"
-      },
-      {
-        "video_id": "Sr0GTO_eGqc",
-        "title": "ථේරී ගාථා | Damrasa Dahara  - දම්රස දහර | 23 - 12 - 2026 | Siyatha TV",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-23T05:24:40Z",
-        "duration_sec": 1527,
-        "duration_text": "25:27",
-        "thumbnail": "https://i.ytimg.com/vi/Sr0GTO_eGqc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Sr0GTO_eGqc"
       }
     ],
     "Shraddha TV": [
