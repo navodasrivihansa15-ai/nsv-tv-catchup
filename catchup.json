@@ -1,9 +1,20 @@
 {
-  "updated_at": "2026-12-24T19:51:00.798305+00:00",
+  "updated_at": "2026-12-24T23:58:30.761421+00:00",
   "window_hours": 72,
-  "total_videos": 135,
+  "total_videos": 134,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "_ckC5JAShNk",
+        "title": "ආදරයේ නත්තල් දේව මෙහෙය | කළුඅග්ගල වික්ෂෝප දේවමාතා දෙව් මැදුරේ සිට සජීවීව",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2026-12-24T19:53:19Z",
+        "duration_sec": 5446,
+        "duration_text": "1:30:46",
+        "thumbnail": "https://i.ytimg.com/vi/_ckC5JAShNk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=_ckC5JAShNk"
+      },
       {
         "video_id": "TirSL_PxlZo",
         "title": "BIG FOCUS | වසර 22ක් සපිරෙන සුනාමි ව්‍යසනය හා ආපදා පෙර සූදානම  |  2026.12.24 | Ada Derana",
@@ -214,17 +225,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=O-QlN9HGX1k"
       },
       {
-        "video_id": "_ckC5JAShNk",
-        "title": "ආදරයේ නත්තල් දේව මෙහෙය | කළුඅග්ගල වික්ෂෝප දේවමාතා දෙව් මැදුරේ සිට සජීවීව",
-        "channel": "TV Derana",
-        "category": "Programs",
-        "published_at": "2026-12-24T05:57:10Z",
-        "duration_sec": 5471,
-        "duration_text": "1:31:11",
-        "thumbnail": "https://i.ytimg.com/vi/_ckC5JAShNk/hqdefault.jpg?v=6b2cb438",
-        "youtube_url": "https://www.youtube.com/watch?v=_ckC5JAShNk"
-      },
-      {
         "video_id": "7tunDfHptCE",
         "title": "ඒ කෙල්ලො දෙන්නම අසරණයි! 🥺| Hathweni Manali",
         "channel": "TV Derana",
@@ -281,6 +281,17 @@
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "Actp5ijvy40",
+        "title": "නත්තල් දිව්‍ය පූජාව | 2026-12-24 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-24T20:15:56Z",
+        "duration_sec": 7006,
+        "duration_text": "1:56:46",
+        "thumbnail": "https://i.ytimg.com/vi/Actp5ijvy40/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Actp5ijvy40"
+      },
       {
         "video_id": "qBXXNFZAQPY",
         "title": "ඔයා හිතන්නෙත් මම හිතන විදිහට.",
@@ -533,39 +544,6 @@
         "duration_text": "4:08",
         "thumbnail": "https://i.ytimg.com/vi/WPCwY5KQ73o/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=WPCwY5KQ73o"
-      },
-      {
-        "video_id": "pNo4vXSUDD8",
-        "title": "හසරැලිගෙන් ආදර අල්ලසක්",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-24T10:05:56Z",
-        "duration_sec": 347,
-        "duration_text": "5:47",
-        "thumbnail": "https://i.ytimg.com/vi/pNo4vXSUDD8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=pNo4vXSUDD8"
-      },
-      {
-        "video_id": "KmfMFCmW3Yw",
-        "title": "කෑවයින් කෑවේ නෑ මෙහෙම කැවුමක්🤭",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-24T09:46:52Z",
-        "duration_sec": 205,
-        "duration_text": "3:25",
-        "thumbnail": "https://i.ytimg.com/vi/KmfMFCmW3Yw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=KmfMFCmW3Yw"
-      },
-      {
-        "video_id": "RqTTo7Q6_fE",
-        "title": "කැක්කුම කෙසේ වෙත්ත් සැම්සන්ගේ තණ්හාසේ නම් තියෙනවා...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-24T09:41:42Z",
-        "duration_sec": 215,
-        "duration_text": "3:35",
-        "thumbnail": "https://i.ytimg.com/vi/RqTTo7Q6_fE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=RqTTo7Q6_fE"
       }
     ],
     "Sirasa TV": [
@@ -1259,6 +1237,17 @@
       }
     ],
     "Siyatha TV": [
+      {
+        "video_id": "Dk2zaTR-Ia4",
+        "title": "🔴 Live | අසිරිමත් නත්තල උදාවන මැදියම් රෑ දිව්‍ය පූජාවෙහි සජීව විකාශය | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-24T17:16:03Z",
+        "duration_sec": 6795,
+        "duration_text": "1:53:15",
+        "thumbnail": "https://i.ytimg.com/vi/Dk2zaTR-Ia4/hqdefault.jpg?v=6b2d5373",
+        "youtube_url": "https://www.youtube.com/watch?v=Dk2zaTR-Ia4"
+      },
       {
         "video_id": "UAPWHmr5NMI",
         "title": "Maha Ulu Gedara (මහ උළු ගෙදර) || Episode 31 || 24th December 2026 || Siyatha TV #teledrama",
