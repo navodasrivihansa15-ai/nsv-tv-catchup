@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T19:38:33.611295+00:00",
+  "updated_at": "2026-12-25T23:46:09.094681+00:00",
   "window_hours": 72,
-  "total_videos": 114,
+  "total_videos": 107,
   "channels": {
     "TV Derana": [
       {
@@ -227,6 +227,28 @@
     ],
     "Hiru TV": [
       {
+        "video_id": "2ZqbUW2oYbc",
+        "title": "මේ කැම්පස් එක ගැන කවුද කිව්වේ...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-25T22:11:00Z",
+        "duration_sec": 199,
+        "duration_text": "3:19",
+        "thumbnail": "https://i.ytimg.com/vi/2ZqbUW2oYbc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=2ZqbUW2oYbc"
+      },
+      {
+        "video_id": "cG-dLCPM-cQ",
+        "title": "රොෂාන්ට වැරදුණු අත… | Naththal Da Api Denna - නත්තල් දා අපි දෙන්නා",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-25T21:04:33Z",
+        "duration_sec": 206,
+        "duration_text": "3:26",
+        "thumbnail": "https://i.ytimg.com/vi/cG-dLCPM-cQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=cG-dLCPM-cQ"
+      },
+      {
         "video_id": "9Mb0D-vgD9Q",
         "title": "මට අතීතයේ හිටපු ප්‍රේමවන්තියෝ ඔක්කොම කතෝලික. 🥺❤️ | Naththal Da Api Denna - නත්තල් දා අපි දෙන්නා",
         "channel": "Hiru TV",
@@ -276,21 +298,10 @@
         "channel": "Hiru TV",
         "category": "News",
         "published_at": "2026-12-25T17:18:33Z",
-        "duration_sec": 2996,
-        "duration_text": "49:56",
+        "duration_sec": 2546,
+        "duration_text": "42:26",
         "thumbnail": "https://i.ytimg.com/vi/b30ZJ3dlzSE/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=b30ZJ3dlzSE"
-      },
-      {
-        "video_id": "rai-PXqkYGQ",
-        "title": "Marambari - මාරම්බරී | Episode 46 | 2026-12-25 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-25T16:30:10Z",
-        "duration_sec": 1056,
-        "duration_text": "17:36",
-        "thumbnail": "https://i.ytimg.com/vi/rai-PXqkYGQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=rai-PXqkYGQ"
       },
       {
         "video_id": "rA1sOIu1LRQ",
@@ -302,28 +313,6 @@
         "duration_text": "4:30",
         "thumbnail": "https://i.ytimg.com/vi/rA1sOIu1LRQ/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=rA1sOIu1LRQ"
-      },
-      {
-        "video_id": "7hfyWw8V2dM",
-        "title": "Aththamai Man Oyata Adarei - ඇත්තමයි මං ඔයාට ආදරෙයි. | Episode 165 | 2026-12-25 | HiruTV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-25T16:00:07Z",
-        "duration_sec": 1057,
-        "duration_text": "17:37",
-        "thumbnail": "https://i.ytimg.com/vi/7hfyWw8V2dM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=7hfyWw8V2dM"
-      },
-      {
-        "video_id": "-gXu5BShrx0",
-        "title": "Ron Soyaa - රොන් සොයා | Episode 486 | 2026-12-25 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-25T15:30:08Z",
-        "duration_sec": 1179,
-        "duration_text": "19:39",
-        "thumbnail": "https://i.ytimg.com/vi/-gXu5BShrx0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=-gXu5BShrx0"
       },
       {
         "video_id": "4qbzsdx3spM",
@@ -348,17 +337,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=c8m0HwpLiCM"
       },
       {
-        "video_id": "6W6kye6WBa8",
-        "title": "Paata Kurullo - පාට කුරුල්ලෝ | Episode 686 | 2026-12-25 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-25T15:00:08Z",
-        "duration_sec": 1234,
-        "duration_text": "20:34",
-        "thumbnail": "https://i.ytimg.com/vi/6W6kye6WBa8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=6W6kye6WBa8"
-      },
-      {
         "video_id": "G4Pl-0dC9m0",
         "title": "හල්දුම්මුල්ලේ දරුවන්ගේ සිහිනවලට පියාපත් දුන් හිරු  - Hiru News",
         "channel": "Hiru TV",
@@ -381,17 +359,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=-nH1syyoeHc"
       },
       {
-        "video_id": "r6bi3oOTM3M",
-        "title": "Akurata Yana Welawe - අකුරට යන වෙලාවේ | Episode 992 | 2026-12-25 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-25T14:30:08Z",
-        "duration_sec": 954,
-        "duration_text": "15:54",
-        "thumbnail": "https://i.ytimg.com/vi/r6bi3oOTM3M/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=r6bi3oOTM3M"
-      },
-      {
         "video_id": "DUFK1Du1Iug",
         "title": "හිරු සවස 6.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 6:55 PM LIVE | 2026-12-25 | Hiru News",
         "channel": "Hiru TV",
@@ -403,17 +370,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=DUFK1Du1Iug"
       },
       {
-        "video_id": "_TnWYtjt8BU",
-        "title": "දේව දරුවෙක් | Special Christmas Telefilm",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-25T14:03:03Z",
-        "duration_sec": 2020,
-        "duration_text": "33:40",
-        "thumbnail": "https://i.ytimg.com/vi/_TnWYtjt8BU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=_TnWYtjt8BU"
-      },
-      {
         "video_id": "hsE0_8z29tE",
         "title": "පුදබිමම එකම හිස් ගොඩක් වූ වේලාවේ සියල්ලෝ නිහඬ කරමින් අරිසිමලේ හිමියන් කළ ප්‍රකාශය..- Hiru News",
         "channel": "Hiru TV",
@@ -423,28 +379,6 @@
         "duration_text": "6:01",
         "thumbnail": "https://i.ytimg.com/vi/hsE0_8z29tE/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=hsE0_8z29tE"
-      },
-      {
-        "video_id": "LjaJKomVBug",
-        "title": "කිසිම හේතුවක් නැතුව එක එකාගෙන් කතා අහන්නේ මොකටද ඇත්තටම",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-25T13:21:31Z",
-        "duration_sec": 298,
-        "duration_text": "4:58",
-        "thumbnail": "https://i.ytimg.com/vi/LjaJKomVBug/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=LjaJKomVBug"
-      },
-      {
-        "video_id": "V8UGZXxASPs",
-        "title": "රවීෂා කොහොමද වික්‍රම එක්ක යාලුවෝ වගේ ඉන්නේ",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-25T12:38:59Z",
-        "duration_sec": 220,
-        "duration_text": "3:40",
-        "thumbnail": "https://i.ytimg.com/vi/V8UGZXxASPs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=V8UGZXxASPs"
       },
       {
         "video_id": "RiTjksrnjkA",
@@ -1260,17 +1194,6 @@
         "duration_text": "3:56",
         "thumbnail": "https://i.ytimg.com/vi/pIy66A8HUp8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=pIy66A8HUp8"
-      },
-      {
-        "video_id": "SGcOXXL_A1w",
-        "title": "දුකෙන් නිදහස් වන්නට නුවණින් විමසන ක්‍රම විස්සක් | පෝදා සදහම් සිසිල දේශනාව",
-        "channel": "Shraddha TV",
-        "category": "Programs",
-        "published_at": "2026-12-22T23:30:12Z",
-        "duration_sec": 3002,
-        "duration_text": "50:02",
-        "thumbnail": "https://i.ytimg.com/vi/SGcOXXL_A1w/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=SGcOXXL_A1w"
       }
     ]
   }
