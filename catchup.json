@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T18:40:51.604692+00:00",
+  "updated_at": "2026-12-26T23:27:03.485726+00:00",
   "window_hours": 72,
-  "total_videos": 104,
+  "total_videos": 98,
   "channels": {
     "TV Derana": [
       {
@@ -135,17 +135,6 @@
         "duration_text": "3:57",
         "thumbnail": "https://i.ytimg.com/vi/GMWKwX7t7RM/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=GMWKwX7t7RM"
-      },
-      {
-        "video_id": "N0Er7QPVDR0",
-        "title": "\"සජිත් මුවා වුණා..රනිල්ට භාර වුණා\" - \"රට හරියට ගිරයට අහුවුණු පුවක් ගෙඩිය වගේ\" | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-26T09:22:30Z",
-        "duration_sec": 192,
-        "duration_text": "3:12",
-        "thumbnail": "https://i.ytimg.com/vi/N0Er7QPVDR0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=N0Er7QPVDR0"
       },
       {
         "video_id": "esJKzMPkk3c",
@@ -335,61 +324,6 @@
         "duration_text": "3:16",
         "thumbnail": "https://i.ytimg.com/vi/1usgEU4kQm4/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=1usgEU4kQm4"
-      },
-      {
-        "video_id": "L1krjsWPt7E",
-        "title": "මොකද්ද මිනිහෝ මේ පිට ප්‍රශ්න ගෙදරට ගේන්නේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-26T07:14:21Z",
-        "duration_sec": 257,
-        "duration_text": "4:17",
-        "thumbnail": "https://i.ytimg.com/vi/L1krjsWPt7E/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=L1krjsWPt7E"
-      },
-      {
-        "video_id": "49DX8KYFcxI",
-        "title": "මොකද මේ උදේ පාන්දර ඔයාගේ ග්‍රහයවත් මාරු වෙලාද",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-26T06:44:01Z",
-        "duration_sec": 253,
-        "duration_text": "4:13",
-        "thumbnail": "https://i.ytimg.com/vi/49DX8KYFcxI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=49DX8KYFcxI"
-      },
-      {
-        "video_id": "T8Q6ozWjf1M",
-        "title": "අනේ මේ නාමල් මගේ ඔළුව විකාර නොකර ඉන්නවාද",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-26T06:14:16Z",
-        "duration_sec": 185,
-        "duration_text": "3:05",
-        "thumbnail": "https://i.ytimg.com/vi/T8Q6ozWjf1M/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=T8Q6ozWjf1M"
-      },
-      {
-        "video_id": "zC9DKNLdrLw",
-        "title": "Hiru Tele Films | නත්තල් පැතුම  | 2026-12-26 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-26T05:42:29Z",
-        "duration_sec": 3344,
-        "duration_text": "55:44",
-        "thumbnail": "https://i.ytimg.com/vi/zC9DKNLdrLw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=zC9DKNLdrLw"
-      },
-      {
-        "video_id": "jNi6qjBC-jw",
-        "title": "සුනාමි ව්‍යසනය සිදුවී අදට වසර 22 යි ! | 2026-12-26",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-26T04:00:39Z",
-        "duration_sec": 361,
-        "duration_text": "6:01",
-        "thumbnail": "https://i.ytimg.com/vi/jNi6qjBC-jw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=jNi6qjBC-jw"
       }
     ],
     "Sirasa TV": [
