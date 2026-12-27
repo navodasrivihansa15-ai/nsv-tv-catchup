@@ -1,9 +1,20 @@
 {
-  "updated_at": "2026-12-27T18:44:59.659575+00:00",
+  "updated_at": "2026-12-27T23:33:09.160391+00:00",
   "window_hours": 72,
-  "total_videos": 106,
+  "total_videos": 100,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "dDbBtPrGVzg",
+        "title": "Ada Derana First At 9.00 - English News 28.11.2026 | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-27T19:51:12Z",
+        "duration_sec": 1506,
+        "duration_text": "25:06",
+        "thumbnail": "https://i.ytimg.com/vi/dDbBtPrGVzg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=dDbBtPrGVzg"
+      },
       {
         "video_id": "0OQbxYB0GRU",
         "title": "“Sri Lanka’s consent vital for global ocean research”",
@@ -148,17 +159,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=rUlXVsGfi7k"
       },
       {
-        "video_id": "ay5slF_03P8",
-        "title": "මන්දාරම්නුවර පදියපැලැල්ල පාරේ මාලිගාතැන්නේ පාලමක් ගිලාබැසීමේ අවදානමක.. | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-27T11:15:06Z",
-        "duration_sec": 203,
-        "duration_text": "3:23",
-        "thumbnail": "https://i.ytimg.com/vi/ay5slF_03P8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ay5slF_03P8"
-      },
-      {
         "video_id": "xe14pTe2brk",
         "title": "CBL Sera Rasa Trails | Episode 04 | 27th December 2026",
         "channel": "TV Derana",
@@ -248,6 +248,17 @@
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "efB6BeewpQ8",
+        "title": "ලස්සනම කෑල්ල මට කියලා දුන්නේ තාත්තා..",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-27T21:29:36Z",
+        "duration_sec": 192,
+        "duration_text": "3:12",
+        "thumbnail": "https://i.ytimg.com/vi/efB6BeewpQ8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=efB6BeewpQ8"
+      },
       {
         "video_id": "mom6I9TdZvo",
         "title": "හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE | 2026-12-27",
@@ -348,17 +359,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=FfVfUlpf7_I"
       },
       {
-        "video_id": "BUNw2GchBPk",
-        "title": "නත්තල් සීතලේනුවරඑළියට මහ සෙනගක්..මත්ද්‍රව්‍ය රැගෙන පැමිණි පිරිසක්විශේෂ මෙහෙයුමකින් කොටුවේ- Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-27T13:52:19Z",
-        "duration_sec": 276,
-        "duration_text": "4:36",
-        "thumbnail": "https://i.ytimg.com/vi/BUNw2GchBPk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=BUNw2GchBPk"
-      },
-      {
         "video_id": "RXZkWcu2x3k",
         "title": "Sonu Mandara - සෝනු-මන්දාරා | Episode 70 | 2026-12-27 | Hiru TV",
         "channel": "Hiru TV",
@@ -379,72 +379,6 @@
         "duration_text": "5:55",
         "thumbnail": "https://i.ytimg.com/vi/cG2Y2Be1yvc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=cG2Y2Be1yvc"
-      },
-      {
-        "video_id": "SuftQfvgjl8",
-        "title": "එහෙම නැතුව කොහොමද බං අපි ජීවත් වෙන්නේ?",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-27T09:54:49Z",
-        "duration_sec": 285,
-        "duration_text": "4:45",
-        "thumbnail": "https://i.ytimg.com/vi/SuftQfvgjl8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=SuftQfvgjl8"
-      },
-      {
-        "video_id": "tUWSkiNXlh8",
-        "title": "මිනිහා නෙවෙයි වුණාට ඒ වගේනේ..",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-27T07:43:32Z",
-        "duration_sec": 211,
-        "duration_text": "3:31",
-        "thumbnail": "https://i.ytimg.com/vi/tUWSkiNXlh8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=tUWSkiNXlh8"
-      },
-      {
-        "video_id": "8oxEqmtaKEk",
-        "title": "පවුලත් එක්ක ඉන්නකොට තමයි Full Family Fun එක තියෙන්නේ",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-27T07:20:47Z",
-        "duration_sec": 186,
-        "duration_text": "3:06",
-        "thumbnail": "https://i.ytimg.com/vi/8oxEqmtaKEk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=8oxEqmtaKEk"
-      },
-      {
-        "video_id": "EMKxSfZPNtY",
-        "title": "Podi Waddo - පොඩි වැඩ්ඩෝ | CHRISTMAS SPECIAL ❄️| Episode 230 | 2026-12-27 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-27T06:30:10Z",
-        "duration_sec": 2343,
-        "duration_text": "39:03",
-        "thumbnail": "https://i.ytimg.com/vi/EMKxSfZPNtY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=EMKxSfZPNtY"
-      },
-      {
-        "video_id": "VdI5fmujy2w",
-        "title": "කවද ඉදලද දරු කැක්කුම ඇති වුණේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-27T06:22:40Z",
-        "duration_sec": 348,
-        "duration_text": "5:48",
-        "thumbnail": "https://i.ytimg.com/vi/VdI5fmujy2w/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=VdI5fmujy2w"
-      },
-      {
-        "video_id": "EbJidw7Y3pI",
-        "title": "Hodatama Wadi - හොඳටම වැඩී | CHRISTMAS SPECIAL ❄️ | Corrine  & Sohan | Episode-39 | 2026-12-27",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-27T05:30:09Z",
-        "duration_sec": 2258,
-        "duration_text": "37:38",
-        "thumbnail": "https://i.ytimg.com/vi/EbJidw7Y3pI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=EbJidw7Y3pI"
       }
     ],
     "Sirasa TV": [
