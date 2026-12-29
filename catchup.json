@@ -1,9 +1,42 @@
 {
-  "updated_at": "2026-12-29T17:46:48.592500+00:00",
+  "updated_at": "2026-12-29T23:14:49.365522+00:00",
   "window_hours": 72,
   "total_videos": 133,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "eFBegEcvqv4",
+        "title": "🔴LIVE | Wada Pitiya | 2027 වසරේ රට හමුවේ ඇති අභියෝග | 2026.12.29",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-29T19:18:20Z",
+        "duration_sec": 7385,
+        "duration_text": "2:03:05",
+        "thumbnail": "https://i.ytimg.com/vi/eFBegEcvqv4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=eFBegEcvqv4"
+      },
+      {
+        "video_id": "Th0x-dRgQRI",
+        "title": "BIG FOCUS | බලශක්ති සුරක්ෂිතතාව හා පුනර්ජනනීය බලශක්තියේ අනාගතය |  2026.12.29",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-29T19:11:35Z",
+        "duration_sec": 3103,
+        "duration_text": "51:43",
+        "thumbnail": "https://i.ytimg.com/vi/Th0x-dRgQRI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Th0x-dRgQRI"
+      },
+      {
+        "video_id": "IaBuXAUNpMQ",
+        "title": "Ada Derana First At 9.00 - English News 29.12.2026",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-29T17:49:53Z",
+        "duration_sec": 1638,
+        "duration_text": "27:18",
+        "thumbnail": "https://i.ytimg.com/vi/IaBuXAUNpMQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=IaBuXAUNpMQ"
+      },
       {
         "video_id": "LqtL3V2mA9Q",
         "title": "🔴LIVE | අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2026.12.29 | Ada Derana Late Night News Bulletin",
@@ -159,17 +192,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=PXTsszjf238"
       },
       {
-        "video_id": "dV_Vx82nS04",
-        "title": "\"විදුලි බිලටත් විට්ස් කාර් වැඩේ කරන්න එපා\"\"PUCSL නියෝග NSO පිලිපදින්නෑ\"| Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-29T12:00:12Z",
-        "duration_sec": 189,
-        "duration_text": "3:09",
-        "thumbnail": "https://i.ytimg.com/vi/dV_Vx82nS04/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=dV_Vx82nS04"
-      },
-      {
         "video_id": "vFXt5hUVIVE",
         "title": "Man Adarei (මං ආදරෙයි) | Episode 300 | 28th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -237,6 +259,17 @@
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "_u6_qiM50pg",
+        "title": "නාධිපති, අගමැති දැනුවත් කළා නිවාස අධිකාරියෙන් ආවා ඒත් එතනින් එහාට මොකුත් වුණේ නෑ.Hiru News",
+        "channel": "Hiru TV",
+        "category": "News",
+        "published_at": "2026-12-29T20:02:45Z",
+        "duration_sec": 244,
+        "duration_text": "4:04",
+        "thumbnail": "https://i.ytimg.com/vi/_u6_qiM50pg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=_u6_qiM50pg"
+      },
       {
         "video_id": "oa_MphODMOE",
         "title": "හිරු රාත්‍රී 9.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 9:55 PM LIVE | 2026-12-29",
@@ -403,17 +436,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=kjED17M7XKw"
       },
       {
-        "video_id": "uipuElNaq7s",
-        "title": "හිරු සවස 6.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය - Hiru TV NEWS 6:55 PM LIVE | 2026-12-29 | Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-29T14:17:08Z",
-        "duration_sec": 2692,
-        "duration_text": "44:52",
-        "thumbnail": "https://i.ytimg.com/vi/uipuElNaq7s/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=uipuElNaq7s"
-      },
-      {
         "video_id": "FEIOeF1LAMo",
         "title": "Siri - සිරී  | Episode 125 | 2026-12- 29 | Hiru TV",
         "channel": "Hiru TV",
@@ -445,39 +467,6 @@
         "duration_text": "3:12",
         "thumbnail": "https://i.ytimg.com/vi/1DxyqObRaWc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=1DxyqObRaWc"
-      },
-      {
-        "video_id": "y5xyQF0U1Og",
-        "title": "කියුබාවට එරෙහි ඇමෙරිකානු ක්‍රියාකලාපයට කොළඹින් රතු එළියක්..\"කියුබාවට අත තියන්න එපා\" - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-29T11:59:41Z",
-        "duration_sec": 313,
-        "duration_text": "5:13",
-        "thumbnail": "https://i.ytimg.com/vi/y5xyQF0U1Og/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=y5xyQF0U1Og"
-      },
-      {
-        "video_id": "X5Vg3xBer2o",
-        "title": "විට්ස් වෙනුවට විල්බැරෝ දෙනවා කිව්ව කතාව ගැන නි.ඇමති සරත් කළ සුපිරි පැහැදිලි කිරීම \"ඒක මම මේ....",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-29T10:56:12Z",
-        "duration_sec": 243,
-        "duration_text": "4:03",
-        "thumbnail": "https://i.ytimg.com/vi/X5Vg3xBer2o/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=X5Vg3xBer2o"
-      },
-      {
-        "video_id": "fkr1igl9w10",
-        "title": "''විදේශ කටයුතු ඇමතිතුමා මීට වඩා වැදගත්ව වැඩ කරන්න'' - Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-29T10:08:24Z",
-        "duration_sec": 223,
-        "duration_text": "3:43",
-        "thumbnail": "https://i.ytimg.com/vi/fkr1igl9w10/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=fkr1igl9w10"
       },
       {
         "video_id": "MOCdH6OzRbA",
@@ -626,6 +615,17 @@
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "HbwahBiWYyA",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.29",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-29T19:44:20Z",
+        "duration_sec": 2531,
+        "duration_text": "42:11",
+        "thumbnail": "https://i.ytimg.com/vi/HbwahBiWYyA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=HbwahBiWYyA"
+      },
       {
         "video_id": "SWtFG5HECfA",
         "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2026.12.29",
