@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-12-30T20:36:33.193820+00:00",
+  "updated_at": "2026-12-31T02:17:21.230629+00:00",
   "window_hours": 72,
-  "total_videos": 119,
+  "total_videos": 116,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "5njoc1BtIzE",
+        "title": "\"ගන්න කිව්වා ගත්තා.. දෙන්න කිව්වා දුන්නා\" රන්ජන් ජයලාල් කඩුවෙල නගරාධිපති ධුරය අත්හරී  | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-31T02:05:52Z",
+        "duration_sec": 202,
+        "duration_text": "3:22",
+        "thumbnail": "https://i.ytimg.com/vi/5njoc1BtIzE/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=5njoc1BtIzE"
+      },
+      {
+        "video_id": "EKyRRWXdgI8",
+        "title": "Derana Aruna | දෙරණ අරුණ | Sri Lanka's Breakfast Show - 2026.12.31 - TV Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-31T02:03:25Z",
+        "duration_sec": 3976,
+        "duration_text": "1:06:16",
+        "thumbnail": "https://i.ytimg.com/vi/EKyRRWXdgI8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=EKyRRWXdgI8"
+      },
       {
         "video_id": "9YAV9neAuFY",
         "title": "BIG FOCUS | අයවැය පොරොන්දු හා අපේ ධීවර කර්මාන්තයේ හෙට දවස  | 2026.12.30",
@@ -137,17 +159,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=KeqZN4u8d9E"
       },
       {
-        "video_id": "h95kb9BwoZw",
-        "title": "TT ක්‍රමයට කළ ඩොලර් මගඩිය - අ.ඩො මිලියන 78.7ක් රට පන්නලා... | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-30T14:41:51Z",
-        "duration_sec": 216,
-        "duration_text": "3:36",
-        "thumbnail": "https://i.ytimg.com/vi/h95kb9BwoZw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=h95kb9BwoZw"
-      },
-      {
         "video_id": "9bLprU5XUQI",
         "title": "Iskole (ඉස්කෝලේ) | Episode 1513 | 30th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -159,39 +170,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=9bLprU5XUQI"
       },
       {
-        "video_id": "ieIt-TmDAeE",
-        "title": "වැඩිමහල් සහෝදරයා අත්අඩංගුවට ගැනීම ගැන ඩීවීගේ අනාවරණය \"ඩීවී චානකගේ සහෝදරයා වීමේ වරද\"| Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-30T14:21:15Z",
-        "duration_sec": 223,
-        "duration_text": "3:43",
-        "thumbnail": "https://i.ytimg.com/vi/ieIt-TmDAeE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ieIt-TmDAeE"
-      },
-      {
-        "video_id": "VOXiKeJqJVE",
-        "title": "අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය - 2026.12.30 | Ada Derana Prime Time News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-30T14:12:45Z",
-        "duration_sec": 2261,
-        "duration_text": "37:41",
-        "thumbnail": "https://i.ytimg.com/vi/VOXiKeJqJVE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=VOXiKeJqJVE"
-      },
-      {
-        "video_id": "2yEjtCb9qHM",
-        "title": "\"මහින්දලා ගොඩයි..මහින්ද මහත්තයලා ලංකාවටම එකයි\" | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-30T14:06:37Z",
-        "duration_sec": 243,
-        "duration_text": "4:03",
-        "thumbnail": "https://i.ytimg.com/vi/2yEjtCb9qHM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=2yEjtCb9qHM"
-      },
-      {
         "video_id": "zUCM8wJHMag",
         "title": "Sammane (සම්මානේ) | Episode 37 | 30th December 2026 | TV Derana",
         "channel": "TV Derana",
@@ -201,17 +179,6 @@
         "duration_text": "17:34",
         "thumbnail": "https://i.ytimg.com/vi/zUCM8wJHMag/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=zUCM8wJHMag"
-      },
-      {
-        "video_id": "-k06nsnkYXs",
-        "title": "දේශපාලන වේදිකාවේ කියන කතා...\"ඔයාලා වෙනස් වුණාට ඉන්දියාව වෙනස් වු‍ණේ නෑ...\"| Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-30T13:52:34Z",
-        "duration_sec": 188,
-        "duration_text": "3:08",
-        "thumbnail": "https://i.ytimg.com/vi/-k06nsnkYXs/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=-k06nsnkYXs"
       },
       {
         "video_id": "uyh1SbQhk3I",
@@ -472,6 +439,17 @@
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "4PvZHT4em_g",
+        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 31st December 2026 | Swarnavahini News",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-31T02:07:54Z",
+        "duration_sec": 4476,
+        "duration_text": "1:14:36",
+        "thumbnail": "https://i.ytimg.com/vi/4PvZHT4em_g/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=4PvZHT4em_g"
+      },
       {
         "video_id": "HBmkdhyn3qI",
         "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.30",
@@ -1051,13 +1029,57 @@
     ],
     "Siyatha TV": [
       {
+        "video_id": "lGEInPUoW3c",
+        "title": "ඉහළ උද්ධමනයක් ඇති රටවල් 26 අතරට ශ්‍රී ලංකාවත්",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-31T02:14:45Z",
+        "duration_sec": 183,
+        "duration_text": "3:03",
+        "thumbnail": "https://i.ytimg.com/vi/lGEInPUoW3c/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lGEInPUoW3c"
+      },
+      {
+        "video_id": "fNK_qMSijBM",
+        "title": "ඇමෙරිකාවේ උපන් ළමයෙක් මොංගෝලියාවේ බෞද්ධ නායකයා වෙයි",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-31T02:11:21Z",
+        "duration_sec": 242,
+        "duration_text": "4:02",
+        "thumbnail": "https://i.ytimg.com/vi/fNK_qMSijBM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=fNK_qMSijBM"
+      },
+      {
+        "video_id": "y2fx6Qdltgk",
+        "title": "🔴 Live | Siyatha Paththare | සියත පත්තරේ | 31 -  12 - 2026 | Siyatha TV",
+        "channel": "Siyatha TV",
+        "category": "Programs",
+        "published_at": "2026-12-31T01:57:59Z",
+        "duration_sec": 4150,
+        "duration_text": "1:09:10",
+        "thumbnail": "https://i.ytimg.com/vi/y2fx6Qdltgk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=y2fx6Qdltgk"
+      },
+      {
+        "video_id": "0cJUfuhFDXA",
+        "title": "සන්තෝෂෙන්ම කියවන News. ස්තූතියි ජවිපෙ. ස්තූතියි ආණ්ඩුව",
+        "channel": "Siyatha TV",
+        "category": "News",
+        "published_at": "2026-12-31T01:03:07Z",
+        "duration_sec": 501,
+        "duration_text": "8:21",
+        "thumbnail": "https://i.ytimg.com/vi/0cJUfuhFDXA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=0cJUfuhFDXA"
+      },
+      {
         "video_id": "73bUBmWjIT0",
         "title": "🔴 LIVE || ත්‍රිකෝණය - Thrikoonaya || Anura Karunathilaka || 30th December 2026 || Siyatha TV",
         "channel": "Siyatha TV",
         "category": "Programs",
         "published_at": "2026-12-30T20:09:59Z",
-        "duration_sec": 6101,
-        "duration_text": "1:41:41",
+        "duration_sec": 6062,
+        "duration_text": "1:41:02",
         "thumbnail": "https://i.ytimg.com/vi/73bUBmWjIT0/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=73bUBmWjIT0"
       },
@@ -1236,61 +1258,6 @@
         "duration_text": "19:50",
         "thumbnail": "https://i.ytimg.com/vi/I3RJbc_Apw8/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=I3RJbc_Apw8"
-      },
-      {
-        "video_id": "ZgMGDCy4FYY",
-        "title": "Wax (වැක්ස්) එකක් හරියට කරගන්නේ මෙහෙමයි  | Adaraneeya Jeewithaya | 29 - 12 - 2026",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-29T05:41:49Z",
-        "duration_sec": 1213,
-        "duration_text": "20:13",
-        "thumbnail": "https://i.ytimg.com/vi/ZgMGDCy4FYY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ZgMGDCy4FYY"
-      },
-      {
-        "video_id": "mJhFuXnrM-4",
-        "title": "පරිසරයේ ගුණාත්මකභාවය සුරැකීමට සොබාදහම සමඟ සහජීවනයෙන් කටයුතු කරමු | Adaraneeya Jeewithaya",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-29T05:31:44Z",
-        "duration_sec": 1183,
-        "duration_text": "19:43",
-        "thumbnail": "https://i.ytimg.com/vi/mJhFuXnrM-4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=mJhFuXnrM-4"
-      },
-      {
-        "video_id": "hFT6untLPwc",
-        "title": "කාන්තාවගේ සෞඛ්‍යය පවුලේ යහපැවැත්මට, සතුටට බලපාන ආකාරය | Adaraneeya Jeewithaya | 29 - 12 - 2026",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-29T05:29:07Z",
-        "duration_sec": 1318,
-        "duration_text": "21:58",
-        "thumbnail": "https://i.ytimg.com/vi/hFT6untLPwc/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=hFT6untLPwc"
-      },
-      {
-        "video_id": "kbG0LIMF0ak",
-        "title": "අවට පරිසරය වෙනස් කළ නොහැකි නම්, අපි අපිවම වෙනස් කරගන්න උත්සාහ කරමු | Adaraneeya Jeewithaya",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-29T05:02:44Z",
-        "duration_sec": 1581,
-        "duration_text": "26:21",
-        "thumbnail": "https://i.ytimg.com/vi/kbG0LIMF0ak/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=kbG0LIMF0ak"
-      },
-      {
-        "video_id": "W5I3GTsG1ZA",
-        "title": "ට්‍රම්ප් කියුබාවටත් ගහයි",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-29T02:37:22Z",
-        "duration_sec": 260,
-        "duration_text": "4:20",
-        "thumbnail": "https://i.ytimg.com/vi/W5I3GTsG1ZA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=W5I3GTsG1ZA"
       }
     ],
     "Shraddha TV": [
