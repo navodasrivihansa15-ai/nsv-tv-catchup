@@ -1,9 +1,53 @@
 {
-  "updated_at": "2026-12-31T19:45:38.996804+00:00",
+  "updated_at": "2027-01-01T01:16:06.904753+00:00",
   "window_hours": 72,
   "total_videos": 105,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "JE4_KVbgAdk",
+        "title": "🔴LIVE | BIG FOCUS | ජාතික උරුමය සුරක්ෂිතාගාරයේ 150 වසරක අභිමානය |  2026.12.31| Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-01T00:39:28Z",
+        "duration_sec": 5308,
+        "duration_text": "1:28:28",
+        "thumbnail": "https://i.ytimg.com/vi/JE4_KVbgAdk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=JE4_KVbgAdk"
+      },
+      {
+        "video_id": "kCqtIhoUvfM",
+        "title": "2027 පිළිගන්න මහ රෑ කොළඹට ගැලූ මහා ජන ගඟ...  | නව වසර උදාව සැමරූ හැටි මෙන්න | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-01T00:34:26Z",
+        "duration_sec": 209,
+        "duration_text": "3:29",
+        "thumbnail": "https://i.ytimg.com/vi/kCqtIhoUvfM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=kCqtIhoUvfM"
+      },
+      {
+        "video_id": "bCxakr4I06k",
+        "title": "2027 නව වසරට ආශිර්වාද පතන මහා කිරිඅම්මා දානය | ඓතිහාසික නවගමුව සත්පත්තිනි මහා දෙවොලේ සිට සජීවීව,",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-01T00:30:45Z",
+        "duration_sec": 8610,
+        "duration_text": "2:23:30",
+        "thumbnail": "https://i.ytimg.com/vi/bCxakr4I06k/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=bCxakr4I06k"
+      },
+      {
+        "video_id": "H-8T__bCKnA",
+        "title": "🔴LIVE EVENT | රටම එකට ජාතික මෙහෙයුම ගැන පොලිස්පතිගේ ප්‍රධානත්වයෙන් පැවැත්වෙන ප්‍රවෘත්ති සාකච්ඡාව..",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2026-12-31T20:07:33Z",
+        "duration_sec": 4566,
+        "duration_text": "1:16:06",
+        "thumbnail": "https://i.ytimg.com/vi/H-8T__bCKnA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=H-8T__bCKnA"
+      },
       {
         "video_id": "wFNmXZ-wjxA",
         "title": "Ada Derana First At 9.00 - English News 31.12.2026  | Ada Derana",
@@ -135,42 +179,20 @@
         "duration_text": "17:45",
         "thumbnail": "https://i.ytimg.com/vi/SF-_pg4_9gY/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=SF-_pg4_9gY"
-      },
-      {
-        "video_id": "KdLEJdvYAYU",
-        "title": "“සුරංගනා කතා, බයිලා අඩු නෑ රටටටොම් පච ආණ්ඩුව තියෙන තුරු මේ ලක්බිමට”| Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-31T12:15:53Z",
-        "duration_sec": 215,
-        "duration_text": "3:35",
-        "thumbnail": "https://i.ytimg.com/vi/KdLEJdvYAYU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=KdLEJdvYAYU"
-      },
-      {
-        "video_id": "BIhT4hMXCJM",
-        "title": "අන්තර්ජාලයෙන් සල්ලි විදින්න ගිහින් මාට්ටු වූ චීන ජාතිකයන් අධිකරණයට රැගෙන ආ හැටි.. | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-31T11:51:27Z",
-        "duration_sec": 226,
-        "duration_text": "3:46",
-        "thumbnail": "https://i.ytimg.com/vi/BIhT4hMXCJM/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=BIhT4hMXCJM"
-      },
-      {
-        "video_id": "JE4_KVbgAdk",
-        "title": "🔴LIVE | BIG FOCUS | ජාතික උරුමය සුරක්ෂිතාගාරයේ 150 වසරක අභිමානය |  2026.12.31| Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2026-12-31T10:52:00Z",
-        "duration_sec": 5292,
-        "duration_text": "1:28:12",
-        "thumbnail": "https://i.ytimg.com/vi/JE4_KVbgAdk/hqdefault.jpg?v=6b3633d2",
-        "youtube_url": "https://www.youtube.com/watch?v=JE4_KVbgAdk"
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "ps2HHvttYPk",
+        "title": "තමන්ගේ අම්මා වගේ කෙල්ලෙක් නැති කරගන්න එපා මේඝ...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2026-12-31T20:59:11Z",
+        "duration_sec": 189,
+        "duration_text": "3:09",
+        "thumbnail": "https://i.ytimg.com/vi/ps2HHvttYPk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=ps2HHvttYPk"
+      },
       {
         "video_id": "SoAEOdWK1C0",
         "title": "අක්කාගේ වැඩේම මැදින් පූදින එකනේ..",
@@ -247,39 +269,6 @@
         "duration_text": "16:28",
         "thumbnail": "https://i.ytimg.com/vi/HXzHuE0NhKo/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=HXzHuE0NhKo"
-      },
-      {
-        "video_id": "PN6N5sG7nxg",
-        "title": "මොකෝ මේ ටිකිස් මල්ලි කට්ටියත් එක්ක යුද්දෙට යන්නද?",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-31T10:06:41Z",
-        "duration_sec": 221,
-        "duration_text": "3:41",
-        "thumbnail": "https://i.ytimg.com/vi/PN6N5sG7nxg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=PN6N5sG7nxg"
-      },
-      {
-        "video_id": "l8llV4-kkVk",
-        "title": "දෙන්නටම මන්ත්‍රීගෙන් බඩු හම්බවෙයි වගේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-31T09:41:07Z",
-        "duration_sec": 182,
-        "duration_text": "3:02",
-        "thumbnail": "https://i.ytimg.com/vi/l8llV4-kkVk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=l8llV4-kkVk"
-      },
-      {
-        "video_id": "hrYDPEy7jEg",
-        "title": "මටත් වඩා වටින වැඩ කටයුතු තියෙනවා වගේ...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2026-12-31T09:29:45Z",
-        "duration_sec": 193,
-        "duration_text": "3:13",
-        "thumbnail": "https://i.ytimg.com/vi/hrYDPEy7jEg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=hrYDPEy7jEg"
       },
       {
         "video_id": "NO7-ri6Vbt4",
@@ -418,6 +407,17 @@
     ],
     "Swarnavahini": [
       {
+        "video_id": "qDVJh8Zi96U",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.31",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2026-12-31T20:33:08Z",
+        "duration_sec": 3180,
+        "duration_text": "53:00",
+        "thumbnail": "https://i.ytimg.com/vi/qDVJh8Zi96U/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=qDVJh8Zi96U"
+      },
+      {
         "video_id": "FBZcauTFFwA",
         "title": "පක්ෂ මූලස්ථානයේ ගෙමිදුල අමදින්න වූවත් සූදානම් -  රන්ජන් ජයලාල් කියයි",
         "channel": "Swarnavahini",
@@ -548,17 +548,6 @@
         "duration_text": "3:45",
         "thumbnail": "https://i.ytimg.com/vi/Wc8iBH6YZdg/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=Wc8iBH6YZdg"
-      },
-      {
-        "video_id": "qDVJh8Zi96U",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2026.12.31",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2026-12-31T05:51:19Z",
-        "duration_sec": 3168,
-        "duration_text": "52:48",
-        "thumbnail": "https://i.ytimg.com/vi/qDVJh8Zi96U/hqdefault.jpg?v=6b35ed5a",
-        "youtube_url": "https://www.youtube.com/watch?v=qDVJh8Zi96U"
       },
       {
         "video_id": "ZS3q5PxcCi8",
@@ -729,6 +718,17 @@
       }
     ],
     "Rupavahini": [
+      {
+        "video_id": "lJRbA-5fKHk",
+        "title": "THE GRAND 31ST NIGHT MUSICAL 2026  LIVE WITH MOBITEL | SANIDHAPA LIVE MUSIC BAND  | LIVE SHOW 🎧",
+        "channel": "Rupavahini",
+        "category": "Programs",
+        "published_at": "2026-12-31T20:46:13Z",
+        "duration_sec": 16261,
+        "duration_text": "4:31:01",
+        "thumbnail": "https://i.ytimg.com/vi/lJRbA-5fKHk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lJRbA-5fKHk"
+      },
       {
         "video_id": "a-j5noZIk6I",
         "title": "Sellakkarayo | සෙල්ලක්කාරයෝ | EPISODE 53 | 2026.12.31 | Rupavahini TeleDrama",
@@ -1126,20 +1126,20 @@
         "duration_text": "26:44",
         "thumbnail": "https://i.ytimg.com/vi/qRezJMJiPDc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=qRezJMJiPDc"
-      },
-      {
-        "video_id": "GnFtehH4l5U",
-        "title": "ශ්‍රී ලංකා ජාතික කෞතුකාගාරයේ 150වැනි සංවත්සරය නිමිත්තෙන් සංවිධානය කෙරෙනTechno-Heritage2027ප්‍රදර්ශනය",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-30T06:19:21Z",
-        "duration_sec": 1264,
-        "duration_text": "21:04",
-        "thumbnail": "https://i.ytimg.com/vi/GnFtehH4l5U/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=GnFtehH4l5U"
       }
     ],
     "Shraddha TV": [
+      {
+        "video_id": "yIeq9wQ0Rzc",
+        "title": "අනගාරිකා භාවනා අසපුවේ සිදු කළ සිත සනසන අසිරීමත් බුද්ධ වන්දනාව | Ven. Bandarawela Santhadeepa Thero",
+        "channel": "Shraddha TV",
+        "category": "Programs",
+        "published_at": "2026-12-31T23:30:23Z",
+        "duration_sec": 4934,
+        "duration_text": "1:22:14",
+        "thumbnail": "https://i.ytimg.com/vi/yIeq9wQ0Rzc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=yIeq9wQ0Rzc"
+      },
       {
         "video_id": "cp-BrXk4pgM",
         "title": "නවසීලන්තයේ දී සිදු කළ සොඳුරු දම් දෙසුම | Ven. Ankubure Amithadeepa Thero",
