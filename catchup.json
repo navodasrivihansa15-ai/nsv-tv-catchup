@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T17:58:54.655055+00:00",
+  "updated_at": "2027-01-01T23:28:25.006645+00:00",
   "window_hours": 72,
-  "total_videos": 102,
+  "total_videos": 101,
   "channels": {
     "TV Derana": [
       {
@@ -175,8 +175,8 @@
         "channel": "TV Derana",
         "category": "News",
         "published_at": "2027-01-01T14:12:18Z",
-        "duration_sec": 2701,
-        "duration_text": "45:01",
+        "duration_sec": 2132,
+        "duration_text": "35:32",
         "thumbnail": "https://i.ytimg.com/vi/S-KZAEuvaDU/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=S-KZAEuvaDU"
       },
@@ -256,20 +256,31 @@
         "duration_text": "22:56",
         "thumbnail": "https://i.ytimg.com/vi/Oc_1SshndKk/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=Oc_1SshndKk"
-      },
-      {
-        "video_id": "G0z0g4KsboE",
-        "title": "නව වසර ආරම්භයේදීම මහින්දට ආශීර්වාද පතා කාල්ටන් නිවසේ ආගමික වතාවත්.. | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-01T09:03:41Z",
-        "duration_sec": 233,
-        "duration_text": "3:53",
-        "thumbnail": "https://i.ytimg.com/vi/G0z0g4KsboE/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=G0z0g4KsboE"
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "t9rpL8ydOSY",
+        "title": "ආදරේ උතුරන නිසාමයි, පුංචි දේටත් හිත රිදෙන්නේ පිංකි...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-01T18:26:33Z",
+        "duration_sec": 380,
+        "duration_text": "6:20",
+        "thumbnail": "https://i.ytimg.com/vi/t9rpL8ydOSY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=t9rpL8ydOSY"
+      },
+      {
+        "video_id": "f31pTcOSHwk",
+        "title": "අලුත් අවුරුද්දට විතරක් නෙවෙයි, සංසාරේ පුරාම ගිම්හාන්ගේ හිතේ අයිතිකාරි ශෂී...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-01T17:59:08Z",
+        "duration_sec": 331,
+        "duration_text": "5:31",
+        "thumbnail": "https://i.ytimg.com/vi/f31pTcOSHwk/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=f31pTcOSHwk"
+      },
       {
         "video_id": "1E89979VKH0",
         "title": "අනේ මේ සිඟිති මගෙන් ගුටි නොකා ගෙදරට වෙලා ඉන්න",
@@ -370,17 +381,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=m52psGSjjTc"
       },
       {
-        "video_id": "QCxk4YHKGzY",
-        "title": "හොරු කවද්ද තමන් හොරෙක් කියලා පිලිගත්තේ..",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2027-01-01T10:45:35Z",
-        "duration_sec": 208,
-        "duration_text": "3:28",
-        "thumbnail": "https://i.ytimg.com/vi/QCxk4YHKGzY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=QCxk4YHKGzY"
-      },
-      {
         "video_id": "NO7-ri6Vbt4",
         "title": "Hiru TV Paththare Visthare - හිරු ටීවී පත්තරේ විස්තරේ LIVE | 2026-12-30 | Hiru News",
         "channel": "Hiru TV",
@@ -390,17 +390,6 @@
         "duration_text": "1:01:47",
         "thumbnail": "https://i.ytimg.com/vi/NO7-ri6Vbt4/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=NO7-ri6Vbt4"
-      },
-      {
-        "video_id": "_u6_qiM50pg",
-        "title": "ජනාධිපති, අගමැති දැනුවත් කළා නිවාස අධිකාරියෙන් ආවා ඒත් එතනින් එහාට මොකුත් වුණේ නෑ.Hiru News",
-        "channel": "Hiru TV",
-        "category": "News",
-        "published_at": "2026-12-29T20:02:45Z",
-        "duration_sec": 244,
-        "duration_text": "4:04",
-        "thumbnail": "https://i.ytimg.com/vi/_u6_qiM50pg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=_u6_qiM50pg"
       }
     ],
     "Sirasa TV": [
@@ -516,6 +505,17 @@
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "RN-Bb1FGG8s",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2027.01.01",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2027-01-01T19:17:55Z",
+        "duration_sec": 2566,
+        "duration_text": "42:46",
+        "thumbnail": "https://i.ytimg.com/vi/RN-Bb1FGG8s/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=RN-Bb1FGG8s"
+      },
       {
         "video_id": "IvkyXD6-SiU",
         "title": "කතරගම කිරිවෙහෙර කේන්ද්‍රකර ගනිමින් පැවැත්වුණු HNB ස්වර්ණවාහිනී සෞභාග්‍යයේ ප්‍රාර්ථනාව",
@@ -669,17 +669,6 @@
         "duration_text": "5:55",
         "thumbnail": "https://i.ytimg.com/vi/vGlHt9xnD_0/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=vGlHt9xnD_0"
-      },
-      {
-        "video_id": "RN-Bb1FGG8s",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2027.01.01",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T05:54:35Z",
-        "duration_sec": 2679,
-        "duration_text": "44:39",
-        "thumbnail": "https://i.ytimg.com/vi/RN-Bb1FGG8s/hqdefault.jpg?v=6b373f9d",
-        "youtube_url": "https://www.youtube.com/watch?v=RN-Bb1FGG8s"
       },
       {
         "video_id": "gNwSfRuzNzA",
