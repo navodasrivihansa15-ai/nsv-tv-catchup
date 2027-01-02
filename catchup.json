@@ -1,9 +1,207 @@
 {
-  "updated_at": "2027-01-02T05:19:59.632444+00:00",
+  "updated_at": "2027-01-02T13:14:54.554003+00:00",
   "window_hours": 72,
-  "total_videos": 89,
+  "total_videos": 84,
   "channels": {
     "TV Derana": [
+      {
+        "video_id": "qduTt3-IR-w",
+        "title": "Sihina Thaala (සිහින තාල) | Episode 40 | 02nd January 2027 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2027-01-02T12:30:10Z",
+        "duration_sec": 2277,
+        "duration_text": "37:57",
+        "thumbnail": "https://i.ytimg.com/vi/qduTt3-IR-w/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=qduTt3-IR-w"
+      },
+      {
+        "video_id": "3DwjPI79iqs",
+        "title": "සංගීතයට ජීවය දුන් සෙනාලි ෆෝන්සේකාගේ නර්තන හැකියාව!✨| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T11:44:32Z",
+        "duration_sec": 223,
+        "duration_text": "3:43",
+        "thumbnail": "https://i.ytimg.com/vi/3DwjPI79iqs/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=3DwjPI79iqs"
+      },
+      {
+        "video_id": "um_97fnw8wY",
+        "title": "ආණ්ඩුව අලුතින් භාණ්ඩ 58කට බදු ගැහුවා ද? දුර්මතවලට මුදල් නියෝජ්‍ය ඇමතිගෙන් පිළිතුරු..| Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-02T11:44:11Z",
+        "duration_sec": 226,
+        "duration_text": "3:46",
+        "thumbnail": "https://i.ytimg.com/vi/um_97fnw8wY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=um_97fnw8wY"
+      },
+      {
+        "video_id": "XJbRnPTJxaQ",
+        "title": "The Eleventh Derana Lux Film Awards 2026 | Episode 02 | 02nd January 2027 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2027-01-02T11:30:36Z",
+        "duration_sec": 1153,
+        "duration_text": "19:13",
+        "thumbnail": "https://i.ytimg.com/vi/XJbRnPTJxaQ/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=XJbRnPTJxaQ"
+      },
+      {
+        "video_id": "83yrQOdvQLY",
+        "title": "31 රෑ වර්ණවත් කල ෆැලන් ඇන්ඩ්‍රියාගේ ගායනය✨| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T11:03:42Z",
+        "duration_sec": 207,
+        "duration_text": "3:27",
+        "thumbnail": "https://i.ytimg.com/vi/83yrQOdvQLY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=83yrQOdvQLY"
+      },
+      {
+        "video_id": "wJ9l_8KqfHw",
+        "title": "Derana T Party | Episode 30 | 02nd January 2027 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2027-01-02T10:30:08Z",
+        "duration_sec": 1839,
+        "duration_text": "30:39",
+        "thumbnail": "https://i.ytimg.com/vi/wJ9l_8KqfHw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=wJ9l_8KqfHw"
+      },
+      {
+        "video_id": "fvjczZ5M1-Y",
+        "title": "ඉස්කෝලෙ තේමා ගීතය හැඩ කල නර්තනය✨| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T10:06:14Z",
+        "duration_sec": 235,
+        "duration_text": "3:55",
+        "thumbnail": "https://i.ytimg.com/vi/fvjczZ5M1-Y/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=fvjczZ5M1-Y"
+      },
+      {
+        "video_id": "QA2DhlUaKuM",
+        "title": "හැඟීම් එක් කළ සුන්දර යුගල නර්තනයක්!✨| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T09:50:31Z",
+        "duration_sec": 236,
+        "duration_text": "3:56",
+        "thumbnail": "https://i.ytimg.com/vi/QA2DhlUaKuM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=QA2DhlUaKuM"
+      },
+      {
+        "video_id": "29MRLRK9AjM",
+        "title": "රවී රොයිස්ටර්ගෙ මේ සින්දුවට නම් නටන්නම හිතෙනවා✨| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T09:26:43Z",
+        "duration_sec": 187,
+        "duration_text": "3:07",
+        "thumbnail": "https://i.ytimg.com/vi/29MRLRK9AjM/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=29MRLRK9AjM"
+      },
+      {
+        "video_id": "sjhI9j5_6wA",
+        "title": "\"හත්වෙනි මනාලි\" තරු තුනේ අපූරු නර්තන රංගනය! 😍| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T08:55:19Z",
+        "duration_sec": 219,
+        "duration_text": "3:39",
+        "thumbnail": "https://i.ytimg.com/vi/sjhI9j5_6wA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=sjhI9j5_6wA"
+      },
+      {
+        "video_id": "TdXvdrKDcAw",
+        "title": "කොළඹ සිට බදුල්ල දක්වා දුම්රිය ධාවනය කඩිනමින් ඇරඹීමට සැලසුම් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-02T08:14:35Z",
+        "duration_sec": 194,
+        "duration_text": "3:14",
+        "thumbnail": "https://i.ytimg.com/vi/TdXvdrKDcAw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=TdXvdrKDcAw"
+      },
+      {
+        "video_id": "4T8PbyJDZy0",
+        "title": "'සංගීතේ' තාලෙට සයුරි සහ ලවන්ගෙන් නර්තනයක්!😍| Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T07:45:29Z",
+        "duration_sec": 199,
+        "duration_text": "3:19",
+        "thumbnail": "https://i.ytimg.com/vi/4T8PbyJDZy0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=4T8PbyJDZy0"
+      },
+      {
+        "video_id": "xuTHTWsbsjg",
+        "title": "අස්වනු බාලවී බඩඉරිඟු ගොවීන් දුෂ්කරතාවට''මීට කලින් කවදාවත් මෙහෙම වෙලා නෑ..''| Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-02T07:18:37Z",
+        "duration_sec": 253,
+        "duration_text": "4:13",
+        "thumbnail": "https://i.ytimg.com/vi/xuTHTWsbsjg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=xuTHTWsbsjg"
+      },
+      {
+        "video_id": "3sfT-z45-PA",
+        "title": "අද දෙරණ 12.00 මධ්‍යාහ්න පුවත් විකාශය - 2027.01.02 | Ada Derana Midday Prime  News Bulletin",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-02T07:13:18Z",
+        "duration_sec": 2095,
+        "duration_text": "34:55",
+        "thumbnail": "https://i.ytimg.com/vi/3sfT-z45-PA/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=3sfT-z45-PA"
+      },
+      {
+        "video_id": "9_25-DehxSY",
+        "title": "යළි යුද ගිනි ඇවිළුණු මැදපෙරදිග අමෙරිකාවෙන් සහ ඊශ්‍රායලයෙන් ඉරානයට දැවැන්ත ප්‍රහාරයක් | Ada Derana",
+        "channel": "TV Derana",
+        "category": "News",
+        "published_at": "2027-01-02T07:09:33Z",
+        "duration_sec": 432,
+        "duration_text": "7:12",
+        "thumbnail": "https://i.ytimg.com/vi/9_25-DehxSY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=9_25-DehxSY"
+      },
+      {
+        "video_id": "TWVDwrm4X80",
+        "title": "\"පායා පායා\" රිද්මයට Deshani Nehara ගෙන් නර්තනයක් | Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T06:58:31Z",
+        "duration_sec": 190,
+        "duration_text": "3:10",
+        "thumbnail": "https://i.ytimg.com/vi/TWVDwrm4X80/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=TWVDwrm4X80"
+      },
+      {
+        "video_id": "4YW9TQmgom8",
+        "title": "Dishum Dishum | Episode 373 | 02nd January 2027 | TV Derana",
+        "channel": "TV Derana",
+        "category": "Teledramas",
+        "published_at": "2027-01-02T06:30:02Z",
+        "duration_sec": 2052,
+        "duration_text": "34:12",
+        "thumbnail": "https://i.ytimg.com/vi/4YW9TQmgom8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=4YW9TQmgom8"
+      },
+      {
+        "video_id": "UivX5d9X_Sw",
+        "title": "වේදිකාවම උණුසුම් කළ නර්තන රිද්මය සමඟින් Chulakshi Ranathunga | Derana 31st Night 2026",
+        "channel": "TV Derana",
+        "category": "Programs",
+        "published_at": "2027-01-02T06:15:33Z",
+        "duration_sec": 202,
+        "duration_text": "3:22",
+        "thumbnail": "https://i.ytimg.com/vi/UivX5d9X_Sw/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=UivX5d9X_Sw"
+      },
       {
         "video_id": "h8P_jN1p5fk",
         "title": "දෙරණ 31 රෑ වර්ණවත් කල Dusheni Miurangi | Derana 31st Night",
@@ -14,72 +212,6 @@
         "duration_text": "3:26",
         "thumbnail": "https://i.ytimg.com/vi/h8P_jN1p5fk/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=h8P_jN1p5fk"
-      },
-      {
-        "video_id": "TOxRMY4M7o4",
-        "title": "\"Derana Aruna දෙරණ අරුණ | Sri Lanka's Breakfast Show - 2027.01.02 - TV Derana\"",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-02T02:06:18Z",
-        "duration_sec": 4101,
-        "duration_text": "1:08:21",
-        "thumbnail": "https://i.ytimg.com/vi/TOxRMY4M7o4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=TOxRMY4M7o4"
-      },
-      {
-        "video_id": "lghHTYZQ5O8",
-        "title": "Ada Derana First At 9.00 - English News 01.01.2027 | Ada Derana",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-01T17:54:10Z",
-        "duration_sec": 2052,
-        "duration_text": "34:12",
-        "thumbnail": "https://i.ytimg.com/vi/lghHTYZQ5O8/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=lghHTYZQ5O8"
-      },
-      {
-        "video_id": "5w4Axq-8eHA",
-        "title": "අද දෙරණ රාත්‍රී 10.00 පුවත් විකාශය - 2027.01.01 | Ada Derana Late Night News Bulletin",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-01T17:15:17Z",
-        "duration_sec": 2038,
-        "duration_text": "33:58",
-        "thumbnail": "https://i.ytimg.com/vi/5w4Axq-8eHA/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=5w4Axq-8eHA"
-      },
-      {
-        "video_id": "FWX2uGKYIRI",
-        "title": "Colombo witnesses massive crowds as people welcome dawn of 2027",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-01T17:12:25Z",
-        "duration_sec": 295,
-        "duration_text": "4:55",
-        "thumbnail": "https://i.ytimg.com/vi/FWX2uGKYIRI/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=FWX2uGKYIRI"
-      },
-      {
-        "video_id": "utRLbpgoOls",
-        "title": "Countries around the world welcome 2027 with spectacular fireworks celebrations",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-01T17:11:52Z",
-        "duration_sec": 336,
-        "duration_text": "5:36",
-        "thumbnail": "https://i.ytimg.com/vi/utRLbpgoOls/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=utRLbpgoOls"
-      },
-      {
-        "video_id": "D1url3oCb34",
-        "title": "No school can collect money from parents to establish smart classrooms, emphasizes PM Harini",
-        "channel": "TV Derana",
-        "category": "News",
-        "published_at": "2027-01-01T17:09:13Z",
-        "duration_sec": 217,
-        "duration_text": "3:37",
-        "thumbnail": "https://i.ytimg.com/vi/D1url3oCb34/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=D1url3oCb34"
       },
       {
         "video_id": "gl4QeBCvQEI",
@@ -124,42 +256,86 @@
         "duration_text": "19:40",
         "thumbnail": "https://i.ytimg.com/vi/ZYuusNghJ7k/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=ZYuusNghJ7k"
-      },
-      {
-        "video_id": "-NIhCuIK4rY",
-        "title": "Iskole (ඉස්කෝලේ) | Episode 1515 | 01st January 2027 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2027-01-01T14:30:11Z",
-        "duration_sec": 1175,
-        "duration_text": "19:35",
-        "thumbnail": "https://i.ytimg.com/vi/-NIhCuIK4rY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=-NIhCuIK4rY"
-      },
-      {
-        "video_id": "5tVHFBTWm54",
-        "title": "Sammane (සම්මානේ) | Episode 39 | 01st January 2027 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2027-01-01T14:00:07Z",
-        "duration_sec": 1018,
-        "duration_text": "16:58",
-        "thumbnail": "https://i.ytimg.com/vi/5tVHFBTWm54/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=5tVHFBTWm54"
-      },
-      {
-        "video_id": "qr7LpxRZ6_s",
-        "title": "I Love You Santhush (අයි ලව් යු සන්තුෂ්) | Episode 33 | 01st January 2027 | TV Derana",
-        "channel": "TV Derana",
-        "category": "Teledramas",
-        "published_at": "2027-01-01T13:30:10Z",
-        "duration_sec": 1077,
-        "duration_text": "17:57",
-        "thumbnail": "https://i.ytimg.com/vi/qr7LpxRZ6_s/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=qr7LpxRZ6_s"
       }
     ],
     "Hiru TV": [
+      {
+        "video_id": "dnmeFOtp0Xg",
+        "title": "අද රාත්‍රීයේ තරඟවැදීමට සූදානම් වන තරඟකරුවන් මෙන්න ! | SUPER 18 ROUND  | 2027-01-02",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-02T12:32:38Z",
+        "duration_sec": 485,
+        "duration_text": "8:05",
+        "thumbnail": "https://i.ytimg.com/vi/dnmeFOtp0Xg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=dnmeFOtp0Xg"
+      },
+      {
+        "video_id": "-roHN_wexI4",
+        "title": "ඩොක්ටර් කෙනෙක්ට බොරුවක් කරන්න තරම් ඒ ගෑනි මෝඩ නෑනේ",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-02T10:43:57Z",
+        "duration_sec": 185,
+        "duration_text": "3:05",
+        "thumbnail": "https://i.ytimg.com/vi/-roHN_wexI4/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=-roHN_wexI4"
+      },
+      {
+        "video_id": "lPc9ZU7SKPI",
+        "title": "අමායලා ලේසියෙන් ගෙදරින් පන්නගන්න බැරිවෙයි ආච්චි කැටේට...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-02T09:35:07Z",
+        "duration_sec": 219,
+        "duration_text": "3:39",
+        "thumbnail": "https://i.ytimg.com/vi/lPc9ZU7SKPI/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=lPc9ZU7SKPI"
+      },
+      {
+        "video_id": "h-QRmteUoA8",
+        "title": "හිරු එළිය පස්සට වැටෙනකල් නිදාගන්නේ බේබිලා විතරයි...",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-02T09:30:35Z",
+        "duration_sec": 224,
+        "duration_text": "3:44",
+        "thumbnail": "https://i.ytimg.com/vi/h-QRmteUoA8/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=h-QRmteUoA8"
+      },
+      {
+        "video_id": "Wj1EiQtrMHU",
+        "title": "දුප්පත් වුණත් හැම කෙනාම අනුන්ගේ දෙයක් බලාපොරොත්තුවෙන් ජීවත් වෙන්නේ නැහැ",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-02T08:41:55Z",
+        "duration_sec": 186,
+        "duration_text": "3:06",
+        "thumbnail": "https://i.ytimg.com/vi/Wj1EiQtrMHU/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Wj1EiQtrMHU"
+      },
+      {
+        "video_id": "IkV34bidLhc",
+        "title": "Hiru TV Art Cafe l EP 542 | 2027-01-02 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Teledramas",
+        "published_at": "2027-01-02T06:30:07Z",
+        "duration_sec": 1167,
+        "duration_text": "19:27",
+        "thumbnail": "https://i.ytimg.com/vi/IkV34bidLhc/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=IkV34bidLhc"
+      },
+      {
+        "video_id": "Hs0rIpaUJL0",
+        "title": "Hiru Tele Films | උණුසුම් හදවත්  | 2027-01-02 | Hiru TV",
+        "channel": "Hiru TV",
+        "category": "Programs",
+        "published_at": "2027-01-02T06:05:38Z",
+        "duration_sec": 3830,
+        "duration_text": "1:03:50",
+        "thumbnail": "https://i.ytimg.com/vi/Hs0rIpaUJL0/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=Hs0rIpaUJL0"
+      },
       {
         "video_id": "wr0uEAf8qhY",
         "title": "මායාවක් වූ හිත නිවන ආදේශ් හසරැලි ප්‍රේමය...",
@@ -170,83 +346,6 @@
         "duration_text": "3:50",
         "thumbnail": "https://i.ytimg.com/vi/wr0uEAf8qhY/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=wr0uEAf8qhY"
-      },
-      {
-        "video_id": "t9rpL8ydOSY",
-        "title": "ආදරේ උතුරන නිසාමයි, පුංචි දේටත් හිත රිදෙන්නේ පිංකි...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2027-01-01T18:26:33Z",
-        "duration_sec": 380,
-        "duration_text": "6:20",
-        "thumbnail": "https://i.ytimg.com/vi/t9rpL8ydOSY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=t9rpL8ydOSY"
-      },
-      {
-        "video_id": "f31pTcOSHwk",
-        "title": "අලුත් අවුරුද්දට විතරක් නෙවෙයි, සංසාරේ පුරාම ගිම්හාන්ගේ හිතේ අයිතිකාරි ශෂී...",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2027-01-01T17:59:08Z",
-        "duration_sec": 331,
-        "duration_text": "5:31",
-        "thumbnail": "https://i.ytimg.com/vi/f31pTcOSHwk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=f31pTcOSHwk"
-      },
-      {
-        "video_id": "1E89979VKH0",
-        "title": "අනේ මේ සිඟිති මගෙන් ගුටි නොකා ගෙදරට වෙලා ඉන්න",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2027-01-01T17:00:16Z",
-        "duration_sec": 216,
-        "duration_text": "3:36",
-        "thumbnail": "https://i.ytimg.com/vi/1E89979VKH0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=1E89979VKH0"
-      },
-      {
-        "video_id": "0eyrqKvhXa0",
-        "title": "Marambari - මාරම්බරී | Episode 50 | 2027-01-01 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2027-01-01T16:30:10Z",
-        "duration_sec": 1044,
-        "duration_text": "17:24",
-        "thumbnail": "https://i.ytimg.com/vi/0eyrqKvhXa0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=0eyrqKvhXa0"
-      },
-      {
-        "video_id": "x9NaCIqkGuw",
-        "title": "ආසිරිට වෙඩි කාලා මැරෙන්න වෙයිද?",
-        "channel": "Hiru TV",
-        "category": "Programs",
-        "published_at": "2027-01-01T16:06:54Z",
-        "duration_sec": 184,
-        "duration_text": "3:04",
-        "thumbnail": "https://i.ytimg.com/vi/x9NaCIqkGuw/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=x9NaCIqkGuw"
-      },
-      {
-        "video_id": "qwBEi9dTLFk",
-        "title": "Aththamai Man Oyata Adarei - ඇත්තමයි මං ඔයාට ආදරෙයි. | Episode 169 | 2027-01-01 | HiruTV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2027-01-01T16:00:07Z",
-        "duration_sec": 1073,
-        "duration_text": "17:53",
-        "thumbnail": "https://i.ytimg.com/vi/qwBEi9dTLFk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=qwBEi9dTLFk"
-      },
-      {
-        "video_id": "sWSa34Ydfhg",
-        "title": "Ron Soyaa - රොන් සොයා | Episode 491 | 2027-01-01 | Hiru TV",
-        "channel": "Hiru TV",
-        "category": "Teledramas",
-        "published_at": "2027-01-01T15:30:07Z",
-        "duration_sec": 1234,
-        "duration_text": "20:34",
-        "thumbnail": "https://i.ytimg.com/vi/sWSa34Ydfhg/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=sWSa34Ydfhg"
       }
     ],
     "Sirasa TV": [
@@ -337,31 +436,42 @@
         "duration_text": "17:43",
         "thumbnail": "https://i.ytimg.com/vi/40ThiQmen-o/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=40ThiQmen-o"
-      },
-      {
-        "video_id": "pXm4oQ_0jjk",
-        "title": "Aaley (ආලේ) | Episode 300 | 30th December 2026 | Sirasa TV",
-        "channel": "Sirasa TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-30T14:45:09Z",
-        "duration_sec": 1027,
-        "duration_text": "17:07",
-        "thumbnail": "https://i.ytimg.com/vi/pXm4oQ_0jjk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=pXm4oQ_0jjk"
-      },
-      {
-        "video_id": "bBanbvwui1k",
-        "title": "Neela Samanalee (නීල සමනලී) | Episode 114 | 30th December 2026 | Sirasa TV",
-        "channel": "Sirasa TV",
-        "category": "Teledramas",
-        "published_at": "2026-12-30T14:15:11Z",
-        "duration_sec": 1066,
-        "duration_text": "17:46",
-        "thumbnail": "https://i.ytimg.com/vi/bBanbvwui1k/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=bBanbvwui1k"
       }
     ],
     "Swarnavahini": [
+      {
+        "video_id": "vcMzh5yzgLg",
+        "title": "\"මේ හැම අර්බුදයක්ම ඇතිවෙලා තියෙන්නේ ආණ්ඩුවේ නොහැකියාව නිසා\"හර්ෂණ රාජකරුනා පාර්ලිමේන්තු මන්ත්‍රී",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2027-01-02T12:07:58Z",
+        "duration_sec": 218,
+        "duration_text": "3:38",
+        "thumbnail": "https://i.ytimg.com/vi/vcMzh5yzgLg/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=vcMzh5yzgLg"
+      },
+      {
+        "video_id": "IApLcb6gUPY",
+        "title": "නව අධ්‍යාපන ප්‍රතිසංස්කරණ ගැන අගමැතිනියගෙන් විශේෂ ප්‍රකාශයක්",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2027-01-02T12:00:33Z",
+        "duration_sec": 274,
+        "duration_text": "4:34",
+        "thumbnail": "https://i.ytimg.com/vi/IApLcb6gUPY/hqdefault.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=IApLcb6gUPY"
+      },
+      {
+        "video_id": "Os0v57UP-zM",
+        "title": "🔴 SWARNAVAHINI NEWS LIVE - මධ්‍යහ්න ප්‍රවෘත්ති විකාශය - 2027.01.02",
+        "channel": "Swarnavahini",
+        "category": "News",
+        "published_at": "2027-01-02T05:56:40Z",
+        "duration_sec": 3054,
+        "duration_text": "50:54",
+        "thumbnail": "https://i.ytimg.com/vi/Os0v57UP-zM/hqdefault.jpg?v=6b38919a",
+        "youtube_url": "https://www.youtube.com/watch?v=Os0v57UP-zM"
+      },
       {
         "video_id": "n9tqaeYyEWI",
         "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 02nd January 2027 | Swarnavahini News",
@@ -383,50 +493,6 @@
         "duration_text": "42:46",
         "thumbnail": "https://i.ytimg.com/vi/RN-Bb1FGG8s/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=RN-Bb1FGG8s"
-      },
-      {
-        "video_id": "IvkyXD6-SiU",
-        "title": "කතරගම කිරිවෙහෙර කේන්ද්‍රකර ගනිමින් පැවැත්වුණු HNB ස්වර්ණවාහිනී සෞභාග්‍යයේ ප්‍රාර්ථනාව",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T17:02:45Z",
-        "duration_sec": 315,
-        "duration_text": "5:15",
-        "thumbnail": "https://i.ytimg.com/vi/IvkyXD6-SiU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=IvkyXD6-SiU"
-      },
-      {
-        "video_id": "na_JcZkJVN0",
-        "title": "රාත්‍රී අහස වර්ණවත් කරමින් විසිතුරු ගිණිකෙලි සංදර්ශන මධ්‍යයේ ලක්වාසීන් පිළිගත් 2027 නව වසර",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T17:00:55Z",
-        "duration_sec": 185,
-        "duration_text": "3:05",
-        "thumbnail": "https://i.ytimg.com/vi/na_JcZkJVN0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=na_JcZkJVN0"
-      },
-      {
-        "video_id": "jkfJw8WOPek",
-        "title": "නව බලාපොරොත්තු ඇතිව මහත් හරසරින් පිළිගත් 2027 නව වසර",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T17:00:14Z",
-        "duration_sec": 529,
-        "duration_text": "8:49",
-        "thumbnail": "https://i.ytimg.com/vi/jkfJw8WOPek/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=jkfJw8WOPek"
-      },
-      {
-        "video_id": "ngv0EN8ZYzQ",
-        "title": "🔴 Live - Mul Pituwa (මුල් පිටුව) 01st January 2027 | Swarnavahini News",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T16:14:40Z",
-        "duration_sec": 3696,
-        "duration_text": "1:01:36",
-        "thumbnail": "https://i.ytimg.com/vi/ngv0EN8ZYzQ/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ngv0EN8ZYzQ"
       },
       {
         "video_id": "YiVQtkk0GNY",
@@ -462,17 +528,6 @@
         "youtube_url": "https://www.youtube.com/watch?v=eCna0mwWjc0"
       },
       {
-        "video_id": "tB7T1RkbjiU",
-        "title": "🔴 SWARNAVAHINI NEWS LIVE - ප්‍රධාන ප්‍රවෘත්ති විකාශය - 2027.01.01",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T14:37:16Z",
-        "duration_sec": 2527,
-        "duration_text": "42:07",
-        "thumbnail": "https://i.ytimg.com/vi/tB7T1RkbjiU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=tB7T1RkbjiU"
-      },
-      {
         "video_id": "N02f2ZTquxg",
         "title": "Hiripoda Wessa (හිරිපොද වැස්ස) | Episode 596 | 01st January 2027 | Swarnavahini TV",
         "channel": "Swarnavahini",
@@ -493,50 +548,6 @@
         "duration_text": "20:07",
         "thumbnail": "https://i.ytimg.com/vi/qx_sN77BxM0/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=qx_sN77BxM0"
-      },
-      {
-        "video_id": "hCvUGpjdTAk",
-        "title": "'නව බදු සංශෝධනයෙන් ඇතැම් වාහන මිල ඉහළ යා හැකියි' - වාහන ආනයනකරුවන්ගේ සංගමය කියයි -",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T09:20:18Z",
-        "duration_sec": 182,
-        "duration_text": "3:02",
-        "thumbnail": "https://i.ytimg.com/vi/hCvUGpjdTAk/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=hCvUGpjdTAk"
-      },
-      {
-        "video_id": "gW5og714PSY",
-        "title": "තෛනිකායික මහා නාහිමිවරුන්ගෙන් නව වසරට ආශීර්වාද.",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T09:17:38Z",
-        "duration_sec": 268,
-        "duration_text": "4:28",
-        "thumbnail": "https://i.ytimg.com/vi/gW5og714PSY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=gW5og714PSY"
-      },
-      {
-        "video_id": "Ikj5fWfxA-M",
-        "title": "HNB සහ ස්වර්ණවාහිනිය කතරගම කිරිවෙහෙර කේන්ද්‍ර කරගනිමින් කළ \"සෞභාග්‍යයේ ප්‍රාර්ථනාව\"",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T09:14:27Z",
-        "duration_sec": 358,
-        "duration_text": "5:58",
-        "thumbnail": "https://i.ytimg.com/vi/Ikj5fWfxA-M/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Ikj5fWfxA-M"
-      },
-      {
-        "video_id": "vGlHt9xnD_0",
-        "title": "උදා වූ 2027 නව වසර ශ්‍රී ලංකාව ඇතුළු ලෝකවාසී ජනතාව හරසරින් පිළිගත් හැටි",
-        "channel": "Swarnavahini",
-        "category": "News",
-        "published_at": "2027-01-01T09:13:15Z",
-        "duration_sec": 355,
-        "duration_text": "5:55",
-        "thumbnail": "https://i.ytimg.com/vi/vGlHt9xnD_0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=vGlHt9xnD_0"
       },
       {
         "video_id": "gNwSfRuzNzA",
@@ -704,28 +715,6 @@
         "duration_text": "19:59",
         "thumbnail": "https://i.ytimg.com/vi/-gL1Y-RnThs/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=-gL1Y-RnThs"
-      },
-      {
-        "video_id": "uLJHlocWytY",
-        "title": "Haadu (හාදු) | Episode 32 - (2026-12-30) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-30T14:42:06Z",
-        "duration_sec": 1162,
-        "duration_text": "19:22",
-        "thumbnail": "https://i.ytimg.com/vi/uLJHlocWytY/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=uLJHlocWytY"
-      },
-      {
-        "video_id": "Hs8MJyso5L0",
-        "title": "Meesha (මීෂා) | Episode 117 - (2026-12-30) | ITN",
-        "channel": "ITN Sri Lanka",
-        "category": "Teledramas",
-        "published_at": "2026-12-30T14:10:07Z",
-        "duration_sec": 1159,
-        "duration_text": "19:19",
-        "thumbnail": "https://i.ytimg.com/vi/Hs8MJyso5L0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=Hs8MJyso5L0"
       }
     ],
     "Rupavahini": [
@@ -814,8 +803,8 @@
         "channel": "Siyatha TV",
         "category": "Programs",
         "published_at": "2027-01-02T01:56:24Z",
-        "duration_sec": 4035,
-        "duration_text": "1:07:15",
+        "duration_sec": 3981,
+        "duration_text": "1:06:21",
         "thumbnail": "https://i.ytimg.com/vi/iLifHvHbSqc/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=iLifHvHbSqc"
       },
@@ -917,28 +906,6 @@
         "duration_text": "6:55",
         "thumbnail": "https://i.ytimg.com/vi/lnVLiLWnrRs/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=lnVLiLWnrRs"
-      },
-      {
-        "video_id": "ni67VxClENU",
-        "title": "\"අත්දැකීම් වලින් පාඩම් ඉගෙනගෙන අපි සමහර වෙනස්කම් කරනවා\"",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-31T08:33:12Z",
-        "duration_sec": 226,
-        "duration_text": "3:46",
-        "thumbnail": "https://i.ytimg.com/vi/ni67VxClENU/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=ni67VxClENU"
-      },
-      {
-        "video_id": "2-sn1rQ31S4",
-        "title": "රන්ජන් ජයලාල් ගැන අනුර කරුණාතිලක කිව්ව කතාව",
-        "channel": "Siyatha TV",
-        "category": "Programs",
-        "published_at": "2026-12-31T07:39:18Z",
-        "duration_sec": 253,
-        "duration_text": "4:13",
-        "thumbnail": "https://i.ytimg.com/vi/2-sn1rQ31S4/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=2-sn1rQ31S4"
       }
     ],
     "Shraddha TV": [
@@ -974,28 +941,6 @@
         "duration_text": "1:16:21",
         "thumbnail": "https://i.ytimg.com/vi/cp-BrXk4pgM/hqdefault.jpg",
         "youtube_url": "https://www.youtube.com/watch?v=cp-BrXk4pgM"
-      },
-      {
-        "video_id": "AGNHVhZuK8Q",
-        "title": "ඕනම දේ ඔයත් වරද්දගෙනද? (ආපණ සූත්‍රය) | තබකන්ද අසපුවේ පෝය දේසනාව",
-        "channel": "Shraddha TV",
-        "category": "Programs",
-        "published_at": "2026-12-30T12:30:07Z",
-        "duration_sec": 4902,
-        "duration_text": "1:21:42",
-        "thumbnail": "https://i.ytimg.com/vi/AGNHVhZuK8Q/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=AGNHVhZuK8Q"
-      },
-      {
-        "video_id": "CVwCoSHi3T0",
-        "title": "අතීතය පාඩමක් කරගන්න | දඹදෙණිය මුතුගල මහමෙව්නාව අනගාරිකා අසපුවේ සිදුකළ ධර්ම දේශනාව",
-        "channel": "Shraddha TV",
-        "category": "Programs",
-        "published_at": "2026-12-30T07:32:33Z",
-        "duration_sec": 6520,
-        "duration_text": "1:48:40",
-        "thumbnail": "https://i.ytimg.com/vi/CVwCoSHi3T0/hqdefault.jpg",
-        "youtube_url": "https://www.youtube.com/watch?v=CVwCoSHi3T0"
       }
     ]
   }
